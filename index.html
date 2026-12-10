@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Czeskie słówka – test</title>
+<meta name="claude:search" content="Interaktywny test słówek czesko-polskich z pudełkiem fiszek. Wybierasz litery i tryb (wybór z czterech, wpisywanie, słuchanie), odpowiadasz na pytania, a strona zapamiętuje wyniki i poziom znajomości każdego słówka. Każda osoba ma własny profil z osobnymi wynikami. Wygląda jak pudełko kartoteki z kartami w barwach niebieskiej i czerwonej. Inne nazwy: fiszki, quiz językowy, słownik czeski.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Public+Sans:wght@400;600;700&display=swap&subset=latin-ext" rel="stylesheet">
+<style>
+/* VOICE: friendly tutor, calm, focused on one card at a time
+   IDEA: a Leitner card box: five compartments, the card on top is the question
+   PICTURE: the big index card with the word, and the five-compartment box beneath it
+   COLOUR and TYPE: Czech blue field, white cards, red accent for mistakes/streak; Literata for words, Public Sans for UI
+   LAYOUT: top bar with settings, card centred, answers below, box and stats under it; word list in a second view */
+:root{color-scheme:light dark;--bg:light-dark(#11457e,#0a2747);--card:light-dark(#fff,#16283d);--ink:light-dark(#152233,#e9eef5);--soft:light-dark(#5b6878,#9fb0c3);--line:light-dark(#d9e0e8,#2a405a);--red:light-dark(#d7141a,#ff5a5f);--ok:light-dark(#1d7a4a,#4fd18b);--on:#fff;--chip:light-dark(#e8eef6,#203750)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(16px,3vw,36px) max(4vw,14px) 60px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;color:var(--on);margin-bottom:18px}
+h1{font:700 clamp(26px,4vw,36px)/1.05 Literata,serif;margin:0;text-wrap:balance}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+button,select,input{font:inherit}
+.tab{background:transparent;color:var(--on);border:1.5px solid rgba(255,255,255,.45);border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer}
+.tab[aria-pressed=true]{background:#fff;color:#11457e;border-color:#fff}
+.panel{background:var(--card);border-radius:18px;padding:clamp(16px,3vw,28px);box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.setup{display:grid;gap:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.lbl{font-weight:600;font-size:14px;color:var(--soft);width:100%}
+.chip{border:1.5px solid var(--line);background:var(--chip);color:var(--ink);border-radius:10px;min-width:44px;min-height:44px;padding:6px 12px;cursor:pointer;font-weight:600}
+.chip[aria-pressed=true]{background:#11457e;color:#fff;border-color:#11457e}
+.chip small{display:block;font-weight:400;font-size:11px;opacity:.75}
+.go{background:var(--red);color:#fff;border:0;border-radius:12px;padding:12px 22px;min-height:48px;font-weight:700;cursor:pointer;font-size:17px}
+.ghost{background:transparent;border:1.5px solid var(--line);color:var(--ink);border-radius:12px;padding:10px 16px;min-height:44px;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid #f6c445;outline-offset:2px}
+.top{display:flex;justify-content:space-between;gap:10px;color:var(--soft);font-size:14px;margin-bottom:10px;flex-wrap:wrap}
+.bar{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin-bottom:18px}.bar i{display:block;height:100%;background:var(--red);transition:width .3s}
+.q{text-align:center;padding:clamp(18px,4vw,40px) 10px;border:1.5px dashed var(--line);border-radius:14px;margin-bottom:18px;position:relative;background:repeating-linear-gradient(transparent 0 31px,var(--line) 31px 32px)}
+.q .dir{font-size:13px;color:var(--soft);margin-bottom:6px}
+.q .w{font:700 clamp(32px,6vw,52px)/1.1 Literata,serif;overflow-wrap:anywhere}
+.say{position:absolute;right:10px;top:10px;border:0;background:var(--chip);color:var(--ink);border-radius:50%;width:44px;height:44px;cursor:pointer;font-size:18px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opt{text-align:left;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:14px;min-height:56px;cursor:pointer;font-size:17px}
+.opt:hover{border-color:#11457e}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--card))}
+.opt.bad{border-color:var(--red);background:color-mix(in srgb,var(--red) 12%,var(--card))}
+.type{display:flex;gap:8px}.type input{flex:1;font-size:18px;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+.keys{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}.keys button{min-width:40px;min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer}
+.fb{margin-top:16px;padding:14px;border-radius:12px;background:var(--chip);display:none}
+.fb.show{display:block}.fb b.ok{color:var(--ok)}.fb b.bad{color:var(--red)}
+.ex{font-family:Literata,serif;margin-top:6px}.ex span{display:block;color:var(--soft)}
+.next{margin-top:12px}
+.box{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:22px;align-items:end}
+.slot{text-align:center;font-size:12px;color:var(--soft)}
+.slot div{background:var(--chip);border-radius:8px 8px 3px 3px;border-bottom:4px solid #11457e;margin-bottom:4px;display:flex;align-items:end;justify-content:center;font-weight:700;color:var(--ink);font-size:15px;padding-bottom:4px;transition:height .4s}
+.slot.n div{border-color:var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.stat{background:var(--chip);border-radius:12px;padding:12px}.stat b{display:block;font:700 26px/1 Literata,serif}.stat span{font-size:13px;color:var(--soft)}
+.big{font:700 clamp(48px,10vw,80px)/1 Literata,serif;color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--soft);font-weight:600}td.cs{font-family:Literata,serif;font-weight:700}td .s{color:var(--soft);font-size:14px}
+.lv{display:inline-block;min-width:24px;text-align:center;border-radius:6px;background:var(--chip);font-size:13px}
+.search{width:100%;font-size:16px;padding:11px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);margin-bottom:12px}
+.hist li{margin-bottom:4px}
+.prof{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:#fff;margin:-6px 0 14px;font-size:15px}.prof select,.prof input{font-size:16px;min-height:40px;border-radius:10px;border:0;padding:6px 10px;background:#fff;color:#11457e;font-weight:600}.prof form{display:flex;gap:6px;flex-wrap:wrap}.prof form[hidden]{display:none}.sm{min-height:40px;padding:6px 12px;font-size:15px}.prof .ghost{color:#fff;border-color:rgba(255,255,255,.5)}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;color:var(--soft);font-weight:400;font-family:"Public Sans",sans-serif}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>Czeskie słówka</h1>
+<nav><button class="tab" data-v="test" aria-pressed="true">Test</button><button class="tab" data-v="list" aria-pressed="false">Lista słówek</button><button class="tab" data-v="hist" aria-pressed="false">Wyniki</button></nav></header>
+<div id="prof" class="prof"></div>
+<main class="panel" id="main"><p>Wczytuję słówka…</p></main>
+<p class="note" style="color:rgba(255,255,255,.75)" id="sync">Wczytuję wyniki…</p>
+</div>
+<script>
+{
+const $=s=>document.querySelector(s), main=$('#main');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const MODES=[['cp','Czeski → polski'],['pc','Polski → czeski'],['wr','Wpisz po czesku'],['au','Słuchanie']];
+let W=[], P={}, H=[], view='test', st={letters:new Set(),mode:'cp',n:20}, run=null, db=null, uid=null, voice=null;
+const box=id=>P[id]?.b||0;
+let prof={list:[{k:'main',n:''}],cur:'main'}, acct='', ready=false;
+const lk=s=>'czs:'+(uid||'anon')+':'+s;
+const sfx=()=>prof.cur==='main'?'':'-'+prof.cur;
+const pname=p=>p.n||(p.k==='main'?(acct||'Mój profil'):'Profil');
+function lget(k,d){try{return JSON.parse(localStorage.getItem(k)||'null')??d}catch(e){return d}}
+function lset(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function load(){const s=lget(lk('data'+sfx()),{});P=s.P||{};H=s.H||[]}
+function loadProfs(){prof=lget(lk('profiles'),prof);if(!prof.list.some(p=>p.k===prof.cur))prof.cur='main'}
+function saveLocal(){lset(lk('data'+sfx()),{P,H})}
+let pend=null;
+function save(){saveLocal();if(!db)return;const s=sfx(),p=P,h=H;clearTimeout(pend);pend=setTimeout(async()=>{try{const col=db.collection('data/users/'+uid);await col.doc('progress'+s).set({P:JSON.stringify(p)});await col.doc('history'+s).set({H:JSON.stringify(h.slice(-100))});$('#sync').textContent='Wyniki zapisane na Twoim koncie.'}catch(e){$('#sync').textContent='Wyniki zapisane tylko w tej przeglądarce.'}},800)}
+async function saveProfs(){lset(lk('profiles'),prof);drawProf();if(db)try{await db.collection('data/users/'+uid).doc('profiles').set({v:JSON.stringify(prof.list)})}catch(e){}}
+async function pull(){if(!db)return;const col=db.collection('data/users/'+uid);const s=sfx();const [p,h]=await Promise.all([col.doc('progress'+s).get(),col.doc('history'+s).get()]);
+ if(p.exists){const r=JSON.parse(p.data().P||'{}');for(const k in r){if(!P[k]||(r[k].t||0)>(P[k].t||0))P[k]=r[k]}}
+ if(h.exists){const r=JSON.parse(h.data().H||'[]');const seen=new Set(H.map(x=>x.d));for(const x of r)if(!seen.has(x.d))H.push(x);H.sort((a,b)=>a.d-b.d)}saveLocal()}
+async function switchProf(k){clearTimeout(pend);prof.cur=k;lset(lk('profiles'),prof);run=null;load();drawProf();render();try{await pull();render()}catch(e){}}
+function drawProf(){const el=$('#prof');el.innerHTML=`<label for="ps">Kto się uczy:</label><select id="ps">${prof.list.map(p=>`<option value="${esc(p.k)}"${p.k===prof.cur?' selected':''}>${esc(pname(p))}</option>`).join('')}<option value="+">+ Nowy profil…</option></select>${prof.list.length>1&&prof.cur!=='main'?'<button class="ghost sm" id="pdel">Usuń profil</button>':''}<form id="pf" hidden><input id="pn" maxlength="30" placeholder="Imię" aria-label="Imię nowego profilu"><button class="go sm">Dodaj</button><button type="button" class="ghost sm" id="pc">Anuluj</button></form>`;
+ $('#ps').onchange=e=>{const v=e.target.value;if(v==='+'){$('#pf').hidden=false;$('#pn').focus();e.target.value=prof.cur}else switchProf(v)};
+ $('#pf').onsubmit=e=>{e.preventDefault();const n=$('#pn').value.trim();if(!n)return;const k='p'+Date.now().toString(36);prof.list.push({k,n});saveProfs();switchProf(k)};
+ $('#pc').onclick=()=>{$('#pf').hidden=true};
+ const d=$('#pdel');if(d)d.onclick=()=>{if(d.dataset.sure){prof.list=prof.list.filter(p=>p.k!==prof.cur);saveProfs();switchProf('main')}else{d.dataset.sure=1;d.textContent='Na pewno? Kliknij jeszcze raz'}}}
+async function cloud(){try{const c=await window.claude?.use?.('db');const u=await window.claude?.use?.('user');if(!u){$('#sync').textContent='Wyniki zapisywane w tej przeglądarce.';return}
+ uid=await u.id();try{const me=await u.me();acct=me?.name||''}catch(e){}
+ const old=lget('czs',null);loadProfs();if(old&&!lget(lk('data'),null)){lset(lk('data'),old);try{localStorage.removeItem('czs')}catch(e){}}
+ if(c){db=c;try{const d=await c.collection('data/users/'+uid).doc('profiles').get();if(d.exists){const l=JSON.parse(d.data().v||'[]');for(const p of l)if(!prof.list.some(x=>x.k===p.k))prof.list.push(p);for(const p of prof.list){const r=l.find(x=>x.k===p.k);if(r)p.n=r.n}}}catch(e){}}
+ run=null;load();drawProf();await pull();
+ $('#sync').textContent=db?'Każda osoba ma własne wyniki, zapisane na jej koncie Claude.':'Wyniki zapisywane w tej przeglądarce.';render()}catch(e){$('#sync').textContent='Wyniki zapisywane w tej przeglądarce.'}}
+function pickVoice(){const v=speechSynthesis?.getVoices?.()||[];voice=v.find(x=>/^cs/i.test(x.lang))||null}
+try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
+function speak(t){try{if(!voice)return false;const u=new SpeechSynthesisUtterance(t);u.voice=voice;u.lang=voice.lang;u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u);return true}catch(e){return false}}
+const letters=()=>[...new Set(W.map(w=>w.l))];
+function pool(){return W.filter(w=>!st.letters.size||st.letters.has(w.l))}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a}
+function start(){let p=pool();const now=Date.now();
+ p=p.map(w=>({w,k:box(w.id)*10+(P[w.id]?.t?Math.min(5,(now-P[w.id].t)/864e5)*-1:-3)+Math.random()*4})).sort((a,b)=>a.k-b.k).slice(0,st.n).map(x=>x.w);
+ run={q:shuffle(p),i:0,ok:0,mode:st.mode,miss:[],done:false};ask()}
+const norm=s=>s.toLowerCase().normalize('NFC').replace(/[.,!?;:()"]/g,'').replace(/\s+/g,' ').trim();
+const bare=s=>norm(s).normalize('NFD').replace(/[̀-ͯ]/g,'');
+function ask(){const w=run.q[run.i];run.answered=false;const m=run.mode;const pc=m==='pc';
+ let qtxt=pc?w.pl:w.cs, dir=pc?'Jak to jest po czesku?':m==='wr'?'Napisz po czesku: '+'':'Co to znaczy po polsku?';
+ if(m==='wr'){qtxt=w.pl;dir='Napisz po czesku'}
+ if(m==='au'){dir=voice?'Posłuchaj i wybierz znaczenie':'Brak czeskiego głosu w przeglądarce, czytaj słowo';qtxt=voice?'🔊':w.cs}
+ let body='';
+ if(m==='wr'){body=`<form class="type" id="tf"><input id="ti" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Odpowiedź po czesku"><button class="go">Sprawdź</button></form><div class="keys">${'áčďéěíňóřšťúůýž'.split('').map(c=>`<button type="button" data-k="${c}">${c}</button>`).join('')}</div>`}
+ else{const key=pc?'cs':'pl';const others=shuffle(W.filter(x=>x.id!==w.id&&x[key]!==w[key]));const near=others.filter(x=>x.l===w.l).slice(0,2);const rest=others.filter(x=>!near.includes(x)).slice(0,3-near.length);
+  const opts=shuffle([w,...near,...rest]);run.opts=opts;body=`<div class="opts">${opts.map((o,i)=>`<button class="opt" data-i="${i}">${i+1}. ${esc(o[key])}</button>`).join('')}</div>`}
+ main.innerHTML=`<div class="top"><span>Pytanie ${run.i+1} z ${run.q.length}</span><span>Dobrze: ${run.ok}</span><button class="ghost" id="stop" style="min-height:36px;padding:4px 12px">Zakończ</button></div><div class="bar"><i style="width:${run.i/run.q.length*100}%"></i></div>
+ <div class="q"><div class="dir">${esc(dir)}</div><div class="w">${esc(qtxt)}</div>${(!pc&&m!=='wr'&&voice)?'<button class="say" id="say" aria-label="Wymowa">🔊</button>':''}</div>${body}<div class="fb" id="fb"></div>`;
+ if(m==='au')speak(w.cs);
+ $('#say')?.addEventListener('click',()=>speak(w.cs));$('#stop').onclick=finish;
+ if(m==='wr'){const ti=$('#ti');ti.focus();$('#tf').onsubmit=e=>{e.preventDefault();if(!run.answered)check(ti.value)};main.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{ti.value+=b.dataset.k;ti.focus()})}
+ else main.querySelectorAll('.opt').forEach(b=>b.onclick=()=>choose(+b.dataset.i))}
+function choose(i){if(run.answered)return;const w=run.q[run.i];const o=run.opts[i];const good=o.id===w.id||(run.mode==='pc'?o.cs===w.cs:o.pl===w.pl);
+ main.querySelectorAll('.opt').forEach((b,j)=>{const x=run.opts[j];if(x.id===w.id)b.classList.add('ok');else if(j===i)b.classList.add('bad')});result(good,'')}
+function check(v){const w=run.q[run.i];const alts=w.cs.split(/[\/,]/).map(s=>s.trim());let good=alts.some(a=>norm(a)===norm(v));let note='';
+ if(!good&&alts.some(a=>bare(a)===bare(v))&&v.trim()){good=true;note='Prawie! Uważaj na znaki: '}
+ result(good,note)}
+function result(good,note){const w=run.q[run.i];run.answered=true;const p=P[w.id]||{b:0,c:0,x:0};
+ if(good){p.b=Math.min(5,(p.b||0)+1);p.c=(p.c||0)+1;run.ok++}else{p.b=Math.max(0,Math.min(1,(p.b||0)-2));p.x=(p.x||0)+1;run.miss.push(w)}
+ p.t=Date.now();P[w.id]=p;save();
+ const fb=$('#fb');fb.className='fb show';fb.innerHTML=`<b class="${good?'ok':'bad'}">${good?'Dobrze!':'Niestety.'}</b> ${esc(note)}<span style="font-family:Literata,serif;font-weight:700">${esc(w.cs)}</span> = ${esc(w.pl)}
+ ${w.ex?`<div class="ex">${esc(w.ex)}<span>${esc(w.exp||'')}</span></div>`:''}<div class="row next"><button class="go" id="nx">${run.i+1<run.q.length?'Dalej':'Wynik'} →</button>${voice?'<button class="ghost" id="sx">🔊 Wymowa</button>':''}</div>`;
+ $('#nx').onclick=next;$('#nx').focus();$('#sx')?.addEventListener('click',()=>speak(w.cs+(w.ex?'. '+w.ex:'')))}
+function next(){run.i++;if(run.i<run.q.length)ask();else finish()}
+function finish(){const n=run.i+(run.answered&&run.i<run.q.length?1:0);if(n>0)H.push({d:Date.now(),n,ok:run.ok,m:run.mode,l:[...st.letters].join('')||'wszystkie'});save();
+ const pct=n?Math.round(run.ok/n*100):0;const miss=run.miss;
+ main.innerHTML=`<div style="text-align:center"><div class="big">${pct}%</div><p>${run.ok} z ${n} dobrze</p></div>
+ ${miss.length?`<h3>Do powtórki</h3><table class="stack"><thead><tr><th>Czeski</th><th>Polski</th></tr></thead><tbody>${miss.map(w=>`<tr><td class="cs">${esc(w.cs)}</td><td>${esc(w.pl)}</td></tr>`).join('')}</tbody></table>`:'<p style="text-align:center">Bez błędów!</p>'}
+ <div class="row" style="margin-top:16px;justify-content:center"><button class="go" id="again">Następny test</button>${miss.length?'<button class="ghost" id="rep">Powtórz błędy</button>':''}<button class="ghost" id="back">Ustawienia</button></div>`;
+ $('#again').onclick=start;$('#back').onclick=()=>{run=null;render()};$('#rep')?.addEventListener('click',()=>{run={q:shuffle([...miss]),i:0,ok:0,mode:run.mode,miss:[]};ask()})}
+function boxes(list){const c=[0,0,0,0,0,0];list.forEach(w=>c[box(w.id)]++);const mx=Math.max(1,...c);
+ return `<div class="box">${c.map((n,i)=>`<div class="slot ${i?'':'n'}"><div style="height:${20+n/mx*90}px">${n}</div>${i?'poziom '+i:'nowe/słabe'}</div>`).join('')}</div>`}
+function setup(){const ls=letters();const p=pool();const known=W.filter(w=>box(w.id)>=3).length;
+ main.innerHTML=`<div class="setup"><div><div class="lbl">Litery (nic nie zaznaczone = wszystkie)</div><div class="row">${ls.map(l=>`<button class="chip" data-l="${l}" aria-pressed="${st.letters.has(l)}">${l}<small>${W.filter(w=>w.l===l).length}</small></button>`).join('')}</div></div>
+ <div><div class="lbl">Tryb</div><div class="row">${MODES.map(([k,t])=>`<button class="chip" data-m="${k}" aria-pressed="${st.mode===k}">${t}</button>`).join('')}</div></div>
+ <div><div class="lbl">Liczba pytań</div><div class="row">${[10,20,40].map(n=>`<button class="chip" data-n="${n}" aria-pressed="${st.n===n}">${n}</button>`).join('')}</div></div>
+ <div class="row"><button class="go" id="go">Zacznij test (${Math.min(st.n,p.length)} z ${p.length} słówek)</button></div></div>
+ ${boxes(p)}<div class="stats"><div class="stat"><b>${W.length}</b><span>słówek razem</span></div><div class="stat"><b>${known}</b><span>umiesz dobrze (poziom 3+)</span></div><div class="stat"><b>${H.length}</b><span>testów zrobionych</span></div></div>
+ <p class="note">Test najpierw pyta o słówka nowe i te, które ostatnio sprawiły kłopot. Dobra odpowiedź przenosi słówko poziom wyżej, błąd cofa je na początek.${voice?'':' Wymowa: Twoja przeglądarka nie ma czeskiego głosu, więc tryb słuchania pokaże słowo zamiast je czytać.'}</p>`;
+ main.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{const l=b.dataset.l;st.letters.has(l)?st.letters.delete(l):st.letters.add(l);setup()});
+ main.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{st.mode=b.dataset.m;setup()});
+ main.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{st.n=+b.dataset.n;setup()});
+ $('#go').onclick=start}
+function list(){main.innerHTML=`<input class="search" id="q" placeholder="Szukaj po czesku lub po polsku" aria-label="Szukaj"><div id="tb"></div>`;
+ const draw=()=>{const q=bare($('#q').value);const r=W.filter(w=>!q||bare(w.cs+' '+w.pl).includes(q));
+  $('#tb').innerHTML=`<p class="note">${r.length} słówek</p><table class="stack"><thead><tr><th>Czeski</th><th>Polski</th><th>Przykład</th><th>Poziom</th></tr></thead><tbody>${r.map(w=>`<tr><td class="cs">${esc(w.cs)}</td><td>${esc(w.pl)}</td><td>${esc(w.ex)}<div class="s">${esc(w.exp)}</div></td><td><span class="lv">${box(w.id)}</span></td></tr>`).join('')}</tbody></table>`};
+ $('#q').oninput=draw;draw()}
+function hist(){const m=Object.fromEntries(MODES);const hard=W.filter(w=>P[w.id]?.x).sort((a,b)=>(P[b.id].x-P[b.id].c*.5)-(P[a.id].x-P[a.id].c*.5)).slice(0,15);
+ main.innerHTML=`<h2 style="font-family:Literata,serif;margin-top:0">Twoje wyniki</h2>${H.length?`<table class="stack"><thead><tr><th>Data</th><th>Tryb</th><th>Litery</th><th>Wynik</th></tr></thead><tbody>${H.slice().reverse().slice(0,30).map(h=>`<tr><td>${new Date(h.d).toLocaleString('pl-PL',{dateStyle:'short',timeStyle:'short'})}</td><td>${esc(m[h.m]||h.m)}</td><td>${esc(h.l)}</td><td><b>${h.ok}/${h.n}</b> (${Math.round(h.ok/h.n*100)}%)</td></tr>`).join('')}</tbody></table>`:'<p>Jeszcze nie ma żadnego testu. Zrób pierwszy!</p>'}
+ ${hard.length?`<h3>Najtrudniejsze słówka</h3><table class="stack"><thead><tr><th>Czeski</th><th>Polski</th><th>Błędy</th></tr></thead><tbody>${hard.map(w=>`<tr><td class="cs">${esc(w.cs)}</td><td>${esc(w.pl)}</td><td>${P[w.id].x}</td></tr>`).join('')}</tbody></table>`:''}${boxes(W)}`}
+function render(){if(!W.length)return;if(view==='test'){if(run&&!run.done)return;setup()}else if(view==='list')list();else hist()}
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{view=t.dataset.v;document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-pressed',x===t));if(view==='test')run=null;render()});
+document.addEventListener('keydown',e=>{if(!run||view!=='test'||e.target.tagName==='INPUT')return;if(run.answered&&e.key==='Enter'){e.preventDefault();next()}else if(!run.answered&&/^[1-4]$/.test(e.key)&&run.opts&&run.mode!=='wr')choose(+e.key-1)});
+loadProfs();load();drawProf();
+fetch('words.json').then(r=>r.json()).then(d=>{W=d;render();cloud()}).catch(()=>{main.innerHTML='<p>Nie udało się wczytać słówek. Odśwież stronę.</p>'});
+}
+</script>
+</body>
+</html>

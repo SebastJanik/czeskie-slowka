@@ -1,0 +1,7962 @@
+[
+{
+"id": "A-adresa",
+"l": "A",
+"cs": "adresa",
+"pl": "adres",
+"ex": "Dáš mi svou adresu?",
+"exp": "Podasz mi swój adres?"
+},
+{
+"id": "A-prijimat",
+"l": "A",
+"cs": "přijímat",
+"pl": "akceptować",
+"ex": "Ona přijímá nová pravidla.",
+"exp": "Ona akceptuje nowe zasady."
+},
+{
+"id": "A-herec",
+"l": "A",
+"cs": "herec",
+"pl": "aktor",
+"ex": "Ten herec je velmi populární.",
+"exp": "Ten aktor jest bardzo popularny."
+},
+{
+"id": "A-nebo",
+"l": "A",
+"cs": "nebo",
+"pl": "albo",
+"ex": "Udělej to teď nebo později.",
+"exp": "Zrób to teraz albo później."
+},
+{
+"id": "A-ale",
+"l": "A",
+"cs": "ale",
+"pl": "ale",
+"ex": "Chtěl jsem jít na procházku, ale pršelo.",
+"exp": "Chciałem iść na spacer, ale padało."
+},
+{
+"id": "A-alkohol",
+"l": "A",
+"cs": "alkohol",
+"pl": "alkohol",
+"ex": "Nepiju alkohol.",
+"exp": "Nie piję alkoholu."
+},
+{
+"id": "A-fotoaparat",
+"l": "A",
+"cs": "fotoaparát",
+"pl": "aparat fotograficzny",
+"ex": "Včera jsem si koupil nový fotoaparát.",
+"exp": "Wczoraj kupiłem nowy aparat fotograficzny."
+},
+{
+"id": "A-lekarna",
+"l": "A",
+"cs": "lékárna",
+"pl": "apteka",
+"ex": "Lékárna je otevřená do 20:00.",
+"exp": "Apteka jest otwarta do 20:00."
+},
+{
+"id": "A-architekt",
+"l": "A",
+"cs": "architekt",
+"pl": "architekt",
+"ex": "Můj bratr je architekt.",
+"exp": "Mój brat jest architektem."
+},
+{
+"id": "A-clanek",
+"l": "A",
+"cs": "článek",
+"pl": "artykuł",
+"ex": "Včera jsem si přečetl zajímavý článek v novinách.",
+"exp": "Wczoraj przeczytałem ciekawy artykuł w gazecie."
+},
+{
+"id": "A-umelec",
+"l": "A",
+"cs": "umělec",
+"pl": "artysta",
+"ex": "Můj bratr je talentovaný umělec.",
+"exp": "Mój brat jest utalentowanym artystą."
+},
+{
+"id": "A-utok",
+"l": "A",
+"cs": "útok",
+"pl": "atak",
+"ex": "To byl velmi rychlý útok.",
+"exp": "To był bardzo szybki atak."
+},
+{
+"id": "A-auto",
+"l": "A",
+"cs": "auto",
+"pl": "auto",
+"ex": "Koupil jsem si nové auto.",
+"exp": "Kupiłem nowe auto."
+},
+{
+"id": "A-autobus",
+"l": "A",
+"cs": "autobus",
+"pl": "autobus",
+"ex": "Autobus přijel pozdě.",
+"exp": "Autobus przyjechał spóźniony."
+},
+{
+"id": "A-dalnice",
+"l": "A",
+"cs": "dálnice",
+"pl": "autostrada",
+"ex": "Dálnice byla prázdná, takže jsme jeli velmi rychle.",
+"exp": "Autostrada była pusta, więc jechaliśmy bardzo szybko."
+},
+{
+"id": "A-az-do",
+"l": "A",
+"cs": "až do",
+"pl": "aż do",
+"ex": "Čekal jsem na autobus až do noci.",
+"exp": "Czekałem na autobus aż do nocy."
+},
+{
+"id": "B-babicka",
+"l": "B",
+"cs": "babička",
+"pl": "babcia",
+"ex": "Mé babičce je osmdesát let.",
+"exp": "Moja babcia ma 80 lat."
+},
+{
+"id": "B-lekarska-prohlidka",
+"l": "B",
+"cs": "lékařská prohlídka",
+"pl": "badanie lekarskie",
+"ex": "Zítra ráno budu mít důležitou lékařskou prohlídku.",
+"exp": "Jutro rano mam ważne badanie lekarskie."
+},
+{
+"id": "B-zavazadlo",
+"l": "B",
+"cs": "zavazadlo",
+"pl": "bagaż",
+"ex": "Ztratil jsem své zavazadlo.",
+"exp": "Zgubiłem swój bagaż."
+},
+{
+"id": "B-banan",
+"l": "B",
+"cs": "banán",
+"pl": "banan",
+"ex": "K snídani jsem snědla banán.",
+"exp": "Na śniadanie zjadłam banana."
+},
+{
+"id": "B-banka",
+"l": "B",
+"cs": "banka",
+"pl": "bank",
+"ex": "Zítra půjdu do banky pro peníze.",
+"exp": "Jutro idę do banku po pieniądze."
+},
+{
+"id": "B-bankomat",
+"l": "B",
+"cs": "bankomat",
+"pl": "bankomat",
+"ex": "Včera jsem vybral peníze z bankomatu.",
+"exp": "Wczoraj wypłaciłem pieniądze z bankomatu."
+},
+{
+"id": "B-bar",
+"l": "B",
+"cs": "bar",
+"pl": "bar",
+"ex": "V pátek půjdeme spolu do baru.",
+"exp": "W piątek idziemy razem do baru."
+},
+{
+"id": "B-velmi",
+"l": "B",
+"cs": "velmi",
+"pl": "bardzo",
+"ex": "Dnes je velmi chladno.",
+"exp": "Dzisiaj jest bardzo zimno."
+},
+{
+"id": "B-baterie",
+"l": "B",
+"cs": "baterie",
+"pl": "bateria",
+"ex": "Musím koupit novou baterii do telefonu.",
+"exp": "Muszę kupić nową baterię do telefonu."
+},
+{
+"id": "B-hrat-si",
+"l": "B",
+"cs": "hrát si",
+"pl": "bawić się",
+"ex": "Děti si hrají na zahradě.",
+"exp": "Dzieci bawią się w ogrodzie."
+},
+{
+"id": "B-benzin",
+"l": "B",
+"cs": "benzín",
+"pl": "benzyna",
+"ex": "Dochází mi benzín v autě.",
+"exp": "Kończy mi się benzyna w samochodzie."
+},
+{
+"id": "B-bez",
+"l": "B",
+"cs": "bez",
+"pl": "bez",
+"ex": "Mám rád kávu bez cukru.",
+"exp": "Lubię kawę bez cukru."
+},
+{
+"id": "B-bezpecny",
+"l": "B",
+"cs": "bezpečný",
+"pl": "bezpieczny",
+"ex": "Zastavili jsme na bezpečném místě.",
+"exp": "Zatrzymaliśmy się w bezpiecznym miejscu."
+},
+{
+"id": "B-primy",
+"l": "B",
+"cs": "přímý",
+"pl": "bezpośredni",
+"ex": "Je velmi přímý a vždy říká, co si myslí.",
+"exp": "Jest bardzo bezpośredni i zawsze mówi, co myśli."
+},
+{
+"id": "B-bily",
+"l": "B",
+"cs": "bílý",
+"pl": "biały",
+"ex": "Stěny v mém pokoji jsou bílé.",
+"exp": "Ściany w moim pokoju są białe."
+},
+{
+"id": "B-knihovna",
+"l": "B",
+"cs": "knihovna",
+"pl": "biblioteka",
+"ex": "V knihovně je velmi ticho a klid.",
+"exp": "W bibliotece jest bardzo cicho i spokojnie."
+},
+{
+"id": "B-chudy",
+"l": "B",
+"cs": "chudý",
+"pl": "biedny",
+"ex": "Je chudý, ale vždy se usmívá.",
+"exp": "Jest biedny, ale zawsze uśmiechnięty."
+},
+{
+"id": "B-behat",
+"l": "B",
+"cs": "běhat",
+"pl": "biegać",
+"ex": "Rád běhám ráno.",
+"exp": "Lubię biegać rano."
+},
+{
+"id": "B-listek",
+"l": "B",
+"cs": "lístek",
+"pl": "bilet",
+"ex": "Koupil jsem lístek na koncert.",
+"exp": "Kupiłem bilet na koncert."
+},
+{
+"id": "B-psaci-stul",
+"l": "B",
+"cs": "psací stůl",
+"pl": "biurko",
+"ex": "Mám rád pořádek na psacím stole.",
+"exp": "Lubię mieć porządek na biurku."
+},
+{
+"id": "B-kancelar",
+"l": "B",
+"cs": "kancelář",
+"pl": "biuro",
+"ex": "Moje kancelář se nachází ve čtvrtém patře.",
+"exp": "Moje biuro znajduje się na czwartym piętrze."
+},
+{
+"id": "B-podnikani",
+"l": "B",
+"cs": "podnikání",
+"pl": "biznes",
+"ex": "Online podnikání je stále populárnější.",
+"exp": "Biznes online staje się coraz bardziej popularny."
+},
+{
+"id": "B-blizko",
+"l": "B",
+"cs": "blízko",
+"pl": "blisko",
+"ex": "Sejdeme se blízko nádraží.",
+"exp": "Spotkajmy się blisko dworca."
+},
+{
+"id": "B-blondyn",
+"l": "B",
+"cs": "blondýn",
+"pl": "blondyn",
+"ex": "Je to blondýn s modrýma očima.",
+"exp": "Jest blondynem z niebieskimi oczami."
+},
+{
+"id": "B-mikina",
+"l": "B",
+"cs": "mikina",
+"pl": "bluza",
+"ex": "Oblékl jsem si mikinu, protože byla zima.",
+"exp": "Założyłem bluzę, bo było zimno."
+},
+{
+"id": "B-chyba",
+"l": "B",
+"cs": "chyba",
+"pl": "błąd",
+"ex": "Udělal jsem chybu.",
+"exp": "Popełniłem błąd."
+},
+{
+"id": "B-bohaty",
+"l": "B",
+"cs": "bohatý",
+"pl": "bogaty",
+"ex": "Chtěl bych být bohatý.",
+"exp": "Chciałbym być bogaty."
+},
+{
+"id": "B-box",
+"l": "B",
+"cs": "box",
+"pl": "boks",
+"ex": "Trénuje box už několik let.",
+"exp": "Trenuje boks od kilku lat."
+},
+{
+"id": "B-bolest",
+"l": "B",
+"cs": "bolest",
+"pl": "ból",
+"ex": "Pocítila ostrou bolest na hrudi.",
+"exp": "Poczuła ostry ból w klatce piersiowej."
+},
+{
+"id": "B-vanoce",
+"l": "B",
+"cs": "Vánoce",
+"pl": "Boże Narodzenie",
+"ex": "Vánoce jsou moje oblíbené svátky.",
+"exp": "Boże Narodzenie to moje ulubione święta."
+},
+{
+"id": "B-brat",
+"l": "B",
+"cs": "brát",
+"pl": "brać",
+"ex": "Musím brát léky každý den.",
+"exp": "Muszę brać leki codziennie."
+},
+{
+"id": "B-sprchovat-se",
+"l": "B",
+"cs": "sprchovat se",
+"pl": "brać prysznic",
+"ex": "Po tréninku se vždy sprchuji.",
+"exp": "Po treningu zawsze biorę prysznic."
+},
+{
+"id": "B-nedostatek",
+"l": "B",
+"cs": "nedostatek",
+"pl": "brak",
+"ex": "Z důvodu nedostatku času jsme museli odstoupit.",
+"exp": "Z powodu braku czasu musieliśmy zrezygnować."
+},
+{
+"id": "B-bratr",
+"l": "B",
+"cs": "bratr",
+"pl": "brat",
+"ex": "Můj bratr je velmi talentovaný hudebník.",
+"exp": "Mój brat jest bardzo utalentowanym muzykiem."
+},
+{
+"id": "B-hnedy",
+"l": "B",
+"cs": "hnědý",
+"pl": "brązowy",
+"ex": "Koupila jsem si hnědý kabát.",
+"exp": "Kupiłam brązowy płaszcz."
+},
+{
+"id": "B-vousy",
+"l": "B",
+"cs": "vousy",
+"pl": "broda",
+"ex": "Můj táta má dlouhé vousy.",
+"exp": "Mój tata ma długą brodę."
+},
+{
+"id": "B-hajit",
+"l": "B",
+"cs": "hájit",
+"pl": "bronić",
+"ex": "Musím hájit svůj názor.",
+"exp": "Muszę bronić swojego zdania."
+},
+{
+"id": "B-spinavy",
+"l": "B",
+"cs": "špinavý",
+"pl": "brudny",
+"ex": "Tvoje boty jsou strašně špinavé.",
+"exp": "Twoje buty są strasznie brudne."
+},
+{
+"id": "B-brunet",
+"l": "B",
+"cs": "brunet",
+"pl": "brunet",
+"ex": "Tento brunet je můj bratr.",
+"exp": "Ten brunet to mój brat."
+},
+{
+"id": "B-breh",
+"l": "B",
+"cs": "břeh",
+"pl": "brzeg",
+"ex": "Procházeli jsme se podél břehu jezera.",
+"exp": "Spacerowaliśmy wzdłuż brzegu jeziora."
+},
+{
+"id": "B-bricho",
+"l": "B",
+"cs": "břicho",
+"pl": "brzuch",
+"ex": "Po obědě mě bolí břicho.",
+"exp": "Po obiedzie boli mnie brzuch."
+},
+{
+"id": "B-osklivy",
+"l": "B",
+"cs": "ošklivý",
+"pl": "brzydki",
+"ex": "Dnes je ošklivé počasí.",
+"exp": "Dziś jest brzydka pogoda."
+},
+{
+"id": "B-stavet",
+"l": "B",
+"cs": "stavět",
+"pl": "budować",
+"ex": "Budeme stavět nový dům.",
+"exp": "Będziemy budować nowy dom."
+},
+{
+"id": "B-budova",
+"l": "B",
+"cs": "budova",
+"pl": "budynek",
+"ex": "Tato budova je velmi vysoká.",
+"exp": "Ten budynek jest bardzo wysoki."
+},
+{
+"id": "B-budit-se",
+"l": "B",
+"cs": "budit se",
+"pl": "budzić się",
+"ex": "Rád se budím brzy ráno.",
+"exp": "Lubię budzić się wcześnie rano."
+},
+{
+"id": "B-houska",
+"l": "B",
+"cs": "houska",
+"pl": "bułka",
+"ex": "Koupil jsem si čerstvou housku k snídani.",
+"exp": "Kupiłem świeżą bułkę na śniadanie."
+},
+{
+"id": "B-bourka",
+"l": "B",
+"cs": "bouřka",
+"pl": "burza",
+"ex": "Po bouřce vyšlo slunce.",
+"exp": "Po burzy wyszło słońce."
+},
+{
+"id": "B-lahev",
+"l": "B",
+"cs": "láhev",
+"pl": "butelka",
+"ex": "Koupil jsem si láhev vody.",
+"exp": "Kupiłem butelkę wody."
+},
+{
+"id": "B-boty",
+"l": "B",
+"cs": "boty",
+"pl": "buty",
+"ex": "Tyto boty jsou velmi pohodlné.",
+"exp": "Te buty są bardzo wygodne."
+},
+{
+"id": "B-byt",
+"l": "B",
+"cs": "být",
+"pl": "być",
+"ex": "Chtěl bych být chytřejší.",
+"exp": "Chciałbym być mądrzejszy."
+},
+{
+"id": "B-byt-tehotna",
+"l": "B",
+"cs": "být těhotná",
+"pl": "być w ciąży",
+"ex": "Jedna z mých učitelek je těhotná.",
+"exp": "Jedna z moich nauczycielek jest w ciąży."
+},
+{
+"id": "B-cokoliv",
+"l": "B",
+"cs": "cokoliv",
+"pl": "byle co",
+"ex": "Můžeš si obléct cokoliv, hlavně ať nepřijdeš pozdě.",
+"exp": "Możesz założyć byle co, byle się nie spóźnić."
+},
+{
+"id": "C-docela",
+"l": "C",
+"cs": "docela",
+"pl": "całkiem",
+"ex": "Ten film byl docela zajímavý.",
+"exp": "Ten film był całkiem ciekawy."
+},
+{
+"id": "C-libat",
+"l": "C",
+"cs": "líbat",
+"pl": "całować",
+"ex": "Vždy ji líbám na dobrou noc.",
+"exp": "Zawsze całuję ją na dobranoc."
+},
+{
+"id": "C-cibule",
+"l": "C",
+"cs": "cibule",
+"pl": "cebula",
+"ex": "Dnes krájím cibuli k obědu.",
+"exp": "Dzisiaj kroję cebulę na obiad."
+},
+{
+"id": "C-cil",
+"l": "C",
+"cs": "cíl",
+"pl": "cel",
+"ex": "Mým cílem je naučit se nový jazyk.",
+"exp": "Moim celem jest nauczyć się nowego języka."
+},
+{
+"id": "C-cena",
+"l": "C",
+"cs": "cena",
+"pl": "cena",
+"ex": "Cena této knihy je dost vysoká.",
+"exp": "Cena tej książki jest dość wysoka."
+},
+{
+"id": "C-ustredni-topeni",
+"l": "C",
+"cs": "ústřední topení",
+"pl": "centralne ogrzewanie",
+"ex": "Ústřední topení funguje velmi dobře.",
+"exp": "Centralne ogrzewanie działa bardzo dobrze."
+},
+{
+"id": "C-centrum",
+"l": "C",
+"cs": "centrum",
+"pl": "centrum",
+"ex": "Setkáme se zítra v centru města.",
+"exp": "Spotkamy się jutro w centrum miasta."
+},
+{
+"id": "C-chtit",
+"l": "C",
+"cs": "chtít",
+"pl": "chcieć",
+"ex": "Dnes večer se chci podívat na film.",
+"exp": "Dziś wieczorem chcę obejrzeć film."
+},
+{
+"id": "C-chleb",
+"l": "C",
+"cs": "chléb",
+"pl": "chleb",
+"ex": "Každé ráno jím čerstvý chléb.",
+"exp": "Codziennie rano jem świeży chleb."
+},
+{
+"id": "C-kluk-pritel",
+"l": "C",
+"cs": "kluk, přítel",
+"pl": "chłopak",
+"ex": "Přítel na mě čeká před školou.",
+"exp": "Chłopak czeka na mnie przed szkołą."
+},
+{
+"id": "C-mrak",
+"l": "C",
+"cs": "mrak",
+"pl": "chmura",
+"ex": "Na obloze se objevil tmavý mrak.",
+"exp": "Na niebie pojawiła się ciemna chmura."
+},
+{
+"id": "C-i-kdyz",
+"l": "C",
+"cs": "i když",
+"pl": "chociaż",
+"ex": "I když prší, jdu na procházku.",
+"exp": "Chociaż pada deszcz, idę na spacer."
+},
+{
+"id": "C-chodit",
+"l": "C",
+"cs": "chodit",
+"pl": "chodzić",
+"ex": "Chodí velmi rychle.",
+"exp": "Chodzi bardzo szybko."
+},
+{
+"id": "C-vanocni-stromek",
+"l": "C",
+"cs": "vánoční stromek",
+"pl": "choinka",
+"ex": "V obývacím pokoji stojí krásně ozdobený vánoční stromek.",
+"exp": "W salonie stoi pięknie ubrana choinka."
+},
+{
+"id": "C-nemoc",
+"l": "C",
+"cs": "nemoc",
+"pl": "choroba",
+"ex": "Nemoc mě donutila zůstat doma.",
+"exp": "Choroba zmusiła mnie do zostania w domu."
+},
+{
+"id": "C-nemocny",
+"l": "C",
+"cs": "nemocný",
+"pl": "chory",
+"ex": "Můj bratr je velmi nemocný.",
+"exp": "Mój brat jest bardzo chory."
+},
+{
+"id": "C-schovavat",
+"l": "C",
+"cs": "schovávat",
+"pl": "chować",
+"ex": "Tu knihu si schovávám na později.",
+"exp": "Chowam tę książkę na później."
+},
+{
+"id": "C-hubeny",
+"l": "C",
+"cs": "hubený",
+"pl": "chudy",
+"ex": "Je velmi hubený, ale silný.",
+"exp": "Jest bardzo chudy, ale silny."
+},
+{
+"id": "C-kapesnik",
+"l": "C",
+"cs": "kapesník",
+"pl": "chusteczka",
+"ex": "Přinesla mi kapesník.",
+"exp": "Przyniosła mi chusteczkę."
+},
+{
+"id": "C-telo",
+"l": "C",
+"cs": "tělo",
+"pl": "ciało",
+"ex": "Moje tělo potřebuje odpočinek.",
+"exp": "Moje ciało potrzebuje odpoczynku."
+},
+{
+"id": "C-susenky",
+"l": "C",
+"cs": "sušenky",
+"pl": "ciasteczka",
+"ex": "Miluji čokoládové sušenky.",
+"exp": "Uwielbiam ciasteczka czekoladowe."
+},
+{
+"id": "C-kolac",
+"l": "C",
+"cs": "koláč",
+"pl": "ciasto",
+"ex": "Máma upekla chutný jablečný koláč.",
+"exp": "Mama upiekła pyszne ciasto z jabłkami."
+},
+{
+"id": "C-tichy",
+"l": "C",
+"cs": "tichý",
+"pl": "cichy",
+"ex": "Je velmi tichý a nerad mluví.",
+"exp": "Jest bardzo cichy i nie lubi rozmawiać."
+},
+{
+"id": "C-zvedavy",
+"l": "C",
+"cs": "zvědavý",
+"pl": "ciekawy",
+"ex": "Je velmi zvědavý na svět.",
+"exp": "Jest bardzo ciekawy świata."
+},
+{
+"id": "C-tmavy",
+"l": "C",
+"cs": "tmavý",
+"pl": "ciemny",
+"ex": "Ten pokoj je velmi tmavý. Musím zapnout světlo.",
+"exp": "Ten pokój jest bardzo ciemny. Muszę włączyć światło."
+},
+{
+"id": "C-teply",
+"l": "C",
+"cs": "teplý",
+"pl": "ciepły",
+"ex": "Teplá deka je ideální na zimní večer.",
+"exp": "Ciepły koc jest idealny na zimowy wieczór."
+},
+{
+"id": "C-trpelivy",
+"l": "C",
+"cs": "trpělivý",
+"pl": "cierpliwy",
+"ex": "Musíš být trpělivý, všechno se podaří.",
+"exp": "Musisz być cierpliwy, wszystko się uda."
+},
+{
+"id": "C-mit-radost",
+"l": "C",
+"cs": "mít radost",
+"pl": "cieszyć się",
+"ex": "Mám radost, že jsi přišla na moje narozeniny.",
+"exp": "Cieszę się, że przyszłaś na moje urodziny."
+},
+{
+"id": "C-tezky",
+"l": "C",
+"cs": "těžký",
+"pl": "ciężki",
+"ex": "Mám těžkou tašku, pomoz mi ji přenést.",
+"exp": "Mam ciężką torbę, pomóż mi ją przenieść."
+},
+{
+"id": "C-teta",
+"l": "C",
+"cs": "teta",
+"pl": "ciocia",
+"ex": "Včera jsem mluvil s tetou po telefonu.",
+"exp": "Wczoraj rozmawiałem z ciocią przez telefon."
+},
+{
+"id": "C-co",
+"l": "C",
+"cs": "co",
+"pl": "co",
+"ex": "Co děláš o víkendu?",
+"exp": "Co robisz w weekend?"
+},
+{
+"id": "C-kazdy-den",
+"l": "C",
+"cs": "každý den",
+"pl": "codziennie",
+"ex": "Piju kávu každý den.",
+"exp": "Codziennie piję kawę."
+},
+{
+"id": "C-dcera",
+"l": "C",
+"cs": "dcera",
+"pl": "córka",
+"ex": "Moje dcera miluje tančit.",
+"exp": "Moja córka uwielbia tańczyć."
+},
+{
+"id": "C-neco",
+"l": "C",
+"cs": "něco",
+"pl": "coś",
+"ex": "Mám pro tebe něco.",
+"exp": "Mam coś dla ciebie."
+},
+{
+"id": "C-cukr",
+"l": "C",
+"cs": "cukr",
+"pl": "cukier",
+"ex": "Do čaje nepřidávám cukr.",
+"exp": "Nie dodaję cukru do herbaty."
+},
+{
+"id": "C-cvicit",
+"l": "C",
+"cs": "cvičit",
+"pl": "ćwiczyć",
+"ex": "Rád cvičím na čerstvém vzduchu.",
+"exp": "Lubię ćwiczyć na świeżym powietrzu."
+},
+{
+"id": "C-citron",
+"l": "C",
+"cs": "citron",
+"pl": "cytryna",
+"ex": "Má ráda vodu s citronem.",
+"exp": "Lubi wodę z cytryną."
+},
+{
+"id": "C-cepice",
+"l": "C",
+"cs": "čepice",
+"pl": "czapka",
+"ex": "Kde je moje modrá čepice?",
+"exp": "Gdzie jest moja niebieska czapka?"
+},
+{
+"id": "C-cerny",
+"l": "C",
+"cs": "černý",
+"pl": "czarny",
+"ex": "Má na sobě černou bundu.",
+"exp": "Ma na sobie czarną kurtkę."
+},
+{
+"id": "C-cas",
+"l": "C",
+"cs": "čas",
+"pl": "czas",
+"ex": "Dnes nemám čas na nákupy.",
+"exp": "Nie mam dziś czasu na zakupy."
+},
+{
+"id": "C-nekdy",
+"l": "C",
+"cs": "někdy",
+"pl": "czasami",
+"ex": "Někdy jíme pizzu k snídani.",
+"exp": "Czasami jemy pizzę na śniadanie."
+},
+{
+"id": "C-cech",
+"l": "C",
+"cs": "Čech",
+"pl": "Czech",
+"ex": "Je to Čech.",
+"exp": "On jest Czechem."
+},
+{
+"id": "C-cesko",
+"l": "C",
+"cs": "Česko",
+"pl": "Czechy",
+"ex": "Chce jet do Česka.",
+"exp": "Chce pojechać do Czech."
+},
+{
+"id": "C-cekat",
+"l": "C",
+"cs": "čekat",
+"pl": "czekać",
+"ex": "Čekám na autobus.",
+"exp": "Czekam na autobus."
+},
+{
+"id": "C-cokolada",
+"l": "C",
+"cs": "čokoláda",
+"pl": "czekolada",
+"ex": "Rád jím čokoládu.",
+"exp": "Lubię jeść czekoladę."
+},
+{
+"id": "C-cerven",
+"l": "C",
+"cs": "červen",
+"pl": "czerwiec",
+"ex": "V červnu je teplo.",
+"exp": "W czerwcu jest ciepło."
+},
+{
+"id": "C-cerveny",
+"l": "C",
+"cs": "červený",
+"pl": "czerwony",
+"ex": "Mám červené auto.",
+"exp": "Mam czerwony samochód."
+},
+{
+"id": "C-ahoj",
+"l": "C",
+"cs": "ahoj",
+"pl": "cześć",
+"ex": "Ahoj, jak se máš?",
+"exp": "Cześć, co słychać?"
+},
+{
+"id": "C-cast",
+"l": "C",
+"cs": "část",
+"pl": "część",
+"ex": "To je důležitá část našeho rozhovoru.",
+"exp": "To ważna część naszej rozmowy."
+},
+{
+"id": "C-cesky",
+"l": "C",
+"cs": "český",
+"pl": "czeski",
+"ex": "To je české auto.",
+"exp": "To jest czeski samochód."
+},
+{
+"id": "C-casto",
+"l": "C",
+"cs": "často",
+"pl": "często",
+"ex": "Často navštěvuji svou babičku.",
+"exp": "Często odwiedzam moją babcię."
+},
+{
+"id": "C-cesnek",
+"l": "C",
+"cs": "česnek",
+"pl": "czosnek",
+"ex": "Česnek zlepší chuť každého jídla.",
+"exp": "Czosnek poprawi smak każdej potrawy."
+},
+{
+"id": "C-ctyri",
+"l": "C",
+"cs": "čtyři",
+"pl": "cztery",
+"ex": "Mám doma čtyři malé kočky.",
+"exp": "Mam w domu cztery małe koty."
+},
+{
+"id": "C-citit",
+"l": "C",
+"cs": "cítit",
+"pl": "czuć",
+"ex": "Rád cítím vítr na tváři.",
+"exp": "Lubię czuć wiatr na twarzy."
+},
+{
+"id": "C-ctvrtek",
+"l": "C",
+"cs": "čtvrtek",
+"pl": "czwartek",
+"ex": "Ve čtvrtek půjdu s kamarádem do kina.",
+"exp": "W czwartek idę z kolegą do kina."
+},
+{
+"id": "C-ci",
+"l": "C",
+"cs": "čí",
+"pl": "czyj",
+"ex": "Čí je to hrnek?",
+"exp": "Czyj to kubek?"
+},
+{
+"id": "C-cist",
+"l": "C",
+"cs": "číst",
+"pl": "czytać",
+"ex": "Rád čtu knihy.",
+"exp": "Lubię czytać książki."
+},
+{
+"id": "D-dat",
+"l": "D",
+"cs": "dát",
+"pl": "dać",
+"ex": "Dáš mi své číslo?",
+"exp": "Dasz mi swój numer?"
+},
+{
+"id": "D-strecha",
+"l": "D",
+"cs": "střecha",
+"pl": "dach",
+"ex": "Střecha na našem domě je červená.",
+"exp": "Dach na naszym domu jest czerwony."
+},
+{
+"id": "D-daleko",
+"l": "D",
+"cs": "daleko",
+"pl": "daleko",
+"ex": "Moře je odsud velmi daleko.",
+"exp": "Morze jest stąd bardzo daleko."
+},
+{
+"id": "D-chod-jidlo",
+"l": "D",
+"cs": "chod (jídlo)",
+"pl": "danie",
+"ex": "Tento chod je opravdu chutný.",
+"exp": "To danie jest naprawdę smaczne."
+},
+{
+"id": "D-zdarma",
+"l": "D",
+"cs": "zdarma",
+"pl": "darmowy",
+"ex": "Koncert je zdarma.",
+"exp": "Koncert jest darmowy."
+},
+{
+"id": "D-datum",
+"l": "D",
+"cs": "datum",
+"pl": "data",
+"ex": "Jaké je datum tvých narozenin?",
+"exp": "Jaka jest data twoich urodzin?"
+},
+{
+"id": "D-rozhodovat",
+"l": "D",
+"cs": "rozhodovat",
+"pl": "decydować",
+"ex": "Rád rozhoduji sám o svém životě.",
+"exp": "Lubię decydować sam o swoim życiu."
+},
+{
+"id": "D-rozhodnuti",
+"l": "D",
+"cs": "rozhodnutí",
+"pl": "decyzja",
+"ex": "Bylo to pro mě těžké rozhodnutí.",
+"exp": "To była dla mnie trudna decyzja."
+},
+{
+"id": "D-citlivy",
+"l": "D",
+"cs": "citlivý",
+"pl": "delikatny",
+"ex": "To je pro mě velmi citlivé téma.",
+"exp": "To jest dla mnie bardzo delikatny temat."
+},
+{
+"id": "D-zubar",
+"l": "D",
+"cs": "zubař",
+"pl": "dentysta",
+"ex": "Zítra půjdu k zubaři.",
+"exp": "Jutro idę do dentysty."
+},
+{
+"id": "D-dezert",
+"l": "D",
+"cs": "dezert",
+"pl": "deser",
+"ex": "Po obědě vždy jím dezert.",
+"exp": "Po obiedzie zawsze jem deser."
+},
+{
+"id": "D-dest",
+"l": "D",
+"cs": "déšť",
+"pl": "deszcz",
+"ex": "Po dešti vychází slunce.",
+"exp": "Po deszczu wychodzi słońce."
+},
+{
+"id": "D-dieta",
+"l": "D",
+"cs": "dieta",
+"pl": "dieta",
+"ex": "Musím změnit svou dietu.",
+"exp": "Muszę zmienić swoją dietę."
+},
+{
+"id": "D-pro",
+"l": "D",
+"cs": "pro",
+"pl": "dla",
+"ex": "Koupil jsem květiny pro svou maminku.",
+"exp": "Kupiłem kwiaty dla mojej mamy."
+},
+{
+"id": "D-proc",
+"l": "D",
+"cs": "proč",
+"pl": "dlaczego",
+"ex": "Nerozumím, proč tak mluví.",
+"exp": "Nie rozumiem, dlaczego on tak mówi."
+},
+{
+"id": "D-dlan",
+"l": "D",
+"cs": "dlaň",
+"pl": "dłoń",
+"ex": "Položila mi dlaň na rameno.",
+"exp": "Położyła dłoń na moim ramieniu."
+},
+{
+"id": "D-dluh",
+"l": "D",
+"cs": "dluh",
+"pl": "dług",
+"ex": "Včera jsem splatil poslední dluh.",
+"exp": "Wczoraj spłaciłem ostatni dług."
+},
+{
+"id": "D-dlouhy",
+"l": "D",
+"cs": "dlouhý",
+"pl": "długi",
+"ex": "To byl velmi dlouhý den.",
+"exp": "To był bardzo długi dzień."
+},
+{
+"id": "D-propiska",
+"l": "D",
+"cs": "propiska",
+"pl": "długopis",
+"ex": "Ztratil jsem svou oblíbenou modrou propisku.",
+"exp": "Zgubiłem mój ulubiony niebieski długopis."
+},
+{
+"id": "D-do",
+"l": "D",
+"cs": "do",
+"pl": "do",
+"ex": "Dnes večer jdeme do kina.",
+"exp": "Idziemy dziś wieczorem do kina."
+},
+{
+"id": "D-na-shledanou",
+"l": "D",
+"cs": "na shledanou",
+"pl": "do widzenia",
+"ex": "Na shledanou, uvidíme se ve středu.",
+"exp": "Do widzenia, spotkamy się w środę."
+},
+{
+"id": "D-dobrou-noc",
+"l": "D",
+"cs": "dobrou noc",
+"pl": "dobranoc",
+"ex": "Řekl mi dobrou noc.",
+"exp": "Powiedział mi dobranoc."
+},
+{
+"id": "D-dobry",
+"l": "D",
+"cs": "dobrý",
+"pl": "dobry",
+"ex": "To byl opravdu dobrý den.",
+"exp": "To był naprawdę dobry dzień."
+},
+{
+"id": "D-dobry-vecer",
+"l": "D",
+"cs": "dobrý večer",
+"pl": "dobry wieczór",
+"ex": "Dobrý večer, jak jsi měl den?",
+"exp": "Dobry wieczór, jak minął ci dzień?"
+},
+{
+"id": "D-dobre",
+"l": "D",
+"cs": "dobře",
+"pl": "dobrze",
+"ex": "Dnes se cítím velmi dobře.",
+"exp": "Czuję się dziś bardzo dobrze."
+},
+{
+"id": "D-pridat",
+"l": "D",
+"cs": "přidat",
+"pl": "dodać",
+"ex": "Musím přidat sůl do polévky.",
+"exp": "Muszę dodać sól do zupy."
+},
+{
+"id": "D-kam",
+"l": "D",
+"cs": "kam",
+"pl": "dokąd",
+"ex": "Nevím, kam dnes pojedeme.",
+"exp": "Nie wiem, dokąd dziś pojedziemy."
+},
+{
+"id": "D-doklady",
+"l": "D",
+"cs": "doklady",
+"pl": "dokumenty",
+"ex": "Našel jsem důležité doklady na stole.",
+"exp": "Znalazłem ważne dokumenty na biurku."
+},
+{
+"id": "D-udoli",
+"l": "D",
+"cs": "údolí",
+"pl": "dolina",
+"ex": "V údolí rostou krásné květiny.",
+"exp": "W dolinie rosną piękne kwiaty."
+},
+{
+"id": "D-dum",
+"l": "D",
+"cs": "dům",
+"pl": "dom",
+"ex": "Můj dům je v centru města.",
+"exp": "Mój dom jest w centrum miasta."
+},
+{
+"id": "D-dospely",
+"l": "D",
+"cs": "dospělý",
+"pl": "dorosły",
+"ex": "Už je dospělý.",
+"exp": "On jest już dorosły."
+},
+{
+"id": "D-dostat",
+"l": "D",
+"cs": "dostat",
+"pl": "dostać",
+"ex": "Dostal jsem dárek k narozeninám.",
+"exp": "Dostałem prezent na urodziny."
+},
+{
+"id": "D-dostupny",
+"l": "D",
+"cs": "dostupný",
+"pl": "dostępny",
+"ex": "Tento produkt je nyní dostupný v obchodě.",
+"exp": "Ten produkt jest teraz dostępny w sklepie."
+},
+{
+"id": "D-zkusenost",
+"l": "D",
+"cs": "zkušenost",
+"pl": "doświadczenie",
+"ex": "Mám zkušenost s prací s počítači.",
+"exp": "Mam doświadczenie w pracy z komputerami."
+},
+{
+"id": "D-dotykat-se",
+"l": "D",
+"cs": "dotýkat se",
+"pl": "dotykać",
+"ex": "Tohoto obrazu se nesmí dotýkat.",
+"exp": "Nie wolno dotykać tego obrazu."
+},
+{
+"id": "D-drevo",
+"l": "D",
+"cs": "dřevo",
+"pl": "drewno",
+"ex": "Postavili dům ze dřeva.",
+"exp": "Zbudowali dom z drewna."
+},
+{
+"id": "D-silnice",
+"l": "D",
+"cs": "silnice",
+"pl": "droga",
+"ex": "Silnice je zablokovaná.",
+"exp": "Droga jest zablokowana."
+},
+{
+"id": "D-drahy",
+"l": "D",
+"cs": "drahý",
+"pl": "drogi",
+"ex": "Tyto boty jsou velmi drahé.",
+"exp": "Te buty są bardzo drogie."
+},
+{
+"id": "D-druhy",
+"l": "D",
+"cs": "druhý",
+"pl": "drugi",
+"ex": "Je to můj druhý pobyt v Polsku.",
+"exp": "To mój drugi pobyt w Polsce."
+},
+{
+"id": "D-strom",
+"l": "D",
+"cs": "strom",
+"pl": "drzewo",
+"ex": "Tento strom je sto let starý.",
+"exp": "To drzewo ma sto lat."
+},
+{
+"id": "D-dvere",
+"l": "D",
+"cs": "dveře",
+"pl": "drzwi",
+"ex": "Dveře jsou zavřené.",
+"exp": "Drzwi są zamknięte."
+},
+{
+"id": "D-hrdy",
+"l": "D",
+"cs": "hrdý",
+"pl": "dumny",
+"ex": "Jsem hrdý na svého syna.",
+"exp": "Jestem dumny z mojego syna."
+},
+{
+"id": "D-hodne",
+"l": "D",
+"cs": "hodně",
+"pl": "dużo",
+"ex": "Dnes mám hodně práce.",
+"exp": "Mam dzisiaj dużo pracy."
+},
+{
+"id": "D-velky",
+"l": "D",
+"cs": "velký",
+"pl": "duży",
+"ex": "Mají velkou zahradu.",
+"exp": "Mają duży ogród."
+},
+{
+"id": "D-dva",
+"l": "D",
+"cs": "dva",
+"pl": "dwa",
+"ex": "Mám doma dva psy.",
+"exp": "Mam w domu dwa psy."
+},
+{
+"id": "D-koberec",
+"l": "D",
+"cs": "koberec",
+"pl": "dywan",
+"ex": "V obývacím pokoji leží velký koberec.",
+"exp": "W salonie leży duży dywan."
+},
+{
+"id": "D-dedecek",
+"l": "D",
+"cs": "dědeček",
+"pl": "dziadek",
+"ex": "Můj dědeček je velmi milý.",
+"exp": "Mój dziadek jest bardzo miły."
+},
+{
+"id": "D-fungovat",
+"l": "D",
+"cs": "fungovat",
+"pl": "działać",
+"ex": "Tento počítač nefunguje správně.",
+"exp": "Ten komputer nie działa poprawnie."
+},
+{
+"id": "D-dite",
+"l": "D",
+"cs": "dítě",
+"pl": "dziecko",
+"ex": "To dítě je velmi hodné.",
+"exp": "To dziecko jest bardzo grzeczne."
+},
+{
+"id": "D-dekuji",
+"l": "D",
+"cs": "děkuji",
+"pl": "dziękuję",
+"ex": "Děkuji za dárek.",
+"exp": "Dziękuję za prezent."
+},
+{
+"id": "D-delit-se",
+"l": "D",
+"cs": "dělit se",
+"pl": "dzielić się",
+"ex": "Rád se dělím o jídlo s ostatními.",
+"exp": "Lubię dzielić się jedzeniem z innymi."
+},
+{
+"id": "D-den",
+"l": "D",
+"cs": "den",
+"pl": "dzień",
+"ex": "Dnes je velmi slunečný den.",
+"exp": "Dziś jest bardzo słoneczny dzień."
+},
+{
+"id": "D-dobry-den",
+"l": "D",
+"cs": "dobrý den",
+"pl": "dzień dobry",
+"ex": "Každý den říkám sousedům dobrý den.",
+"exp": "Każdego dnia mówię sąsiadom dzień dobry."
+},
+{
+"id": "D-novinar",
+"l": "D",
+"cs": "novinář",
+"pl": "dziennikarz",
+"ex": "Novinář napsal zajímavý článek.",
+"exp": "Dziennikarz napisał ciekawy artykuł."
+},
+{
+"id": "D-deset",
+"l": "D",
+"cs": "deset",
+"pl": "dziesięć",
+"ex": "Na stole leží deset jablek.",
+"exp": "Na stole leży dziesięć jabłek."
+},
+{
+"id": "D-divka",
+"l": "D",
+"cs": "dívka",
+"pl": "dziewczyna",
+"ex": "Ta dívka je velmi schopná.",
+"exp": "Ta dziewczyna jest bardzo zdolna."
+},
+{
+"id": "D-devet",
+"l": "D",
+"cs": "devět",
+"pl": "dziewięć",
+"ex": "Mám devět čepic.",
+"exp": "Mam dziewięć czapek."
+},
+{
+"id": "D-dnes",
+"l": "D",
+"cs": "dnes",
+"pl": "dziś",
+"ex": "Dnes jdu do kina.",
+"exp": "Dziś idę do kina."
+},
+{
+"id": "D-podivny",
+"l": "D",
+"cs": "podivný",
+"pl": "dziwny",
+"ex": "Vyprávěl podivný příběh.",
+"exp": "Opowiedział dziwną historię."
+},
+{
+"id": "D-zvuk",
+"l": "D",
+"cs": "zvuk",
+"pl": "dźwięk",
+"ex": "Tento zvuk je velmi hlasitý.",
+"exp": "Ten dźwięk jest bardzo głośny."
+},
+{
+"id": "D-volat",
+"l": "D",
+"cs": "volat",
+"pl": "dzwonić",
+"ex": "Zavolám ti později.",
+"exp": "Zadzwonię do ciebie później."
+},
+{
+"id": "E-vzdelani",
+"l": "E",
+"cs": "vzdělání",
+"pl": "edukacja",
+"ex": "Vzdělání je velmi důležité.",
+"exp": "Edukacja jest bardzo ważna."
+},
+{
+"id": "E-ucinek",
+"l": "E",
+"cs": "účinek",
+"pl": "efekt",
+"ex": "Účinek této změny byl okamžitý.",
+"exp": "Efekt tej zmiany był natychmiastowy."
+},
+{
+"id": "E-zkouska",
+"l": "E",
+"cs": "zkouška",
+"pl": "egzamin",
+"ex": "V pátek budu mít zkoušku z matematiky.",
+"exp": "W piątek mam egzamin z matematyki."
+},
+{
+"id": "E-e-mail",
+"l": "E",
+"cs": "e-mail",
+"pl": "e-mail",
+"ex": "Poslal jsem ti e-mail s dokumenty.",
+"exp": "Wysłałem ci e-mail z dokumentami."
+},
+{
+"id": "F-tovarna",
+"l": "F",
+"cs": "továrna",
+"pl": "fabryka",
+"ex": "Tato továrna vyrábí automobily.",
+"exp": "Ta fabryka produkuje samochody."
+},
+{
+"id": "F-skutecnost",
+"l": "F",
+"cs": "skutečnost",
+"pl": "fakt",
+"ex": "Skutečnost, že vyhrál, všechny překvapila.",
+"exp": "Fakt, że wygrał, zaskoczył wszystkich."
+},
+{
+"id": "F-faktura",
+"l": "F",
+"cs": "faktura",
+"pl": "faktura",
+"ex": "Zaplatil jsem fakturu za elektřinu.",
+"exp": "Zapłaciłem fakturę za prąd."
+},
+{
+"id": "F-film",
+"l": "F",
+"cs": "film",
+"pl": "film",
+"ex": "Tento film získal mnoho ocenění.",
+"exp": "Ten film zdobył wiele nagród."
+},
+{
+"id": "F-finale",
+"l": "F",
+"cs": "finále",
+"pl": "finał",
+"ex": "Finále zápasu bude vysíláno živě.",
+"exp": "Finał meczu będzie transmitowany na żywo."
+},
+{
+"id": "F-fialovy",
+"l": "F",
+"cs": "fialový",
+"pl": "fioletowy",
+"ex": "Fialová je moje oblíbená barva.",
+"exp": "Fioletowy to mój ulubiony kolor."
+},
+{
+"id": "F-firma",
+"l": "F",
+"cs": "firma",
+"pl": "firma",
+"ex": "Firma zaměstnává více než 100 zaměstnanců.",
+"exp": "Firma zatrudnia ponad 100 pracowników."
+},
+{
+"id": "F-formular",
+"l": "F",
+"cs": "formulář",
+"pl": "formularz",
+"ex": "Formulář je dostupný online.",
+"exp": "Formularz jest dostępny online."
+},
+{
+"id": "F-fotograf",
+"l": "F",
+"cs": "fotograf",
+"pl": "fotograf",
+"ex": "Pracuje jako fotograf.",
+"exp": "Pracuje jako fotograf."
+},
+{
+"id": "F-hranolky",
+"l": "F",
+"cs": "hranolky",
+"pl": "frytki",
+"ex": "Můžeme udělat hranolky v troubě.",
+"exp": "Możemy zrobić frytki w piekarniku."
+},
+{
+"id": "F-dodavka",
+"l": "F",
+"cs": "dodávka",
+"pl": "furgonetka",
+"ex": "Dostal jsem dodávku jako služební auto.",
+"exp": "Dostałem furgonetkę jako samochód służbowy."
+},
+{
+"id": "G-galerie",
+"l": "G",
+"cs": "galerie",
+"pl": "galeria",
+"ex": "Galerie umění je o víkendech otevřená do pozdního večera.",
+"exp": "Galeria sztuki jest w weekendy otwarta do późna."
+},
+{
+"id": "G-garaz",
+"l": "G",
+"cs": "garáž",
+"pl": "garaż",
+"ex": "Potřebuji uklidit garáž.",
+"exp": "Muszę posprzątać garaż."
+},
+{
+"id": "G-oblek",
+"l": "G",
+"cs": "oblek",
+"pl": "garnitur",
+"ex": "Můj bratr si koupil nový oblek.",
+"exp": "Mój brat kupił nowy garnitur."
+},
+{
+"id": "G-plyn",
+"l": "G",
+"cs": "plyn",
+"pl": "gaz",
+"ex": "Koupili jsme nový plyn do grilu.",
+"exp": "Kupiliśmy nowy gaz do grilla."
+},
+{
+"id": "G-kdyz",
+"l": "G",
+"cs": "když",
+"pl": "gdy",
+"ex": "Rád čtu knihy, když prší.",
+"exp": "Lubię czytać książki, gdy pada deszcz."
+},
+{
+"id": "G-kde",
+"l": "G",
+"cs": "kde",
+"pl": "gdzie",
+"ex": "Kde je nejbližší stanice metra?",
+"exp": "Gdzie jest najbliższa stacja metra?"
+},
+{
+"id": "G-telocvik",
+"l": "G",
+"cs": "tělocvik",
+"pl": "gimnastyka",
+"ex": "Hodiny tělocviku začínají v 8.",
+"exp": "Zajęcia z gimnastyki zaczynają się o 8."
+},
+{
+"id": "G-hluboky",
+"l": "G",
+"cs": "hluboký",
+"pl": "głęboki",
+"ex": "Toto jezero je velmi hluboké.",
+"exp": "To jezioro jest bardzo głębokie."
+},
+{
+"id": "G-hladovy",
+"l": "G",
+"cs": "hladový",
+"pl": "głodny",
+"ex": "Jsem velmi hladový.",
+"exp": "Jestem bardzo głodny."
+},
+{
+"id": "G-hlas",
+"l": "G",
+"cs": "hlas",
+"pl": "głos",
+"ex": "Jeho hlas je velmi příjemný.",
+"exp": "Jego głos jest bardzo przyjemny."
+},
+{
+"id": "G-reproduktor",
+"l": "G",
+"cs": "reproduktor",
+"pl": "głośnik",
+"ex": "Zapínám reproduktor, když poslouchám hudbu.",
+"exp": "Włączam głośnik, kiedy słucham muzyki."
+},
+{
+"id": "G-hlasity",
+"l": "G",
+"cs": "hlasitý",
+"pl": "głośny",
+"ex": "To je velmi hlasitá hudba.",
+"exp": "To jest bardzo głośna muzyka."
+},
+{
+"id": "G-volit",
+"l": "G",
+"cs": "volit",
+"pl": "głosować",
+"ex": "Příští týden budu volit ve volbách.",
+"exp": "Będę głosować w wyborach w przyszłym tygodniu."
+},
+{
+"id": "G-hlava",
+"l": "G",
+"cs": "hlava",
+"pl": "głowa",
+"ex": "Jeho hlava je plná nápadů.",
+"exp": "Jego głowa jest pełna pomysłów."
+},
+{
+"id": "G-hlavni",
+"l": "G",
+"cs": "hlavní",
+"pl": "główny",
+"ex": "To je hlavní cíl naší cesty.",
+"exp": "To jest główny cel naszej podróży."
+},
+{
+"id": "G-hloupy",
+"l": "G",
+"cs": "hloupý",
+"pl": "głupi",
+"ex": "To byl hloupý nápad.",
+"exp": "To był głupi pomysł."
+},
+{
+"id": "G-hodina",
+"l": "G",
+"cs": "hodina",
+"pl": "godzina",
+"ex": "Za hodinu mám schůzku.",
+"exp": "Za godzinę mam spotkanie."
+},
+{
+"id": "G-horko",
+"l": "G",
+"cs": "horko",
+"pl": "gorąco",
+"ex": "Dnes je velmi horko.",
+"exp": "Dziś jest bardzo gorąco."
+},
+{
+"id": "G-horecka",
+"l": "G",
+"cs": "horečka",
+"pl": "gorączka",
+"ex": "Mám horečku, cítím se špatně.",
+"exp": "Mam gorączkę, czuję się źle."
+},
+{
+"id": "G-horsi",
+"l": "G",
+"cs": "horší",
+"pl": "gorszy",
+"ex": "To je horší nápad, než jsem si myslel.",
+"exp": "To gorszy pomysł, niż myślałem."
+},
+{
+"id": "G-hory",
+"l": "G",
+"cs": "hory",
+"pl": "góry",
+"ex": "Rád chodím po horách.",
+"exp": "Lubię chodzić po górach."
+},
+{
+"id": "G-horky",
+"l": "G",
+"cs": "hořký",
+"pl": "gorzki",
+"ex": "Káva je příliš hořká.",
+"exp": "Kawa jest za gorzka."
+},
+{
+"id": "G-host",
+"l": "G",
+"cs": "host",
+"pl": "gość",
+"ex": "Pozvali jsme hosty na zítřejší oběd.",
+"exp": "Zaprosiliśmy gości na jutrzejszy obiad."
+},
+{
+"id": "G-varit",
+"l": "G",
+"cs": "vařit",
+"pl": "gotować",
+"ex": "Dnes večer budu vařit večeři.",
+"exp": "Dziś wieczorem będę gotować kolację."
+},
+{
+"id": "G-hotovost",
+"l": "G",
+"cs": "hotovost",
+"pl": "gotówka",
+"ex": "Nepřijímají karty, pouze hotovost.",
+"exp": "Nie akceptują kart, tylko gotówkę."
+},
+{
+"id": "G-pripraveny",
+"l": "G",
+"cs": "připravený",
+"pl": "gotowy",
+"ex": "Jsem připravený k odchodu.",
+"exp": "Jestem gotowy do wyjścia."
+},
+{
+"id": "G-hra",
+"l": "G",
+"cs": "hra",
+"pl": "gra",
+"ex": "Chtěl bych si zahrát počítačovou hru.",
+"exp": "Chciałbym zagrać w grę komputerową."
+},
+{
+"id": "G-hrat",
+"l": "G",
+"cs": "hrát",
+"pl": "grać",
+"ex": "Rád hraji na kytaru.",
+"exp": "Lubię grać na gitarze."
+},
+{
+"id": "G-grafika",
+"l": "G",
+"cs": "grafika",
+"pl": "grafika",
+"ex": "Studuji počítačovou grafiku na univerzitě.",
+"exp": "Studiuję grafikę komputerową na uniwersytecie."
+},
+{
+"id": "G-tlusty",
+"l": "G",
+"cs": "tlustý",
+"pl": "gruby",
+"ex": "Ten sešit je velmi tlustý.",
+"exp": "Ten zeszyt jest bardzo gruby."
+},
+{
+"id": "G-prosinec",
+"l": "G",
+"cs": "prosinec",
+"pl": "grudzień",
+"ex": "V prosinci slavíme Vánoce.",
+"exp": "W grudniu świętujemy Boże Narodzenie."
+},
+{
+"id": "G-skupina",
+"l": "G",
+"cs": "skupina",
+"pl": "grupa",
+"ex": "Naše skupina vyhrála soutěž.",
+"exp": "Nasza grupa wygrała konkurs."
+},
+{
+"id": "G-hvezda",
+"l": "G",
+"cs": "hvězda",
+"pl": "gwiazda",
+"ex": "Dívali jsme se na hvězdy dalekohledem.",
+"exp": "Patrzyliśmy na gwiazdy przez teleskop."
+},
+{
+"id": "H-halloween",
+"l": "H",
+"cs": "Halloween",
+"pl": "Halloween",
+"ex": "Na Halloween se převlékám za upíra.",
+"exp": "Na Halloween przebieram się za wampira."
+},
+{
+"id": "H-hluk",
+"l": "H",
+"cs": "hluk",
+"pl": "hałas",
+"ex": "Hluk z ulice mi vadí v práci.",
+"exp": "Hałas z ulicy przeszkadza mi w pracy."
+},
+{
+"id": "H-obchod",
+"l": "H",
+"cs": "obchod",
+"pl": "handel",
+"ex": "Zajímáš se o obchod?",
+"exp": "Interesujesz się handlem?"
+},
+{
+"id": "H-heslo",
+"l": "H",
+"cs": "heslo",
+"pl": "hasło",
+"ex": "Zapomněl jsem heslo k účtu.",
+"exp": "Zapomniałem hasła do konta."
+},
+{
+"id": "H-caj",
+"l": "H",
+"cs": "čaj",
+"pl": "herbata",
+"ex": "Dáš si šálek čaje?",
+"exp": "Chcesz filiżankę herbaty?"
+},
+{
+"id": "H-historie",
+"l": "H",
+"cs": "historie",
+"pl": "historia",
+"ex": "Historie Polska je velmi zajímavá.",
+"exp": "Historia Polski jest bardzo interesująca."
+},
+{
+"id": "H-hostel",
+"l": "H",
+"cs": "hostel",
+"pl": "hostel",
+"ex": "Ubytovali jsme se v hostelu na několik nocí.",
+"exp": "Zatrzymaliśmy się w hostelu na kilka nocy."
+},
+{
+"id": "H-hotel",
+"l": "H",
+"cs": "hotel",
+"pl": "hotel",
+"ex": "Neměli jsme rezervaci v tomto hotelu.",
+"exp": "Nie mieliśmy rezerwacji w tym hotelu."
+},
+{
+"id": "I-a",
+"l": "I",
+"cs": "a",
+"pl": "i",
+"ex": "Mám rád kávu a čaj.",
+"exp": "Lubię kawę i herbatę."
+},
+{
+"id": "I-kolik",
+"l": "I",
+"cs": "kolik",
+"pl": "ile",
+"ex": "Kolik ti je let?",
+"exp": "Ile masz lat?"
+},
+{
+"id": "I-mnozstvi",
+"l": "I",
+"cs": "množství",
+"pl": "ilość",
+"ex": "Množství práce, kterou musím udělat, je obrovské.",
+"exp": "Ilość pracy, którą muszę wykonać, jest ogromna."
+},
+{
+"id": "I-jmeno",
+"l": "I",
+"cs": "jméno",
+"pl": "imię",
+"ex": "Zapisuji si tvoje jméno do zápisníku.",
+"exp": "Zapisuję twoje imię w notesie."
+},
+{
+"id": "I-oslava",
+"l": "I",
+"cs": "oslava",
+"pl": "impreza",
+"ex": "Zítra budeme mít v práci malou oslavu.",
+"exp": "Jutro w pracy urządzamy małą imprezę."
+},
+{
+"id": "I-informace",
+"l": "I",
+"cs": "informace",
+"pl": "informacja",
+"ex": "Potřebuji více informací k tomuto tématu.",
+"exp": "Potrzebuję więcej informacji na ten temat."
+},
+{
+"id": "I-informatik",
+"l": "I",
+"cs": "informatik",
+"pl": "informatyk",
+"ex": "Zaměstnali jsme nového informatika.",
+"exp": "Zatrudniliśmy nowego informatyka."
+},
+{
+"id": "I-informovat",
+"l": "I",
+"cs": "informovat",
+"pl": "informować",
+"ex": "Informuji vás, že schůzka byla zrušena.",
+"exp": "Informuję cię, że spotkanie zostało odwołane."
+},
+{
+"id": "I-jiny",
+"l": "I",
+"cs": "jiný",
+"pl": "inny",
+"ex": "Máš jiný nápad?",
+"exp": "Masz inny pomysł?"
+},
+{
+"id": "I-inteligentni",
+"l": "I",
+"cs": "inteligentní",
+"pl": "inteligentny",
+"ex": "Je to velmi inteligentní osoba.",
+"exp": "To bardzo inteligentna osoba."
+},
+{
+"id": "I-internet",
+"l": "I",
+"cs": "internet",
+"pl": "internet",
+"ex": "Mám doma rychlý internet.",
+"exp": "Mam w domu szybki internet."
+},
+{
+"id": "I-inzenyr",
+"l": "I",
+"cs": "inženýr",
+"pl": "inżynier",
+"ex": "Chtěl bych být inženýrem.",
+"exp": "Chciałbym być inżynierem."
+},
+{
+"id": "I-jit",
+"l": "I",
+"cs": "jít",
+"pl": "iść",
+"ex": "Musím jít do obchodu.",
+"exp": "Muszę iść do sklepu."
+},
+{
+"id": "J-ja",
+"l": "J",
+"cs": "já",
+"pl": "ja",
+"ex": "Já mám rád jablka.",
+"exp": "Ja lubię jabłka."
+},
+{
+"id": "J-jablko",
+"l": "J",
+"cs": "jablko",
+"pl": "jabłko",
+"ex": "Toto jablko je velmi sladké.",
+"exp": "To jabłko jest bardzo słodkie."
+},
+{
+"id": "J-vejce",
+"l": "J",
+"cs": "vejce",
+"pl": "jajko",
+"ex": "Koupila si vejce.",
+"exp": "Kupiła sobie jajka."
+},
+{
+"id": "J-jak",
+"l": "J",
+"cs": "jak",
+"pl": "jak",
+"ex": "Nevím, jak to udělat.",
+"exp": "Nie wiem, jak to zrobić."
+},
+{
+"id": "J-nejaky",
+"l": "J",
+"cs": "nějaký",
+"pl": "jakiś",
+"ex": "Máš nějaký problém?",
+"exp": "Masz jakiś problem?"
+},
+{
+"id": "J-svetly",
+"l": "J",
+"cs": "světlý",
+"pl": "jasny",
+"ex": "To je velmi světlý pokoj.",
+"exp": "To jest bardzo jasny pokój."
+},
+{
+"id": "J-jet",
+"l": "J",
+"cs": "jet",
+"pl": "jechać",
+"ex": "Musím jet do práce autem.",
+"exp": "Muszę jechać do pracy samochodem."
+},
+{
+"id": "J-jeden",
+"l": "J",
+"cs": "jeden",
+"pl": "jeden",
+"ex": "Mám jen jeden volný den v týdnu.",
+"exp": "Mam tylko jeden wolny dzień w tygodniu."
+},
+{
+"id": "J-jidlo",
+"l": "J",
+"cs": "jídlo",
+"pl": "jedzenie",
+"ex": "Miluji italské jídlo.",
+"exp": "Uwielbiam włoskie jedzenie."
+},
+{
+"id": "J-jeho",
+"l": "J",
+"cs": "jeho",
+"pl": "jego",
+"ex": "To je jeho kniha.",
+"exp": "To jest jego książka."
+},
+{
+"id": "J-jeji",
+"l": "J",
+"cs": "její",
+"pl": "jej",
+"ex": "To jsou její nové šaty.",
+"exp": "To jest jej nowa sukienka."
+},
+{
+"id": "J-jist",
+"l": "J",
+"cs": "jíst",
+"pl": "jeść",
+"ex": "Musím jíst méně sladkostí.",
+"exp": "Muszę jeść mniej słodyczy."
+},
+{
+"id": "J-podzim",
+"l": "J",
+"cs": "podzim",
+"pl": "jesień",
+"ex": "Podzim je moje oblíbené roční období.",
+"exp": "Jesień to moja ulubiona pora roku."
+},
+{
+"id": "J-jeste-jednou",
+"l": "J",
+"cs": "ještě jednou",
+"pl": "jeszcze raz",
+"ex": "Udělej to ještě jednou.",
+"exp": "Zrób to jeszcze raz."
+},
+{
+"id": "J-jezdit",
+"l": "J",
+"cs": "jezdit",
+"pl": "jeździć",
+"ex": "Rád jezdím autem po městě.",
+"exp": "Lubię jeździć samochodem po mieście."
+},
+{
+"id": "J-jezero",
+"l": "J",
+"cs": "jezero",
+"pl": "jezioro",
+"ex": "Viděl jsem krásné jezero v horách.",
+"exp": "Widziałem piękne jezioro w górach."
+},
+{
+"id": "J-joga",
+"l": "J",
+"cs": "jóga",
+"pl": "joga",
+"ex": "Každé ráno cvičím jógu.",
+"exp": "Codziennie rano robię jogę."
+},
+{
+"id": "J-zitra",
+"l": "J",
+"cs": "zítra",
+"pl": "jutro",
+"ex": "Co děláš zítra večer?",
+"exp": "Co robisz jutro wieczorem?"
+},
+{
+"id": "K-kalendar",
+"l": "K",
+"cs": "kalendář",
+"pl": "kalendarz",
+"ex": "Kalendář na rok 2025 je už dostupný.",
+"exp": "Kalendarz na rok 2025 jest już dostępny."
+},
+{
+"id": "K-kamen",
+"l": "K",
+"cs": "kámen",
+"pl": "kamień",
+"ex": "Našel jsem na pláži malý kámen.",
+"exp": "Znalazłem mały kamień na plaży."
+},
+{
+"id": "K-pohovka",
+"l": "K",
+"cs": "pohovka",
+"pl": "kanapa",
+"ex": "Ta pohovka je velmi pohodlná.",
+"exp": "Ta kanapa jest bardzo wygodna."
+},
+{
+"id": "K-sendvic",
+"l": "K",
+"cs": "sendvič",
+"pl": "kanapka",
+"ex": "Chceš sendvič s vejcem?",
+"exp": "Chcesz kanapkę z jajkiem?"
+},
+{
+"id": "K-koupel",
+"l": "K",
+"cs": "koupel",
+"pl": "kąpiel",
+"ex": "Po práci si rád dám horkou koupel.",
+"exp": "Po pracy lubię wziąć gorącą kąpiel."
+},
+{
+"id": "K-kariera",
+"l": "K",
+"cs": "kariéra",
+"pl": "kariera",
+"ex": "Jeho kariéra je velmi působivá.",
+"exp": "Jego kariera jest bardzo imponująca."
+},
+{
+"id": "K-debetni-karta",
+"l": "K",
+"cs": "debetní karta",
+"pl": "karta debetowa",
+"ex": "Zaplatil jsem za nákupy debetní kartou.",
+"exp": "Zapłaciłem za zakupy kartą debetową."
+},
+{
+"id": "K-kreditni-karta",
+"l": "K",
+"cs": "kreditní karta",
+"pl": "karta kredytowa",
+"ex": "Máš kreditní kartu?",
+"exp": "Masz kartę kredytową?"
+},
+{
+"id": "K-list-papiru",
+"l": "K",
+"cs": "list papíru",
+"pl": "kartka",
+"ex": "Na psacím stole leží čistý list papíru.",
+"exp": "Na biurku leży czysta kartka papieru."
+},
+{
+"id": "K-pokladna",
+"l": "K",
+"cs": "pokladna",
+"pl": "kasa",
+"ex": "Pokladna v obchodě byla zavřená.",
+"exp": "Kasa w sklepie była zamknięta."
+},
+{
+"id": "K-pokladni",
+"l": "K",
+"cs": "pokladní",
+"pl": "kasjer",
+"ex": "Byl jsem pokladní v potravinách.",
+"exp": "Byłem kasjerem w sklepie spożywczym."
+},
+{
+"id": "K-kasel",
+"l": "K",
+"cs": "kašel",
+"pl": "kaszel",
+"ex": "Celý den mám silný kašel.",
+"exp": "Mam silny kaszel przez cały dzień."
+},
+{
+"id": "K-ryma",
+"l": "K",
+"cs": "rýma",
+"pl": "katar",
+"ex": "Od rána mě trápí silná rýma.",
+"exp": "Od rana męczy mnie silny katar."
+},
+{
+"id": "K-kava",
+"l": "K",
+"cs": "káva",
+"pl": "kawa",
+"ex": "Objednal jsem si šálek kávy.",
+"exp": "Zamówiłem filiżankę kawy."
+},
+{
+"id": "K-kousek",
+"l": "K",
+"cs": "kousek",
+"pl": "kawałek",
+"ex": "Sněz kousek koláče.",
+"exp": "Zjedz kawałek ciasta."
+},
+{
+"id": "K-kavarna",
+"l": "K",
+"cs": "kavárna",
+"pl": "kawiarnia",
+"ex": "Sejdeme se v kavárně na rohu.",
+"exp": "Spotkajmy się w kawiarni na rogu."
+},
+{
+"id": "K-kazdy",
+"l": "K",
+"cs": "každý",
+"pl": "każdy",
+"ex": "Každá vteřina tohoto filmu je zajímavá.",
+"exp": "Każda sekunda tego filmu jest interesująca."
+},
+{
+"id": "K-kdy",
+"l": "K",
+"cs": "kdy",
+"pl": "kiedy",
+"ex": "Kdy začínáš práci?",
+"exp": "Kiedy zaczynasz pracę?"
+},
+{
+"id": "K-nekdy-v-budoucnu",
+"l": "K",
+"cs": "někdy (v budoucnu)",
+"pl": "kiedyś",
+"ex": "Někdy se zase setkáme.",
+"exp": "Kiedyś spotkamy się znowu."
+},
+{
+"id": "K-ridic",
+"l": "K",
+"cs": "řidič",
+"pl": "kierowca",
+"ex": "Řidič autobusu přijel přesně na čas.",
+"exp": "Kierowca autobusu przyjechał punktualnie."
+},
+{
+"id": "K-smer",
+"l": "K",
+"cs": "směr",
+"pl": "kierunek",
+"ex": "Jdi tímto směrem a brzy dorazíš k cíli.",
+"exp": "Idź w tym kierunku, a szybko dotrzesz do celu."
+},
+{
+"id": "K-kino",
+"l": "K",
+"cs": "kino",
+"pl": "kino",
+"ex": "Půjdeme v pátek do kina.",
+"exp": "Pójdźmy do kina w piątek."
+},
+{
+"id": "K-trida",
+"l": "K",
+"cs": "třída",
+"pl": "klasa",
+"ex": "Třída má 25 žáků.",
+"exp": "Klasa liczy 25 uczniów."
+},
+{
+"id": "K-klavesnice",
+"l": "K",
+"cs": "klávesnice",
+"pl": "klawiatura",
+"ex": "Potřebuji novou klávesnici.",
+"exp": "Potrzebuję nowej klawiatury."
+},
+{
+"id": "K-zakaznik",
+"l": "K",
+"cs": "zákazník",
+"pl": "klient",
+"ex": "To je můj oblíbený zákazník.",
+"exp": "To mój ulubiony klient."
+},
+{
+"id": "K-klic",
+"l": "K",
+"cs": "klíč",
+"pl": "klucz",
+"ex": "Ztratila jsem klíč od auta.",
+"exp": "Zgubiłam klucz do samochodu."
+},
+{
+"id": "K-lez",
+"l": "K",
+"cs": "lež",
+"pl": "kłamstwo",
+"ex": "Lež není řešením problému.",
+"exp": "Kłamstwo nie jest rozwiązaniem problemu."
+},
+{
+"id": "K-potize",
+"l": "K",
+"cs": "potíže",
+"pl": "kłopoty",
+"ex": "Měl potíže ve škole.",
+"exp": "Miał kłopoty w szkole."
+},
+{
+"id": "K-knedlik",
+"l": "K",
+"cs": "knedlík",
+"pl": "knedel",
+"ex": "Dnes k obědu sním chutné knedlíky.",
+"exp": "Dzisiaj na obiad zjem pyszne knedle."
+},
+{
+"id": "K-zena",
+"l": "K",
+"cs": "žena",
+"pl": "kobieta",
+"ex": "To je velmi milá žena.",
+"exp": "To bardzo miła kobieta."
+},
+{
+"id": "K-milovat",
+"l": "K",
+"cs": "milovat",
+"pl": "kochać",
+"ex": "Vždy tě budu milovat.",
+"exp": "Zawsze będę cię kochać."
+},
+{
+"id": "K-vecere",
+"l": "K",
+"cs": "večeře",
+"pl": "kolacja",
+"ex": "Snědli jsme chutnou večeři v restauraci.",
+"exp": "Zjedliśmy pyszną kolację w restauracji."
+},
+{
+"id": "K-nausnice",
+"l": "K",
+"cs": "náušnice",
+"pl": "kolczyki",
+"ex": "K narozeninám jsem dostala krásné náušnice.",
+"exp": "Na urodziny dostałam piękne kolczyki."
+},
+{
+"id": "K-kolega",
+"l": "K",
+"cs": "kolega",
+"pl": "kolega",
+"ex": "Potkal jsem svého kolegu v kavárně.",
+"exp": "Spotkałem mojego kolegę w kawiarni."
+},
+{
+"id": "K-fronta",
+"l": "K",
+"cs": "fronta",
+"pl": "kolejka",
+"ex": "Čekali jsme v dlouhé frontě na lístky.",
+"exp": "Czekaliśmy w długiej kolejce po bilety."
+},
+{
+"id": "K-kolegyne",
+"l": "K",
+"cs": "kolegyně",
+"pl": "koleżanka",
+"ex": "Mám kolegyni, která bydlí v Londýně.",
+"exp": "Mam koleżankę, która mieszka w Londynie."
+},
+{
+"id": "K-barva",
+"l": "K",
+"cs": "barva",
+"pl": "kolor",
+"ex": "Moje oblíbená barva je modrá.",
+"exp": "Mój ulubiony kolor to niebieski."
+},
+{
+"id": "K-pocitac",
+"l": "K",
+"cs": "počítač",
+"pl": "komputer",
+"ex": "Potřebuji nový počítač do práce.",
+"exp": "Potrzebuję nowego komputera do pracy."
+},
+{
+"id": "K-kun",
+"l": "K",
+"cs": "kůň",
+"pl": "koń",
+"ex": "Můj kůň se jmenuje Lucky.",
+"exp": "Mój koń ma na imię Lucky."
+},
+{
+"id": "K-koncert",
+"l": "K",
+"cs": "koncert",
+"pl": "koncert",
+"ex": "Ten koncert byl úžasný.",
+"exp": "Ten koncert był niesamowity."
+},
+{
+"id": "K-koncit",
+"l": "K",
+"cs": "končit",
+"pl": "kończyć",
+"ex": "Musím skončit práci před sedmnáctou.",
+"exp": "Muszę skończyć pracę przed 17:00."
+},
+{
+"id": "K-konak",
+"l": "K",
+"cs": "koňak",
+"pl": "koniak",
+"ex": "Včera večer jsem vypil skleničku koňaku.",
+"exp": "Wczoraj wieczorem wypiłem kieliszek koniaku."
+},
+{
+"id": "K-konec",
+"l": "K",
+"cs": "konec",
+"pl": "koniec",
+"ex": "To je konec naší cesty.",
+"exp": "To już koniec naszej podróży."
+},
+{
+"id": "K-ucet-v-bance",
+"l": "K",
+"cs": "účet (v bance)",
+"pl": "konto",
+"ex": "Založil jsem si účet v bance.",
+"exp": "Założyłem nowe konto w banku."
+},
+{
+"id": "K-dopravni-zacpa",
+"l": "K",
+"cs": "dopravní zácpa",
+"pl": "korek",
+"ex": "Na silnici se znovu vytvořila dopravní zácpa.",
+"exp": "Na drodze znowu utworzył się korek."
+},
+{
+"id": "K-kost",
+"l": "K",
+"cs": "kost",
+"pl": "kość",
+"ex": "Během vykopávek byla nalezena stará kost.",
+"exp": "Podczas wykopalisk znaleziono starą kość."
+},
+{
+"id": "K-kostel",
+"l": "K",
+"cs": "kostel",
+"pl": "kościół",
+"ex": "Kostel v našem městě je velmi starý.",
+"exp": "Kościół w naszym mieście jest bardzo stary."
+},
+{
+"id": "K-kosmeticka-tasticka",
+"l": "K",
+"cs": "kosmetická taštička",
+"pl": "kosmetyczka",
+"ex": "Mám novou kosmetickou taštičku.",
+"exp": "Mam nową kosmetyczkę."
+},
+{
+"id": "K-plavky",
+"l": "K",
+"cs": "plavky",
+"pl": "kostium kąpielowy",
+"ex": "Koupila jsem si nové plavky na prázdniny.",
+"exp": "Kupiłam nowy kostium kąpielowy na wakacje."
+},
+{
+"id": "K-kosile",
+"l": "K",
+"cs": "košile",
+"pl": "koszula",
+"ex": "Rád nosím kostkované košile.",
+"exp": "Lubię nosić koszule w kratę."
+},
+{
+"id": "K-tricko",
+"l": "K",
+"cs": "tričko",
+"pl": "koszulka",
+"ex": "Ztratil jsem své nové tričko.",
+"exp": "Zgubiłem moją nową koszulkę."
+},
+{
+"id": "K-basketbal",
+"l": "K",
+"cs": "basketbal",
+"pl": "koszykówka",
+"ex": "Basketbal je můj oblíbený sport.",
+"exp": "Koszykówka to mój ulubiony sport."
+},
+{
+"id": "K-kocka",
+"l": "K",
+"cs": "kočka",
+"pl": "kot",
+"ex": "Moje kočka ráda spí na pohovce.",
+"exp": "Mój kot lubi spać na kanapie."
+},
+{
+"id": "K-zeme",
+"l": "K",
+"cs": "země",
+"pl": "kraj",
+"ex": "V jaké zemi bys chtěl bydlet?",
+"exp": "W jakim kraju chciałbyś mieszkać?"
+},
+{
+"id": "K-krast",
+"l": "K",
+"cs": "krást",
+"pl": "kraść",
+"ex": "Krást se nesmí.",
+"exp": "Nie wolno kraść."
+},
+{
+"id": "K-uver",
+"l": "K",
+"cs": "úvěr",
+"pl": "kredyt",
+"ex": "Snažím se splatit úvěr.",
+"exp": "Staram się spłacić kredyt."
+},
+{
+"id": "K-krev",
+"l": "K",
+"cs": "krev",
+"pl": "krew",
+"ex": "Krev je červená.",
+"exp": "Krew jest czerwona."
+},
+{
+"id": "K-pribuzny",
+"l": "K",
+"cs": "příbuzný",
+"pl": "krewny",
+"ex": "Můj příbuzný bydlí v Krakově.",
+"exp": "Mój krewny mieszka w Krakowie."
+},
+{
+"id": "K-krajet",
+"l": "K",
+"cs": "krájet",
+"pl": "kroić",
+"ex": "Babička krájela vnučce jablko.",
+"exp": "Babcia kroiła wnuczce jabłko."
+},
+{
+"id": "K-kralovna",
+"l": "K",
+"cs": "královna",
+"pl": "królowa",
+"ex": "Královna je v britské kultuře často přítomná postava.",
+"exp": "Królowa to postać często obecna w kulturze brytyjskiej."
+},
+{
+"id": "K-kratky",
+"l": "K",
+"cs": "krátký",
+"pl": "krótki",
+"ex": "Byl to velmi krátký film.",
+"exp": "To był bardzo krótki film."
+},
+{
+"id": "K-zidle",
+"l": "K",
+"cs": "židle",
+"pl": "krzesło",
+"ex": "Prosím, posaď se na židli.",
+"exp": "Proszę, usiądź na krześle."
+},
+{
+"id": "K-kniha",
+"l": "K",
+"cs": "kniha",
+"pl": "książka",
+"ex": "Koupila jsem si novou knihu.",
+"exp": "Kupiłam nową książkę."
+},
+{
+"id": "K-mesic-na-obloze",
+"l": "K",
+"cs": "měsíc (na obloze)",
+"pl": "księżyc",
+"ex": "Večer se dlouho dívám na měsíc.",
+"exp": "Wieczorem długo patrzę na księżyc."
+},
+{
+"id": "K-tvar",
+"l": "K",
+"cs": "tvar",
+"pl": "kształt",
+"ex": "Tvar této budovy je velmi moderní.",
+"exp": "Kształt tego budynku jest bardzo nowoczesny."
+},
+{
+"id": "K-kdo",
+"l": "K",
+"cs": "kdo",
+"pl": "kto",
+"ex": "Kdo to udělal?",
+"exp": "Kto to zrobił?"
+},
+{
+"id": "K-ktery",
+"l": "K",
+"cs": "který",
+"pl": "który",
+"ex": "Který film chceš vidět?",
+"exp": "Który film chcesz obejrzeć?"
+},
+{
+"id": "K-nekdo",
+"l": "K",
+"cs": "někdo",
+"pl": "ktoś",
+"ex": "Někdo zaklepal na dveře.",
+"exp": "Ktoś zapukał do drzwi."
+},
+{
+"id": "K-hrnek",
+"l": "K",
+"cs": "hrnek",
+"pl": "kubek",
+"ex": "Našel jsem svůj oblíbený hrnek.",
+"exp": "Znalazłem mój ulubiony kubek."
+},
+{
+"id": "K-kuchar",
+"l": "K",
+"cs": "kuchař",
+"pl": "kucharz",
+"ex": "Kuchař připravil chutnou polévku.",
+"exp": "Kucharz przygotował smaczną zupę."
+},
+{
+"id": "K-kuchyne",
+"l": "K",
+"cs": "kuchyně",
+"pl": "kuchnia",
+"ex": "Mám doma novou kuchyň.",
+"exp": "Mam w domu nową kuchnię."
+},
+{
+"id": "K-kultura",
+"l": "K",
+"cs": "kultura",
+"pl": "kultura",
+"ex": "Rád poznávám různé kultury.",
+"exp": "Lubię poznawać różne kultury."
+},
+{
+"id": "K-kupovat",
+"l": "K",
+"cs": "kupovat",
+"pl": "kupować",
+"ex": "Koupili jsme novou televizi.",
+"exp": "Kupiliśmy nowy telewizor."
+},
+{
+"id": "K-kure",
+"l": "K",
+"cs": "kuře",
+"pl": "kurczak",
+"ex": "K obědu budu mít kuře se zeleninou.",
+"exp": "Na obiad będę miał kurczaka z warzywami."
+},
+{
+"id": "K-kuryr",
+"l": "K",
+"cs": "kurýr",
+"pl": "kurier",
+"ex": "Kurýr doručil balík v deset ráno.",
+"exp": "Kurier dostarczył paczkę o 10 rano."
+},
+{
+"id": "K-kurz",
+"l": "K",
+"cs": "kurz",
+"pl": "kurs",
+"ex": "Plánuješ se zúčastnit kurzu fotografie?",
+"exp": "Planujesz wziąć udział w kursie fotografii?"
+},
+{
+"id": "K-bunda",
+"l": "K",
+"cs": "bunda",
+"pl": "kurtka",
+"ex": "Tato bunda je velmi teplá.",
+"exp": "Ta kurtka jest bardzo ciepła."
+},
+{
+"id": "K-bratranec",
+"l": "K",
+"cs": "bratranec",
+"pl": "kuzyn",
+"ex": "Můj bratranec bydlí v Krakově.",
+"exp": "Mój kuzyn mieszka w Krakowie."
+},
+{
+"id": "K-sestrenice",
+"l": "K",
+"cs": "sestřenice",
+"pl": "kuzynka",
+"ex": "Moje sestřenice chodí do školy každý den.",
+"exp": "Moja kuzynka codziennie chodzi do szkoły."
+},
+{
+"id": "K-kysely",
+"l": "K",
+"cs": "kyselý",
+"pl": "kwaśny",
+"ex": "Tento citron je velmi kyselý.",
+"exp": "Ta cytryna jest bardzo kwaśna."
+},
+{
+"id": "K-kvetiny",
+"l": "K",
+"cs": "květiny",
+"pl": "kwiaty",
+"ex": "Koupili jsme květiny jako dárek.",
+"exp": "Kupiliśmy kwiaty na prezent."
+},
+{
+"id": "K-duben",
+"l": "K",
+"cs": "duben",
+"pl": "kwiecień",
+"ex": "V dubnu je ještě trochu zima.",
+"exp": "W kwietniu jest jeszcze trochę zimno."
+},
+{
+"id": "K-castka",
+"l": "K",
+"cs": "částka",
+"pl": "kwota",
+"ex": "Celková částka za nákupy činí 100 zlotých.",
+"exp": "Całkowita kwota za zakupy wynosi 100 zł."
+},
+{
+"id": "L-lampa",
+"l": "L",
+"cs": "lampa",
+"pl": "lampa",
+"ex": "Koupil jsem novou lampu do ložnice.",
+"exp": "Kupiłem nową lampę do sypialni."
+},
+{
+"id": "L-notebook-prenosny-pocitac",
+"l": "L",
+"cs": "notebook, přenosný počítač",
+"pl": "laptop",
+"ex": "Můj přenosný počítač je velmi rychlý.",
+"exp": "Mój laptop jest bardzo szybki."
+},
+{
+"id": "L-les",
+"l": "L",
+"cs": "les",
+"pl": "las",
+"ex": "V lese je velmi ticho a klid.",
+"exp": "W lesie jest bardzo cicho i spokojnie."
+},
+{
+"id": "L-letat",
+"l": "L",
+"cs": "létat",
+"pl": "latać",
+"ex": "Chtěl bych se někdy naučit létat.",
+"exp": "Chciałbym kiedyś nauczyć się latać."
+},
+{
+"id": "L-leto",
+"l": "L",
+"cs": "léto",
+"pl": "lato",
+"ex": "Léto je moje oblíbené roční období.",
+"exp": "Lato to moja ulubiona pora roku."
+},
+{
+"id": "L-lekar",
+"l": "L",
+"cs": "lékař",
+"pl": "lekarz",
+"ex": "Můj lékař je velmi milý.",
+"exp": "Mój lekarz jest bardzo miły."
+},
+{
+"id": "L-lekce",
+"l": "L",
+"cs": "lekce",
+"pl": "lekcja",
+"ex": "Lekce angličtiny je v devět hodin.",
+"exp": "Lekcja angielskiego jest o dziewiątej."
+},
+{
+"id": "L-lehky",
+"l": "L",
+"cs": "lehký",
+"pl": "lekki",
+"ex": "Ta taška je velmi lehká.",
+"exp": "Ta torba jest bardzo lekka."
+},
+{
+"id": "L-liny",
+"l": "L",
+"cs": "líný",
+"pl": "leniwy",
+"ex": "Je trochu líný, nikdy neuklízí.",
+"exp": "Jest trochę leniwy, nigdy nie sprząta."
+},
+{
+"id": "L-lepsi",
+"l": "L",
+"cs": "lepší",
+"pl": "lepszy",
+"ex": "Tento film je lepší než ten předchozí.",
+"exp": "Ten film jest lepszy od poprzedniego."
+},
+{
+"id": "L-lezet",
+"l": "L",
+"cs": "ležet",
+"pl": "leżeć",
+"ex": "Celý den ležel na gauči.",
+"exp": "Leżał na kanapie przez cały dzień."
+},
+{
+"id": "L-pocitat",
+"l": "L",
+"cs": "počítat",
+"pl": "liczyć",
+"ex": "Počítej do deseti.",
+"exp": "Policz do dziesięciu."
+},
+{
+"id": "L-cara",
+"l": "L",
+"cs": "čára",
+"pl": "linia",
+"ex": "Nakresli rovnou čáru.",
+"exp": "Narysuj prostą linię."
+},
+{
+"id": "L-cervenec",
+"l": "L",
+"cs": "červenec",
+"pl": "lipiec",
+"ex": "V červenci pořádáme piknik v parku.",
+"exp": "W lipcu organizujemy piknik w parku."
+},
+{
+"id": "L-dopis",
+"l": "L",
+"cs": "dopis",
+"pl": "list",
+"ex": "Poslal jsem dopis svému příteli.",
+"exp": "Wysłałem list do mojego przyjaciela."
+},
+{
+"id": "L-listopad",
+"l": "L",
+"cs": "listopad",
+"pl": "listopad",
+"ex": "Narozeniny mého bratra jsou v listopadu.",
+"exp": "Urodziny mojego brata są w listopadzie."
+},
+{
+"id": "L-led",
+"l": "L",
+"cs": "led",
+"pl": "lód",
+"ex": "Na jezeře je silný led.",
+"exp": "Na jeziorze jest gruby lód."
+},
+{
+"id": "L-lednice",
+"l": "L",
+"cs": "lednice",
+"pl": "lodówka",
+"ex": "V lednici je mléko a sýr.",
+"exp": "W lodówce jest mleko i ser."
+},
+{
+"id": "L-lokalita",
+"l": "L",
+"cs": "lokalita",
+"pl": "lokalizacja",
+"ex": "Tato lokalita je velmi dobrá.",
+"exp": "Ta lokalizacja jest bardzo dobra."
+},
+{
+"id": "L-letiste",
+"l": "L",
+"cs": "letiště",
+"pl": "lotnisko",
+"ex": "Sejdeme se na letišti.",
+"exp": "Spotkamy się na lotnisku."
+},
+{
+"id": "L-nebo",
+"l": "L",
+"cs": "nebo",
+"pl": "lub",
+"ex": "Můžeš to udělat teď nebo později.",
+"exp": "Możesz zrobić to teraz lub później."
+},
+{
+"id": "L-mit-rad",
+"l": "L",
+"cs": "mít rád",
+"pl": "lubić",
+"ex": "Má rád akční filmy.",
+"exp": "Lubi filmy akcji."
+},
+{
+"id": "L-lide",
+"l": "L",
+"cs": "lidé",
+"pl": "ludzie",
+"ex": "Lidé v tomto městě jsou velmi milí.",
+"exp": "Ludzie w tym mieście są bardzo mili."
+},
+{
+"id": "L-zrcadlo",
+"l": "L",
+"cs": "zrcadlo",
+"pl": "lustro",
+"ex": "Každé ráno se prohlížím v zrcadle.",
+"exp": "Codziennie rano przeglądam się w lustrze."
+},
+{
+"id": "L-unor",
+"l": "L",
+"cs": "únor",
+"pl": "luty",
+"ex": "V únoru často sněží.",
+"exp": "W lutym często pada śnieg."
+},
+{
+"id": "L-hezky",
+"l": "L",
+"cs": "hezký",
+"pl": "ładny",
+"ex": "Dnes je hezké počasí.",
+"exp": "Dziś jest ładna pogoda."
+},
+{
+"id": "L-nabijecka",
+"l": "L",
+"cs": "nabíječka",
+"pl": "ładowarka",
+"ex": "Kde je moje nabíječka?",
+"exp": "Gdzie jest moja ładowarka?"
+},
+{
+"id": "L-chytat",
+"l": "L",
+"cs": "chytat",
+"pl": "łapać",
+"ex": "Neumí dobře chytat míč.",
+"exp": "Nie umie dobrze łapać piłki."
+},
+{
+"id": "L-snadny",
+"l": "L",
+"cs": "snadný",
+"pl": "łatwy",
+"ex": "To je velmi snadný úkol.",
+"exp": "To bardzo łatwe zadanie."
+},
+{
+"id": "L-koupelna",
+"l": "L",
+"cs": "koupelna",
+"pl": "łazienka",
+"ex": "Musím jít do koupelny.",
+"exp": "Muszę iść do łazienki."
+},
+{
+"id": "L-postel",
+"l": "L",
+"cs": "postel",
+"pl": "łóżko",
+"ex": "Moje postel je velmi pohodlná.",
+"exp": "Moje łóżko jest bardzo wygodne."
+},
+{
+"id": "L-plesaty",
+"l": "L",
+"cs": "plešatý",
+"pl": "łysy",
+"ex": "Je plešatý, ale velmi pohledný.",
+"exp": "Jest łysy, ale bardzo przystojny."
+},
+{
+"id": "L-lzice",
+"l": "L",
+"cs": "lžíce",
+"pl": "łyżka",
+"ex": "Prosím, dej mi lžíci na polévku.",
+"exp": "Proszę, daj mi łyżkę do zupy."
+},
+{
+"id": "M-chytry",
+"l": "M",
+"cs": "chytrý",
+"pl": "mądry",
+"ex": "Je velmi chytrý a vždy dává dobré rady.",
+"exp": "Jest bardzo mądry i zawsze udziela dobrych rad."
+},
+{
+"id": "M-kveten",
+"l": "M",
+"cs": "květen",
+"pl": "maj",
+"ex": "V květnu máme dlouhé víkendy.",
+"exp": "W maju mamy długie weekendy."
+},
+{
+"id": "M-mouka",
+"l": "M",
+"cs": "mouka",
+"pl": "mąka",
+"ex": "Do těsta potřebujeme mouku.",
+"exp": "Do ciasta potrzebujemy mąki."
+},
+{
+"id": "M-testoviny",
+"l": "M",
+"cs": "těstoviny",
+"pl": "makaron",
+"ex": "Dnes jsem k obědu uvařil těstoviny.",
+"exp": "Na obiad ugotowałem dzisiaj makaron."
+},
+{
+"id": "M-make-up",
+"l": "M",
+"cs": "make-up",
+"pl": "makijaż",
+"ex": "Mám ráda jemný make-up na každý den.",
+"exp": "Lubię delikatny makijaż na co dzień."
+},
+{
+"id": "M-malirstvi",
+"l": "M",
+"cs": "malířství",
+"pl": "malarstwo",
+"ex": "Malířství je moje vášeň.",
+"exp": "Malarstwo to moja pasja."
+},
+{
+"id": "M-malina",
+"l": "M",
+"cs": "malina",
+"pl": "malina",
+"ex": "Chceš maliny do koláče?",
+"exp": "Chcesz maliny do ciasta?"
+},
+{
+"id": "M-malovat",
+"l": "M",
+"cs": "malovat",
+"pl": "malować",
+"ex": "Rád maluji obrazy.",
+"exp": "Lubię malować obrazy."
+},
+{
+"id": "M-licit-se",
+"l": "M",
+"cs": "líčit se",
+"pl": "malować się",
+"ex": "Ráda se líčí ráno.",
+"exp": "Lubi malować się rano."
+},
+{
+"id": "M-malo",
+"l": "M",
+"cs": "málo",
+"pl": "mało",
+"ex": "Mám málo času na odpočinek.",
+"exp": "Mam mało czasu na odpoczynek."
+},
+{
+"id": "M-maly",
+"l": "M",
+"cs": "malý",
+"pl": "mały",
+"ex": "To je velmi malý pokoj.",
+"exp": "To jest bardzo mały pokój."
+},
+{
+"id": "M-manzelstvi",
+"l": "M",
+"cs": "manželství",
+"pl": "małżeństwo",
+"ex": "Jejich manželství trvá už deset let.",
+"exp": "Ich małżeństwo trwa już dziesięć lat."
+},
+{
+"id": "M-mama",
+"l": "M",
+"cs": "máma",
+"pl": "mama",
+"ex": "Moje máma má dlouhé světlé vlasy.",
+"exp": "Moja mama ma długie jasne włosy."
+},
+{
+"id": "M-mapa",
+"l": "M",
+"cs": "mapa",
+"pl": "mapa",
+"ex": "Potřebujeme mapu, abychom našli cestu.",
+"exp": "Potrzebujemy mapy, żeby znaleźć drogę."
+},
+{
+"id": "M-mrkev",
+"l": "M",
+"cs": "mrkev",
+"pl": "marchew",
+"ex": "Přidej mrkev do salátu.",
+"exp": "Dodaj marchew do sałatki."
+},
+{
+"id": "M-brezen",
+"l": "M",
+"cs": "březen",
+"pl": "marzec",
+"ex": "V březnu začíná jaro.",
+"exp": "W marcu zaczyna się wiosna."
+},
+{
+"id": "M-sen",
+"l": "M",
+"cs": "sen",
+"pl": "marzenie",
+"ex": "Mým snem je cestovat po světě.",
+"exp": "Moim marzeniem jest podróżować po świecie."
+},
+{
+"id": "M-snit",
+"l": "M",
+"cs": "snít",
+"pl": "marzyć",
+"ex": "Sním o cestě do exotických zemí.",
+"exp": "Marzę o podróży do egzotycznych krajów."
+},
+{
+"id": "M-maslo",
+"l": "M",
+"cs": "máslo",
+"pl": "masło",
+"ex": "Kupme máslo v obchodě.",
+"exp": "Kupmy masło w sklepie."
+},
+{
+"id": "M-stroj",
+"l": "M",
+"cs": "stroj",
+"pl": "maszyna",
+"ex": "Tento stroj pracuje velmi rychle.",
+"exp": "Ta maszyna działa bardzo szybko."
+},
+{
+"id": "M-latka",
+"l": "M",
+"cs": "látka",
+"pl": "materiał",
+"ex": "Koupili jsme látku na závěsy.",
+"exp": "Kupiliśmy materiał na zasłony."
+},
+{
+"id": "M-manzel",
+"l": "M",
+"cs": "manžel",
+"pl": "mąż",
+"ex": "Můj manžel pracuje jako lékař.",
+"exp": "Mój mąż pracuje jako lekarz."
+},
+{
+"id": "M-nabytek",
+"l": "M",
+"cs": "nábytek",
+"pl": "mebel",
+"ex": "Tento nábytek je velmi těžký.",
+"exp": "Ten mebel jest bardzo ciężki."
+},
+{
+"id": "M-zapas",
+"l": "M",
+"cs": "zápas",
+"pl": "mecz",
+"ex": "Kdo vyhrál zápas?",
+"exp": "Kto wygrał mecz?"
+},
+{
+"id": "M-medicina",
+"l": "M",
+"cs": "medicína",
+"pl": "medycyna",
+"ex": "Studuji medicínu na univerzitě.",
+"exp": "Studiuję medycynę na uniwersytecie."
+},
+{
+"id": "M-jidelni-listek",
+"l": "M",
+"cs": "jídelní lístek",
+"pl": "menu",
+"ex": "Je jídelní lístek v angličtině?",
+"exp": "Czy menu jest po angielsku?"
+},
+{
+"id": "M-metro",
+"l": "M",
+"cs": "metro",
+"pl": "metro",
+"ex": "Jezdím metrem do práce.",
+"exp": "Jeżdżę metrem do pracy."
+},
+{
+"id": "M-muz",
+"l": "M",
+"cs": "muž",
+"pl": "mężczyzna",
+"ex": "To je velmi vysoký muž.",
+"exp": "To bardzo wysoki mężczyzna."
+},
+{
+"id": "M-mlha",
+"l": "M",
+"cs": "mlha",
+"pl": "mgła",
+"ex": "Dnes ráno byla hustá mlha.",
+"exp": "Dziś rano była gęsta mgła."
+},
+{
+"id": "M-mesto",
+"l": "M",
+"cs": "město",
+"pl": "miasto",
+"ex": "V tomto městě je mnoho turistických atrakcí.",
+"exp": "W tym mieście jest wiele atrakcji turystycznych."
+},
+{
+"id": "M-mit",
+"l": "M",
+"cs": "mít",
+"pl": "mieć",
+"ex": "Mám nový telefon.",
+"exp": "Mam nowy telefon."
+},
+{
+"id": "M-mezi",
+"l": "M",
+"cs": "mezi",
+"pl": "między",
+"ex": "Mezi námi nejsou žádná tajemství.",
+"exp": "Między nami nie ma tajemnic."
+},
+{
+"id": "M-misto",
+"l": "M",
+"cs": "místo",
+"pl": "miejsce",
+"ex": "To místo je ideální pro piknik.",
+"exp": "To miejsce jest idealne na piknik."
+},
+{
+"id": "M-mekky",
+"l": "M",
+"cs": "měkký",
+"pl": "miękki",
+"ex": "Tento polštář je velmi měkký.",
+"exp": "Ta poduszka jest bardzo miękka."
+},
+{
+"id": "M-mesic",
+"l": "M",
+"cs": "měsíc",
+"pl": "miesiąc",
+"ex": "Příští měsíc pojedu na prázdniny.",
+"exp": "W przyszłym miesiącu jadę na wakacje."
+},
+{
+"id": "M-maso",
+"l": "M",
+"cs": "maso",
+"pl": "mięso",
+"ex": "Nejím červené maso.",
+"exp": "Nie jem czerwonego mięsa."
+},
+{
+"id": "M-byt",
+"l": "M",
+"cs": "byt",
+"pl": "mieszkanie",
+"ex": "Mám nový byt v centru města.",
+"exp": "Mam nowe mieszkanie w centrum miasta."
+},
+{
+"id": "M-mikulas",
+"l": "M",
+"cs": "Mikuláš",
+"pl": "Mikołaj",
+"ex": "Mikuláš přináší dětem dárky.",
+"exp": "Mikołaj przynosi dzieciom prezenty."
+},
+{
+"id": "M-mikrofon",
+"l": "M",
+"cs": "mikrofon",
+"pl": "mikrofon",
+"ex": "Připoj mikrofon k počítači.",
+"exp": "Podłącz mikrofon do komputera."
+},
+{
+"id": "M-milion",
+"l": "M",
+"cs": "milion",
+"pl": "milion",
+"ex": "Vyhrál milion dolarů.",
+"exp": "Wygrał milion dolarów."
+},
+{
+"id": "M-laska",
+"l": "M",
+"cs": "láska",
+"pl": "miłość",
+"ex": "Láska je nejdůležitější věc v životě.",
+"exp": "Miłość jest najważniejszą rzeczą w życiu."
+},
+{
+"id": "M-mily",
+"l": "M",
+"cs": "milý",
+"pl": "miły",
+"ex": "Mám rád milé lidi.",
+"exp": "Lubię miłych ludzi."
+},
+{
+"id": "M-minuta",
+"l": "M",
+"cs": "minuta",
+"pl": "minuta",
+"ex": "Schůzka začíná za pět minut.",
+"exp": "Spotkanie zaczyna się za pięć minut."
+},
+{
+"id": "M-miska",
+"l": "M",
+"cs": "miska",
+"pl": "miska",
+"ex": "V misce je polévka.",
+"exp": "W misce jest zupa."
+},
+{
+"id": "M-mleko",
+"l": "M",
+"cs": "mléko",
+"pl": "mleko",
+"ex": "Kup mléko v obchodě.",
+"exp": "Kup mleko w sklepie."
+},
+{
+"id": "M-mene",
+"l": "M",
+"cs": "méně",
+"pl": "mniej",
+"ex": "Mám méně času na učení.",
+"exp": "Mam mniej czasu na naukę."
+},
+{
+"id": "M-moct",
+"l": "M",
+"cs": "moct",
+"pl": "móc",
+"ex": "Můžu to udělat zítra.",
+"exp": "Mogę to zrobić jutro."
+},
+{
+"id": "M-modni",
+"l": "M",
+"cs": "módní",
+"pl": "modny",
+"ex": "Tyto šaty jsou velmi módní.",
+"exp": "Ta sukienka jest bardzo modna."
+},
+{
+"id": "M-muj",
+"l": "M",
+"cs": "můj",
+"pl": "mój",
+"ex": "Toto je můj bratr Karol.",
+"exp": "To jest mój brat Karol."
+},
+{
+"id": "M-mokry",
+"l": "M",
+"cs": "mokrý",
+"pl": "mokry",
+"ex": "Po dešti je silnice mokrá a kluzká.",
+"exp": "Po deszczu droga jest mokra i śliska."
+},
+{
+"id": "M-okamzik",
+"l": "M",
+"cs": "okamžik",
+"pl": "moment",
+"ex": "Ten okamžik byl pro mě velmi důležitý.",
+"exp": "Ten moment był dla mnie bardzo ważny."
+},
+{
+"id": "M-mince",
+"l": "M",
+"cs": "mince",
+"pl": "moneta",
+"ex": "V mé kapse je hodně mincí.",
+"exp": "W mojej kieszeni jest dużo monet."
+},
+{
+"id": "M-more",
+"l": "M",
+"cs": "moře",
+"pl": "morze",
+"ex": "Moře bylo velmi studené.",
+"exp": "Morze było bardzo zimne."
+},
+{
+"id": "M-most",
+"l": "M",
+"cs": "most",
+"pl": "most",
+"ex": "Z mostu je krásný výhled na město.",
+"exp": "Z mostu widać piękny widok na miasto."
+},
+{
+"id": "M-motocykl",
+"l": "M",
+"cs": "motocykl",
+"pl": "motocykl",
+"ex": "Koupili jsme si na léto nový motocykl.",
+"exp": "Kupiliśmy nowy motocykl na lato."
+},
+{
+"id": "M-mluvit",
+"l": "M",
+"cs": "mluvit",
+"pl": "mówić",
+"ex": "Můžeš mluvit hlasitěji?",
+"exp": "Możesz mówić głośniej?"
+},
+{
+"id": "M-mozna",
+"l": "M",
+"cs": "možná",
+"pl": "może",
+"ex": "Možná zítra bude lépe.",
+"exp": "Może jutro będzie lepiej."
+},
+{
+"id": "M-mozny",
+"l": "M",
+"cs": "možný",
+"pl": "możliwy",
+"ex": "Všechno je možné.",
+"exp": "Wszystko jest możliwe."
+},
+{
+"id": "M-muset",
+"l": "M",
+"cs": "muset",
+"pl": "musieć",
+"ex": "Musím jít do obchodu.",
+"exp": "Muszę pójść do sklepu."
+},
+{
+"id": "M-muzeum",
+"l": "M",
+"cs": "muzeum",
+"pl": "muzeum",
+"ex": "Bydlím vedle muzea umění.",
+"exp": "Mieszkam obok muzeum sztuki."
+},
+{
+"id": "M-hudba",
+"l": "M",
+"cs": "hudba",
+"pl": "muzyka",
+"ex": "Hudba mi pomáhá relaxovat.",
+"exp": "Muzyka pomaga mi się zrelaksować."
+},
+{
+"id": "N-na",
+"l": "N",
+"cs": "na",
+"pl": "na",
+"ex": "Kniha leží na stole.",
+"exp": "Książka leży na stole."
+},
+{
+"id": "N-ven",
+"l": "N",
+"cs": "ven",
+"pl": "na zewnątrz",
+"ex": "Pojďme ven, je hezké počasí.",
+"exp": "Chodźmy na zewnątrz, jest ładna pogoda."
+},
+{
+"id": "N-nad",
+"l": "N",
+"cs": "nad",
+"pl": "nad",
+"ex": "Letíme nad mořem.",
+"exp": "Lecimy nad morzem."
+},
+{
+"id": "N-cena",
+"l": "N",
+"cs": "cena",
+"pl": "nagroda",
+"ex": "Získal jsem cenu za nejlepší projekt.",
+"exp": "Otrzymałem nagrodę za najlepszy projekt."
+},
+{
+"id": "N-nejhorsi",
+"l": "N",
+"cs": "nejhorší",
+"pl": "najgorszy",
+"ex": "To je nejhorší den v mém životě.",
+"exp": "To najgorszy dzień w moim życiu."
+},
+{
+"id": "N-nejlepsi",
+"l": "N",
+"cs": "nejlepší",
+"pl": "najlepszy",
+"ex": "To je nejlepší restaurace ve městě.",
+"exp": "To najlepsza restauracja w mieście."
+},
+{
+"id": "N-patrit",
+"l": "N",
+"cs": "patřit",
+"pl": "należeć",
+"ex": "Ten klíč patří mně.",
+"exp": "Ten klucz należy do mnie."
+},
+{
+"id": "N-opravovat",
+"l": "N",
+"cs": "opravovat",
+"pl": "naprawiać",
+"ex": "Rád opravuji stará kola v garáži.",
+"exp": "Lubię naprawiać stare rowery w garażu."
+},
+{
+"id": "N-naproti",
+"l": "N",
+"cs": "naproti",
+"pl": "naprzeciwko",
+"ex": "Kancelář se nachází naproti nádraží.",
+"exp": "Biuro znajduje się naprzeciwko dworca."
+},
+{
+"id": "N-snoubenka",
+"l": "N",
+"cs": "snoubenka",
+"pl": "narzeczona",
+"ex": "Moje snoubenka má krásné vlasy.",
+"exp": "Moja narzeczona ma piękne włosy."
+},
+{
+"id": "N-snoubenec",
+"l": "N",
+"cs": "snoubenec",
+"pl": "narzeczony",
+"ex": "Můj snoubenec je velmi ochotný.",
+"exp": "Mój narzeczony jest bardzo pomocny."
+},
+{
+"id": "N-nas",
+"l": "N",
+"cs": "náš",
+"pl": "nasz",
+"ex": "Náš pes je velmi přátelský.",
+"exp": "Nasz pies jest bardzo przyjacielski."
+},
+{
+"id": "N-nahrdelnik",
+"l": "N",
+"cs": "náhrdelník",
+"pl": "naszyjnik",
+"ex": "Včera jsem koupila náhrdelník pro mou maminku.",
+"exp": "Kupiłam naszyjnik dla mojej mamy."
+},
+{
+"id": "N-priroda",
+"l": "N",
+"cs": "příroda",
+"pl": "natura",
+"ex": "Miluji trávit čas v přírodě.",
+"exp": "Uwielbiam spędzać czas na łonie natury."
+},
+{
+"id": "N-hned",
+"l": "N",
+"cs": "hned",
+"pl": "natychmiast",
+"ex": "Musíš hned zavolat rodičům.",
+"exp": "Musisz natychmiast zadzwonić do rodziców."
+},
+{
+"id": "N-ucitel",
+"l": "N",
+"cs": "učitel",
+"pl": "nauczyciel",
+"ex": "Můj táta je učitel.",
+"exp": "Mój tata jest nauczycielem."
+},
+{
+"id": "N-veda",
+"l": "N",
+"cs": "věda",
+"pl": "nauka",
+"ex": "Věda o vesmíru je fascinující.",
+"exp": "Nauka o kosmosie jest fascynująca."
+},
+{
+"id": "N-dokonce",
+"l": "N",
+"cs": "dokonce",
+"pl": "nawet",
+"ex": "Dokonce i ti nejlepší dělají chyby.",
+"exp": "Nawet najlepsi popełniają błędy."
+},
+{
+"id": "N-nazev",
+"l": "N",
+"cs": "název",
+"pl": "nazwa",
+"ex": "Tento název je velmi dlouhý.",
+"exp": "Ta nazwa jest bardzo długa."
+},
+{
+"id": "N-prijmeni",
+"l": "N",
+"cs": "příjmení",
+"pl": "nazwisko",
+"ex": "Prosím, uveďte vaše jméno a příjmení.",
+"exp": "Proszę podać swoje imię i nazwisko."
+},
+{
+"id": "N-jmenovat-se",
+"l": "N",
+"cs": "jmenovat se",
+"pl": "nazywać się",
+"ex": "Ten hotel se jmenuje Grand Hotel.",
+"exp": "Ten hotel nazywa się Grand Hotel."
+},
+{
+"id": "N-nervozni",
+"l": "N",
+"cs": "nervózní",
+"pl": "nerwowy",
+"ex": "Před zkouškou jsem nervózní.",
+"exp": "Przed egzaminem jestem nerwowy."
+},
+{
+"id": "N-nic",
+"l": "N",
+"cs": "nic",
+"pl": "nic",
+"ex": "Nic nevidím.",
+"exp": "Nic nie widzę."
+},
+{
+"id": "N-ne",
+"l": "N",
+"cs": "ne",
+"pl": "nie",
+"ex": "Ne, nemám rád pomerančový džus.",
+"exp": "Nie, nie lubię soku pomarańczowego."
+},
+{
+"id": "N-nevim",
+"l": "N",
+"cs": "nevím",
+"pl": "nie wiem",
+"ex": "Nevím, co dělat.",
+"exp": "Nie wiem, co robić."
+},
+{
+"id": "N-nebezpecny",
+"l": "N",
+"cs": "nebezpečný",
+"pl": "niebezpieczny",
+"ex": "Chození po tomto mostě je nebezpečné.",
+"exp": "Chodzenie po tym moście jest niebezpieczne."
+},
+{
+"id": "N-modry",
+"l": "N",
+"cs": "modrý",
+"pl": "niebieski",
+"ex": "Má modré oči.",
+"exp": "Ma niebieskie oczy."
+},
+{
+"id": "N-obloha",
+"l": "N",
+"cs": "obloha",
+"pl": "niebo",
+"ex": "Dnes je obloha jasná a slunečná.",
+"exp": "Dzisiaj niebo jest czyste i słoneczne."
+},
+{
+"id": "N-nedavno",
+"l": "N",
+"cs": "nedávno",
+"pl": "niedawno",
+"ex": "Nedávno jsem navštívil své prarodiče.",
+"exp": "Niedawno odwiedziłem moich dziadków."
+},
+{
+"id": "N-nedele",
+"l": "N",
+"cs": "neděle",
+"pl": "niedziela",
+"ex": "Máš nějaké plány na neděli?",
+"exp": "Masz jakieś plany na niedzielę?"
+},
+{
+"id": "N-medved",
+"l": "N",
+"cs": "medvěd",
+"pl": "niedźwiedź",
+"ex": "V lese žije mnoho divokých medvědů.",
+"exp": "W lesie żyje dużo dzikich niedźwiedzi."
+},
+{
+"id": "N-neprijemny",
+"l": "N",
+"cs": "nepříjemný",
+"pl": "niemiły",
+"ex": "Byl nepříjemný vůči hostům.",
+"exp": "Był niemiły wobec gości."
+},
+{
+"id": "N-miminko",
+"l": "N",
+"cs": "miminko",
+"pl": "niemowlę",
+"ex": "To miminko je velmi klidné.",
+"exp": "To niemowlę jest bardzo spokojne."
+},
+{
+"id": "N-nenavidet",
+"l": "N",
+"cs": "nenávidět",
+"pl": "nienawidzić",
+"ex": "Nenávidím lži.",
+"exp": "Nienawidzę kłamstw."
+},
+{
+"id": "N-nikdo",
+"l": "N",
+"cs": "nikdo",
+"pl": "nikt",
+"ex": "Nikdo se mnou nechce mluvit.",
+"exp": "Nikt nie chce ze mną rozmawiać."
+},
+{
+"id": "N-nizky",
+"l": "N",
+"cs": "nízký",
+"pl": "niski",
+"ex": "Má nízký hlas.",
+"exp": "Ma niski głos."
+},
+{
+"id": "N-noc",
+"l": "N",
+"cs": "noc",
+"pl": "noc",
+"ex": "Rád se dívám na filmy v noci.",
+"exp": "Lubię oglądać filmy w nocy."
+},
+{
+"id": "N-ubytovani",
+"l": "N",
+"cs": "ubytování",
+"pl": "nocleg",
+"ex": "Potřebuji si rezervovat ubytování na víkend.",
+"exp": "Potrzebuję zarezerwować nocleg na weekend."
+},
+{
+"id": "N-noha",
+"l": "N",
+"cs": "noha",
+"pl": "noga",
+"ex": "Má dlouhé nohy.",
+"exp": "Ma długie nogi."
+},
+{
+"id": "N-normalni",
+"l": "N",
+"cs": "normální",
+"pl": "normalny",
+"ex": "Dnes je normální den v práci.",
+"exp": "Dzisiaj jest normalny dzień w pracy."
+},
+{
+"id": "N-nos",
+"l": "N",
+"cs": "nos",
+"pl": "nos",
+"ex": "Má velký nos.",
+"exp": "Ma duży nos."
+},
+{
+"id": "N-nosit",
+"l": "N",
+"cs": "nosit",
+"pl": "nosić",
+"ex": "Vždy nosí tmavé brýle.",
+"exp": "Zawsze nosi ciemne okulary."
+},
+{
+"id": "N-zapisnik",
+"l": "N",
+"cs": "zápisník",
+"pl": "notatnik",
+"ex": "Nemůžu najít svůj zápisník.",
+"exp": "Nie mogę znaleźć mojego notatnika."
+},
+{
+"id": "N-moderni",
+"l": "N",
+"cs": "moderní",
+"pl": "nowoczesny",
+"ex": "Tato budova je velmi moderní.",
+"exp": "Ten budynek jest bardzo nowoczesny."
+},
+{
+"id": "N-novy",
+"l": "N",
+"cs": "nový",
+"pl": "nowy",
+"ex": "Mám nové kolo.",
+"exp": "Mam nowy rower."
+},
+{
+"id": "N-novy-rok",
+"l": "N",
+"cs": "Nový rok",
+"pl": "Nowy Rok",
+"ex": "Slavíme Nový rok s rodinou.",
+"exp": "Świętujemy Nowy Rok z rodziną."
+},
+{
+"id": "N-nuz",
+"l": "N",
+"cs": "nůž",
+"pl": "nóż",
+"ex": "Ten nůž je velmi ostrý.",
+"exp": "Ten nóż jest bardzo ostry."
+},
+{
+"id": "N-nudny",
+"l": "N",
+"cs": "nudný",
+"pl": "nudny",
+"ex": "Ten film byl velmi nudný.",
+"exp": "Ten film był bardzo nudny."
+},
+{
+"id": "N-cislo",
+"l": "N",
+"cs": "číslo",
+"pl": "numer",
+"ex": "Číslo pokoje je sto jedna.",
+"exp": "Numer pokoju to 101."
+},
+{
+"id": "O-o",
+"l": "O",
+"cs": "o",
+"pl": "o",
+"ex": "To je kniha o historii Polska.",
+"exp": "To książka o historii Polski."
+},
+{
+"id": "O-pritomny",
+"l": "O",
+"cs": "přítomný",
+"pl": "obecny",
+"ex": "Jsem přítomný na schůzce.",
+"exp": "Jestem obecny na spotkaniu."
+},
+{
+"id": "O-obed",
+"l": "O",
+"cs": "oběd",
+"pl": "obiad",
+"ex": "Sním oběd ve 13 hodin.",
+"exp": "Zjem obiad o godzinie 13:00."
+},
+{
+"id": "O-vedle",
+"l": "O",
+"cs": "vedle",
+"pl": "obok",
+"ex": "Bydlím vedle parku.",
+"exp": "Mieszkam obok parku."
+},
+{
+"id": "O-povinnost",
+"l": "O",
+"cs": "povinnost",
+"pl": "obowiązek",
+"ex": "Mám povinnost pomoct mladšímu bratrovi.",
+"exp": "Mam obowiązek pomóc młodszemu bratu."
+},
+{
+"id": "O-obraz",
+"l": "O",
+"cs": "obraz",
+"pl": "obraz",
+"ex": "V galerii umění jsem viděl zajímavý obraz.",
+"exp": "W galerii sztuki widziałem ciekawy obraz."
+},
+{
+"id": "O-ocean",
+"l": "O",
+"cs": "oceán",
+"pl": "ocean",
+"ex": "Budeme trávit prázdniny u oceánu.",
+"exp": "Będziemy spędzać wakacje nad oceanem."
+},
+{
+"id": "O-vratit",
+"l": "O",
+"cs": "vrátit",
+"pl": "oddać",
+"ex": "Kdy mi vrátíš moji bundu?",
+"exp": "Kiedy oddasz mi moją kurtkę?"
+},
+{
+"id": "O-odecist",
+"l": "O",
+"cs": "odečíst",
+"pl": "odjąć",
+"ex": "Musíš odečíst pět bodů za chybu.",
+"exp": "Musisz odjąć pięć punktów za błąd."
+},
+{
+"id": "O-odjet",
+"l": "O",
+"cs": "odjet",
+"pl": "odjechać",
+"ex": "Kdy odjede náš autobus?",
+"exp": "Kiedy odjedzie nasz autobus?"
+},
+{
+"id": "O-objevovat",
+"l": "O",
+"cs": "objevovat",
+"pl": "odkrywać",
+"ex": "Rád objevuji nová místa.",
+"exp": "Lubię odkrywać nowe miejsca."
+},
+{
+"id": "O-odpocinek",
+"l": "O",
+"cs": "odpočinek",
+"pl": "odpoczynek",
+"ex": "Děti potřebují odpočinek po škole.",
+"exp": "Dzieci potrzebują odpoczynku po szkole."
+},
+{
+"id": "O-odpocivat",
+"l": "O",
+"cs": "odpočívat",
+"pl": "odpoczywać",
+"ex": "Odpočívá na pohovce.",
+"exp": "Odpoczywa na kanapie."
+},
+{
+"id": "O-odpovidat",
+"l": "O",
+"cs": "odpovídat",
+"pl": "odpowiadać",
+"ex": "Odpovídá na mou otázku.",
+"exp": "Odpowiada na moje pytanie."
+},
+{
+"id": "O-odpoved",
+"l": "O",
+"cs": "odpověď",
+"pl": "odpowiedź",
+"ex": "Tvoje odpověď byla velmi užitečná.",
+"exp": "Twoja odpowiedź była bardzo pomocna."
+},
+{
+"id": "O-odvazny",
+"l": "O",
+"cs": "odvážný",
+"pl": "odważny",
+"ex": "Je velmi odvážný, vždy pomáhá ostatním.",
+"exp": "Jest bardzo odważny, zawsze pomaga innym."
+},
+{
+"id": "O-ohen",
+"l": "O",
+"cs": "oheň",
+"pl": "ogień",
+"ex": "Bojím se ohně.",
+"exp": "Boję się ognia."
+},
+{
+"id": "O-sledovat",
+"l": "O",
+"cs": "sledovat",
+"pl": "oglądać",
+"ex": "Sleduji zápas v televizi.",
+"exp": "Oglądam mecz w telewizji."
+},
+{
+"id": "O-okurka",
+"l": "O",
+"cs": "okurka",
+"pl": "ogórek",
+"ex": "Okurky jsou velmi zdravé.",
+"exp": "Ogórki są bardzo zdrowe."
+},
+{
+"id": "O-zahrada",
+"l": "O",
+"cs": "zahrada",
+"pl": "ogród",
+"ex": "Moje zahrada je plná zeleniny.",
+"exp": "Mój ogród jest pełen warzyw."
+},
+{
+"id": "O-okno",
+"l": "O",
+"cs": "okno",
+"pl": "okno",
+"ex": "Otevři okno, ať se vyvětrá pokoj.",
+"exp": "Otwórz okno, żeby przewietrzyć pokój."
+},
+{
+"id": "O-oko",
+"l": "O",
+"cs": "oko",
+"pl": "oko",
+"ex": "Mám zelené oči.",
+"exp": "Mam zielone oczy."
+},
+{
+"id": "O-doba",
+"l": "O",
+"cs": "doba",
+"pl": "okres",
+"ex": "Zkušební doba trvá tři měsíce.",
+"exp": "Okres próbny trwa trzy miesiące."
+},
+{
+"id": "O-bryle",
+"l": "O",
+"cs": "brýle",
+"pl": "okulary",
+"ex": "Nemůžu najít své brýle.",
+"exp": "Nie mogę znaleźć moich okularów."
+},
+{
+"id": "O-slunecni-bryle",
+"l": "O",
+"cs": "sluneční brýle",
+"pl": "okulary przeciwsłoneczne",
+"ex": "Nezapomeň si na pláž vzít sluneční brýle.",
+"exp": "Nie zapomnij zabrać okularów przeciwsłonecznych na plażę."
+},
+{
+"id": "O-olej",
+"l": "O",
+"cs": "olej",
+"pl": "olej",
+"ex": "Přidej trochu oleje do těsta.",
+"exp": "Dodaj trochę oleju do ciasta."
+},
+{
+"id": "O-olivovy-olej",
+"l": "O",
+"cs": "olivový olej",
+"pl": "oliwa",
+"ex": "Olivový olej je drahý.",
+"exp": "Oliwa z oliwek jest droga."
+},
+{
+"id": "O-olivy",
+"l": "O",
+"cs": "olivy",
+"pl": "oliwki",
+"ex": "Rád jím zelené olivy.",
+"exp": "Lubię jeść zielone oliwki."
+},
+{
+"id": "O-tuzka",
+"l": "O",
+"cs": "tužka",
+"pl": "ołówek",
+"ex": "Dej mi prosím tužku.",
+"exp": "Podaj mi, proszę, ołówek."
+},
+{
+"id": "O-on",
+"l": "O",
+"cs": "on",
+"pl": "on",
+"ex": "Pracuje v bance.",
+"exp": "On pracuje w banku."
+},
+{
+"id": "O-ona",
+"l": "O",
+"cs": "ona",
+"pl": "ona",
+"ex": "Má dlouhé vlasy.",
+"exp": "Ona ma długie włosy."
+},
+{
+"id": "O-ony",
+"l": "O",
+"cs": "ony",
+"pl": "one",
+"ex": "Bydlí ve stejném domě.",
+"exp": "One mieszkają w tym samym domu."
+},
+{
+"id": "O-operace",
+"l": "O",
+"cs": "operace",
+"pl": "operacja",
+"ex": "Operace potrvá několik hodin.",
+"exp": "Operacja potrwa kilka godzin."
+},
+{
+"id": "O-starat-se",
+"l": "O",
+"cs": "starat se",
+"pl": "opiekować się",
+"ex": "Rád se starám o mladší sestru.",
+"exp": "Lubię opiekować się młodszą siostrą."
+},
+{
+"id": "O-nazor",
+"l": "O",
+"cs": "názor",
+"pl": "opinia",
+"ex": "Tvůj názor je pro nás velmi důležitý.",
+"exp": "Twoja opinia jest dla nas bardzo ważna."
+},
+{
+"id": "O-poplatek",
+"l": "O",
+"cs": "poplatek",
+"pl": "opłata",
+"ex": "Poplatek za parkování je velmi vysoký.",
+"exp": "Opłata za parking jest bardzo wysoka."
+},
+{
+"id": "O-vypravet",
+"l": "O",
+"cs": "vyprávět",
+"pl": "opowiadać",
+"ex": "Vypráví o svých cestách po světě.",
+"exp": "Opowiada o swoich podróżach po świecie."
+},
+{
+"id": "O-pribeh",
+"l": "O",
+"cs": "příběh",
+"pl": "opowieść",
+"ex": "Tento příběh má šťastný konec.",
+"exp": "Ta opowieść ma szczęśliwe zakończenie."
+},
+{
+"id": "O-zpozdeni",
+"l": "O",
+"cs": "zpoždění",
+"pl": "opóźnienie",
+"ex": "Vlak má hodinové zpoždění.",
+"exp": "Pociąg ma godzinne opóźnienie."
+},
+{
+"id": "O-organizovat",
+"l": "O",
+"cs": "organizovat",
+"pl": "organizować",
+"ex": "Organizuje výlet do Krakova.",
+"exp": "Ona organizuje wycieczkę do Krakowa."
+},
+{
+"id": "O-osm",
+"l": "O",
+"cs": "osm",
+"pl": "osiem",
+"ex": "Před osmi lety jsem odjel do Londýna.",
+"exp": "Osiem lat temu wyjechałem do Londynu."
+},
+{
+"id": "O-zvlast",
+"l": "O",
+"cs": "zvlášť",
+"pl": "osobno",
+"ex": "Zaplatíme za nákupy zvlášť.",
+"exp": "Zapłacimy za zakupy osobno."
+},
+{
+"id": "O-posledni",
+"l": "O",
+"cs": "poslední",
+"pl": "ostatni",
+"ex": "Toto je můj poslední den v práci.",
+"exp": "To jest mój ostatni dzień w pracy."
+},
+{
+"id": "O-otevreny",
+"l": "O",
+"cs": "otevřený",
+"pl": "otwarty",
+"ex": "Nechal jsem otevřený sešit na stole.",
+"exp": "Zostawiłem otwarty zeszyt na biurku."
+},
+{
+"id": "O-otevirat",
+"l": "O",
+"cs": "otevírat",
+"pl": "otwierać",
+"ex": "Rád ráno před prací otevírám okno.",
+"exp": "Lubię otwierać okno rano przed pracą."
+},
+{
+"id": "O-ovoce",
+"l": "O",
+"cs": "ovoce",
+"pl": "owoce",
+"ex": "Ovoce je zdravé a plné vitamínů.",
+"exp": "Owoce są zdrowe i pełne witamin."
+},
+{
+"id": "P-balik",
+"l": "P",
+"cs": "balík",
+"pl": "paczka",
+"ex": "Mám pro tebe balík.",
+"exp": "Mam paczkę dla ciebie."
+},
+{
+"id": "P-prst",
+"l": "P",
+"cs": "prst",
+"pl": "palec",
+"ex": "Uhodila jsem se do prstu.",
+"exp": "Uderzyłam się w palec."
+},
+{
+"id": "P-kourit",
+"l": "P",
+"cs": "kouřit",
+"pl": "palić",
+"ex": "Na tomto místě se nesmí kouřit.",
+"exp": "W tym miejscu nie wolno palić."
+},
+{
+"id": "P-pamatovat-si",
+"l": "P",
+"cs": "pamatovat si",
+"pl": "pamiętać",
+"ex": "Pamatuješ si, co jsem řekl na schůzce?",
+"exp": "Pamiętasz, co powiedziałem na spotkaniu?"
+},
+{
+"id": "P-pan",
+"l": "P",
+"cs": "pan",
+"pl": "pan",
+"ex": "Pan Nowak je můj učitel.",
+"exp": "Pan Nowak jest moim nauczycielem."
+},
+{
+"id": "P-pani",
+"l": "P",
+"cs": "paní",
+"pl": "pani",
+"ex": "Paní Anna pracuje v knihovně.",
+"exp": "Pani Anna pracuje w bibliotece."
+},
+{
+"id": "P-slecna",
+"l": "P",
+"cs": "slečna",
+"pl": "panna",
+"ex": "Slečna Marie zpívá velmi hezky.",
+"exp": "Panna Maria bardzo ładnie śpiewa."
+},
+{
+"id": "P-stat",
+"l": "P",
+"cs": "stát",
+"pl": "państwo",
+"ex": "Polsko je můj stát.",
+"exp": "Polska to moje państwo."
+},
+{
+"id": "P-papir",
+"l": "P",
+"cs": "papír",
+"pl": "papier",
+"ex": "Na příští lekci si přineste barevný papír.",
+"exp": "Na następną lekcję przynieście kolorowy papier."
+},
+{
+"id": "P-paprika",
+"l": "P",
+"cs": "paprika",
+"pl": "papryka",
+"ex": "Mám rád sendviče s paprikou.",
+"exp": "Lubię kanapki z papryką."
+},
+{
+"id": "P-park",
+"l": "P",
+"cs": "park",
+"pl": "park",
+"ex": "Děti si hrají v parku.",
+"exp": "Dzieci bawią się w parku."
+},
+{
+"id": "P-parkoviste",
+"l": "P",
+"cs": "parkoviště",
+"pl": "parking",
+"ex": "Parkoviště u nákupního centra je vždy plné.",
+"exp": "Parking przy centrum handlowym jest zawsze pełny."
+},
+{
+"id": "P-parkovat",
+"l": "P",
+"cs": "parkovat",
+"pl": "parkować",
+"ex": "Vždy parkuji na stejném místě.",
+"exp": "Zawsze parkuję w tym samym miejscu."
+},
+{
+"id": "P-cestovni-pas",
+"l": "P",
+"cs": "cestovní pas",
+"pl": "paszport",
+"ex": "Cestovní pas je platný deset let.",
+"exp": "Paszport jest ważny przez 10 lat."
+},
+{
+"id": "P-panev",
+"l": "P",
+"cs": "pánev",
+"pl": "patelnia",
+"ex": "Na pánvi smažím vejce.",
+"exp": "Na patelni smażę jajka."
+},
+{
+"id": "P-divat-se",
+"l": "P",
+"cs": "dívat se",
+"pl": "patrzeć",
+"ex": "Dívej se na mě, když spolu mluvíme.",
+"exp": "Patrz na mnie, kiedy rozmawiamy."
+},
+{
+"id": "P-rijen",
+"l": "P",
+"cs": "říjen",
+"pl": "październik",
+"ex": "Mám narozeniny v říjnu.",
+"exp": "Mam urodziny w październiku."
+},
+{
+"id": "P-nehet",
+"l": "P",
+"cs": "nehet",
+"pl": "paznokieć",
+"ex": "Lakuji si nehty na červeno.",
+"exp": "Maluję paznokcie na czerwono."
+},
+{
+"id": "P-plny",
+"l": "P",
+"cs": "plný",
+"pl": "pełny",
+"ex": "Ten košík je plný jablek.",
+"exp": "Ten koszyk jest pełen jabłek."
+},
+{
+"id": "P-jisty",
+"l": "P",
+"cs": "jistý",
+"pl": "pewny",
+"ex": "Jsem si jistý, že je to dobrý nápad.",
+"exp": "Jestem pewny, że to dobry pomysł."
+},
+{
+"id": "P-patek",
+"l": "P",
+"cs": "pátek",
+"pl": "piątek",
+"ex": "V pátek jdeme do divadla.",
+"exp": "W piątek idziemy do teatru."
+},
+{
+"id": "P-pit",
+"l": "P",
+"cs": "pít",
+"pl": "pić",
+"ex": "Vždycky piju pomerančový džus k snídani.",
+"exp": "Zawsze piję sok pomarańczowy na śniadanie."
+},
+{
+"id": "P-pect",
+"l": "P",
+"cs": "péct",
+"pl": "piec",
+"ex": "Dnes peču čokoládový koláč.",
+"exp": "Dziś piekę ciasto czekoladowe."
+},
+{
+"id": "P-pet",
+"l": "P",
+"cs": "pět",
+"pl": "pięć",
+"ex": "Dnes jsem v obchodě koupil pět jablek.",
+"exp": "W sklepie kupiłem dziś pięć jabłek."
+},
+{
+"id": "P-pihy",
+"l": "P",
+"cs": "pihy",
+"pl": "piegi",
+"ex": "Pihy jí dodávají půvab.",
+"exp": "Piegi dodają jej uroku."
+},
+{
+"id": "P-trouba",
+"l": "P",
+"cs": "trouba",
+"pl": "piekarnik",
+"ex": "Vložte těsto do trouby na 40 minut.",
+"exp": "Włóż ciasto do piekarnika na 40 minut."
+},
+{
+"id": "P-krasny",
+"l": "P",
+"cs": "krásný",
+"pl": "piękny",
+"ex": "Má krásné vlasy.",
+"exp": "Ona ma piękne włosy."
+},
+{
+"id": "P-zdravotni-sestra",
+"l": "P",
+"cs": "zdravotní sestra",
+"pl": "pielęgniarka",
+"ex": "Moje teta pracuje jako zdravotní sestra.",
+"exp": "Moja ciocia pracuje jako pielęgniarka."
+},
+{
+"id": "P-penize",
+"l": "P",
+"cs": "peníze",
+"pl": "pieniądze",
+"ex": "Nemám dost peněz na ten lístek.",
+"exp": "Nie mam wystarczająco pieniędzy na ten bilet."
+},
+{
+"id": "P-prsten",
+"l": "P",
+"cs": "prsten",
+"pl": "pierścionek",
+"ex": "Moje máma má krásný prsten po babičce.",
+"exp": "Moja mama ma piękny pierścionek po babci."
+},
+{
+"id": "P-prvni",
+"l": "P",
+"cs": "první",
+"pl": "pierwszy",
+"ex": "První školní den je vždy vzrušující.",
+"exp": "Pierwszy dzień szkoły jest zawsze ekscytujący."
+},
+{
+"id": "P-pes",
+"l": "P",
+"cs": "pes",
+"pl": "pies",
+"ex": "Pes spí na pohovce.",
+"exp": "Pies śpi na kanapie."
+},
+{
+"id": "P-patro",
+"l": "P",
+"cs": "patro",
+"pl": "piętro",
+"ex": "Bydlíme ve třetím patře.",
+"exp": "Mieszkamy na trzecim piętrze."
+},
+{
+"id": "P-fotbal",
+"l": "P",
+"cs": "fotbal",
+"pl": "piłka nożna",
+"ex": "Trénuje fotbal.",
+"exp": "On trenuje piłkę nożną."
+},
+{
+"id": "P-pisen",
+"l": "P",
+"cs": "píseň",
+"pl": "piosenka",
+"ex": "Ta píseň je velmi populární.",
+"exp": "Ta piosenka jest bardzo popularna."
+},
+{
+"id": "P-psat",
+"l": "P",
+"cs": "psát",
+"pl": "pisać",
+"ex": "Píše knihu o cestování.",
+"exp": "Pisze książkę o podróżach."
+},
+{
+"id": "P-pivo",
+"l": "P",
+"cs": "pivo",
+"pl": "piwo",
+"ex": "Jdu s kamarády na pivo.",
+"exp": "Idę na piwo z kolegami."
+},
+{
+"id": "P-pyzamo",
+"l": "P",
+"cs": "pyžamo",
+"pl": "piżama",
+"ex": "Moje pyžamo je velmi pohodlné.",
+"exp": "Moja piżama jest bardzo wygodna."
+},
+{
+"id": "P-namesti",
+"l": "P",
+"cs": "náměstí",
+"pl": "plac",
+"ex": "V centru města se nachází velké náměstí.",
+"exp": "W centrum miasta znajduje się duży plac."
+},
+{
+"id": "P-detske-hriste",
+"l": "P",
+"cs": "dětské hřiště",
+"pl": "plac zabaw",
+"ex": "Na dětském hřišti si děti hrají v písku.",
+"exp": "Na placu zabaw dzieci bawią się w piasku."
+},
+{
+"id": "P-plan",
+"l": "P",
+"cs": "plán",
+"pl": "plan",
+"ex": "Máš na dnešek nějaké plány?",
+"exp": "Masz jakieś plany na dziś?"
+},
+{
+"id": "P-plaz",
+"l": "P",
+"cs": "pláž",
+"pl": "plaża",
+"ex": "Včera jsme šli na pláž.",
+"exp": "Wczoraj poszliśmy na plażę."
+},
+{
+"id": "P-batoh",
+"l": "P",
+"cs": "batoh",
+"pl": "plecak",
+"ex": "Můj batoh je velmi těžký.",
+"exp": "Mój plecak jest bardzo ciężki."
+},
+{
+"id": "P-zada",
+"l": "P",
+"cs": "záda",
+"pl": "plecy",
+"ex": "Včera mě bolela záda.",
+"exp": "Wczoraj bolały mnie plecy."
+},
+{
+"id": "P-kabat",
+"l": "P",
+"cs": "kabát",
+"pl": "płaszcz",
+"ex": "Koupili jsme nový kabát v obchodě.",
+"exp": "Kupiliśmy nowy płaszcz w sklepie."
+},
+{
+"id": "P-pohlavi",
+"l": "P",
+"cs": "pohlaví",
+"pl": "płeć",
+"ex": "Chci znát pohlaví svého dítěte.",
+"exp": "Chcę znać płeć mojego dziecka."
+},
+{
+"id": "P-plavat",
+"l": "P",
+"cs": "plavat",
+"pl": "pływać",
+"ex": "Rád plavu v bazénu.",
+"exp": "Lubię pływać na basenie."
+},
+{
+"id": "P-odpoledne",
+"l": "P",
+"cs": "odpoledne",
+"pl": "po południu",
+"ex": "Odpoledne se setkávám s přáteli.",
+"exp": "Po południu spotykam się z przyjaciółmi."
+},
+{
+"id": "P-vlak",
+"l": "P",
+"cs": "vlak",
+"pl": "pociąg",
+"ex": "Koupili jsme jízdenky na vlak do Varšavy.",
+"exp": "Kupiliśmy bilety na pociąg do Warszawy."
+},
+{
+"id": "P-zacatek",
+"l": "P",
+"cs": "začátek",
+"pl": "początek",
+"ex": "Začátek filmu byl velmi zajímavý.",
+"exp": "Początek filmu był bardzo ciekawy."
+},
+{
+"id": "P-posta",
+"l": "P",
+"cs": "pošta",
+"pl": "poczta",
+"ex": "Bydlím vedle pošty.",
+"exp": "Mieszkam obok poczty."
+},
+{
+"id": "P-pod",
+"l": "P",
+"cs": "pod",
+"pl": "pod",
+"ex": "Pod stolem leží moje taška.",
+"exp": "Pod stołem leży moja torba."
+},
+{
+"id": "P-dan",
+"l": "P",
+"cs": "daň",
+"pl": "podatek",
+"ex": "Musím zaplatit daň do konce měsíce.",
+"exp": "Muszę zapłacić podatek do końca miesiąca."
+},
+{
+"id": "P-podlaha",
+"l": "P",
+"cs": "podlaha",
+"pl": "podłoga",
+"ex": "Podlaha v kuchyni je špinavá.",
+"exp": "Podłoga w kuchni jest brudna."
+},
+{
+"id": "P-podobne",
+"l": "P",
+"cs": "podobně",
+"pl": "podobnie",
+"ex": "Obléká se podobně jako její máma.",
+"exp": "Ona ubiera się podobnie do swojej mamy."
+},
+{
+"id": "P-podpis",
+"l": "P",
+"cs": "podpis",
+"pl": "podpis",
+"ex": "Mám nečitelný podpis.",
+"exp": "Mam nieczytelny podpis."
+},
+{
+"id": "P-cesta",
+"l": "P",
+"cs": "cesta",
+"pl": "podróż",
+"ex": "Cesta po Česku je mým snem.",
+"exp": "Podróż po Czechach to moje marzenie."
+},
+{
+"id": "P-pocasi",
+"l": "P",
+"cs": "počasí",
+"pl": "pogoda",
+"ex": "Jaké je dnes počasí?",
+"exp": "Jaka jest dziś pogoda?"
+},
+{
+"id": "P-pokoj",
+"l": "P",
+"cs": "pokoj",
+"pl": "pokój",
+"ex": "Máme pokoj s výhledem na moře.",
+"exp": "Mamy pokój z widokiem na morze."
+},
+{
+"id": "P-policie",
+"l": "P",
+"cs": "policie",
+"pl": "policja",
+"ex": "Musím zavolat policii.",
+"exp": "Muszę zadzwonić po policję."
+},
+{
+"id": "P-policista",
+"l": "P",
+"cs": "policista",
+"pl": "policjant",
+"ex": "Můj přítel je policista.",
+"exp": "Mój przyjaciel jest policjantem."
+},
+{
+"id": "P-politika",
+"l": "P",
+"cs": "politika",
+"pl": "polityka",
+"ex": "Zajímám se o zahraniční politiku.",
+"exp": "Interesuję się polityką zagraniczną."
+},
+{
+"id": "P-pul",
+"l": "P",
+"cs": "půl",
+"pl": "pół",
+"ex": "Mám jen půl hodiny na přípravu.",
+"exp": "Mam tylko pół godziny na przygotowanie."
+},
+{
+"id": "P-sever",
+"l": "P",
+"cs": "sever",
+"pl": "północ",
+"ex": "Na severu Polska je velmi chladno.",
+"exp": "Na północy Polski jest bardzo zimno."
+},
+{
+"id": "P-jih",
+"l": "P",
+"cs": "jih",
+"pl": "południe",
+"ex": "Bydlím na jihu Francie.",
+"exp": "Mieszkam na południu Francji."
+},
+{
+"id": "P-pomahat",
+"l": "P",
+"cs": "pomáhat",
+"pl": "pomagać",
+"ex": "Pomáhal mi opravit auto.",
+"exp": "Pomagał mi naprawić samochód."
+},
+{
+"id": "P-pomeranc",
+"l": "P",
+"cs": "pomeranč",
+"pl": "pomarańcza",
+"ex": "Jako dezert si dám pomeranč.",
+"exp": "Na deser zjem pomarańczę."
+},
+{
+"id": "P-oranzovy",
+"l": "P",
+"cs": "oranžový",
+"pl": "pomarańczowy",
+"ex": "Koupil jsem oranžovou deku.",
+"exp": "Kupiłem pomarańczowy koc."
+},
+{
+"id": "P-rajce",
+"l": "P",
+"cs": "rajče",
+"pl": "pomidor",
+"ex": "Rajče je zdrojem vitamínu C.",
+"exp": "Pomidor to źródło witaminy C."
+},
+{
+"id": "P-pomoc",
+"l": "P",
+"cs": "pomoc",
+"pl": "pomoc",
+"ex": "Děkuji za pomoc.",
+"exp": "Dziękuję za pomoc."
+},
+{
+"id": "P-napad",
+"l": "P",
+"cs": "nápad",
+"pl": "pomysł",
+"ex": "Mám skvělý nápad na dárek pro maminku.",
+"exp": "Mam świetny pomysł na prezent dla mamy."
+},
+{
+"id": "P-pondeli",
+"l": "P",
+"cs": "pondělí",
+"pl": "poniedziałek",
+"ex": "V pondělí mám návštěvu u kadeřníka.",
+"exp": "W poniedziałek mam wizytę u fryzjera."
+},
+{
+"id": "P-protoze",
+"l": "P",
+"cs": "protože",
+"pl": "ponieważ",
+"ex": "Zůstávám doma, protože prší.",
+"exp": "Zostaję w domu, ponieważ pada deszcz."
+},
+{
+"id": "P-popularni",
+"l": "P",
+"cs": "populární",
+"pl": "popularny",
+"ex": "Je to populární zpěvák.",
+"exp": "On jest popularnym piosenkarzem."
+},
+{
+"id": "P-pristav",
+"l": "P",
+"cs": "přístav",
+"pl": "port",
+"ex": "Přístav v Gdaňsku je jedním z největších v Polsku.",
+"exp": "Port w Gdańsku jest jednym z największych w Polsce."
+},
+{
+"id": "P-penezenka",
+"l": "P",
+"cs": "peněženka",
+"pl": "portfel",
+"ex": "Ztratil jsem svou peněženku v parku.",
+"exp": "Zgubiłem swój portfel w parku."
+},
+{
+"id": "P-potrebovat",
+"l": "P",
+"cs": "potřebovat",
+"pl": "potrzebować",
+"ex": "Potřebuji více času.",
+"exp": "Potrzebuję więcej czasu."
+},
+{
+"id": "P-vazny",
+"l": "P",
+"cs": "vážný",
+"pl": "poważny",
+"ex": "To je vážný problém, musíme ho vyřešit.",
+"exp": "To poważny problem, musimy go rozwiązać."
+},
+{
+"id": "P-vzduch",
+"l": "P",
+"cs": "vzduch",
+"pl": "powietrze",
+"ex": "V tomto parku je čerstvý a čistý vzduch.",
+"exp": "W tym parku powietrze jest świeże i czyste."
+},
+{
+"id": "P-pomaly",
+"l": "P",
+"cs": "pomalý",
+"pl": "powolny",
+"ex": "To byl velmi pomalý den v práci.",
+"exp": "To był bardzo powolny dzień w pracy."
+},
+{
+"id": "P-pozdeji",
+"l": "P",
+"cs": "později",
+"pl": "później",
+"ex": "Zavolám ti později.",
+"exp": "Zadzwonię do ciebie później."
+},
+{
+"id": "P-pozde",
+"l": "P",
+"cs": "pozdě",
+"pl": "późno",
+"ex": "Vždy chodím spát pozdě.",
+"exp": "Zawsze kładę się spać późno."
+},
+{
+"id": "P-pujcovat-si",
+"l": "P",
+"cs": "půjčovat si",
+"pl": "pożyczać",
+"ex": "Rád si půjčuji knihy z knihovny.",
+"exp": "Lubię pożyczać książki z biblioteki."
+},
+{
+"id": "P-prace",
+"l": "P",
+"cs": "práce",
+"pl": "praca",
+"ex": "Tento týden mám hodně práce.",
+"exp": "W tym tygodniu mam dużo pracy."
+},
+{
+"id": "P-pracovat",
+"l": "P",
+"cs": "pracovat",
+"pl": "pracować",
+"ex": "Pracuji od pondělí do pátku.",
+"exp": "Pracuję od poniedziałku do piątku."
+},
+{
+"id": "P-praha",
+"l": "P",
+"cs": "Praha",
+"pl": "Praga",
+"ex": "Bydlím v Praze.",
+"exp": "Mieszkam w Pradze."
+},
+{
+"id": "P-opravdovy",
+"l": "P",
+"cs": "opravdový",
+"pl": "prawdziwy",
+"ex": "To bylo opravdové dobrodružství.",
+"exp": "To była prawdziwa przygoda."
+},
+{
+"id": "P-skoro",
+"l": "P",
+"cs": "skoro",
+"pl": "prawie",
+"ex": "Skoro jsem zapomněl na tvoje narozeniny.",
+"exp": "Prawie zapomniałem o twoich urodzinach."
+},
+{
+"id": "P-darek",
+"l": "P",
+"cs": "dárek",
+"pl": "prezent",
+"ex": "Koupil jsem ti dárek.",
+"exp": "Kupiłem ci prezent."
+},
+{
+"id": "P-problem",
+"l": "P",
+"cs": "problém",
+"pl": "problem",
+"ex": "Nevím, jak vyřešit tento problém.",
+"exp": "Nie wiem, jak rozwiązać ten problem."
+},
+{
+"id": "P-zkouset",
+"l": "P",
+"cs": "zkoušet",
+"pl": "próbować",
+"ex": "Zítra to zkusím znovu.",
+"exp": "Będę próbować ponownie jutro."
+},
+{
+"id": "P-produkt",
+"l": "P",
+"cs": "produkt",
+"pl": "produkt",
+"ex": "Ten produkt je opravdu účinný.",
+"exp": "Ten produkt jest naprawdę skuteczny."
+},
+{
+"id": "P-rovne",
+"l": "P",
+"cs": "rovně",
+"pl": "prosto",
+"ex": "Jdi rovně a odboč doleva.",
+"exp": "Idź prosto i skręć w lewo."
+},
+{
+"id": "P-prosim",
+"l": "P",
+"cs": "prosím",
+"pl": "proszę",
+"ex": "Prosím, udělej to pro mě.",
+"exp": "Proszę, zrób to dla mnie."
+},
+{
+"id": "P-sprcha",
+"l": "P",
+"cs": "sprcha",
+"pl": "prysznic",
+"ex": "Koupila jsem v obchodě novou sprchu.",
+"exp": "Kupiłam nowy prysznic w sklepie."
+},
+{
+"id": "P-pred",
+"l": "P",
+"cs": "před",
+"pl": "przed",
+"ex": "Před obědem si vždy umyji ruce.",
+"exp": "Przed obiadem zawsze myję ręce."
+},
+{
+"id": "P-predmesti",
+"l": "P",
+"cs": "předměstí",
+"pl": "przedmieście",
+"ex": "Moji přátelé bydlí na předměstí.",
+"exp": "Moi przyjaciele mieszkają na przedmieściu."
+},
+{
+"id": "P-prohravat",
+"l": "P",
+"cs": "prohrávat",
+"pl": "przegrywać",
+"ex": "Často prohrává v tenise.",
+"exp": "Często przegrywa w tenisa."
+},
+{
+"id": "P-svacina",
+"l": "P",
+"cs": "svačina",
+"pl": "przekąska",
+"ex": "Před obědem jsme snědli svačinu.",
+"exp": "Przed obiadem zjedliśmy przekąskę."
+},
+{
+"id": "P-promin",
+"l": "P",
+"cs": "promiň",
+"pl": "przepraszam",
+"ex": "Promiň, mám zpoždění.",
+"exp": "Przepraszam, jestem spóźniony."
+},
+{
+"id": "P-stehovat-se",
+"l": "P",
+"cs": "stěhovat se",
+"pl": "przeprowadzać się",
+"ex": "Příští měsíc se budeme stěhovat.",
+"exp": "W przyszłym miesiącu będziemy się przeprowadzać."
+},
+{
+"id": "P-prestavka",
+"l": "P",
+"cs": "přestávka",
+"pl": "przerwa",
+"ex": "Čas na přestávku.",
+"exp": "Czas na przerwę."
+},
+{
+"id": "P-minulost",
+"l": "P",
+"cs": "minulost",
+"pl": "przeszłość",
+"ex": "Často myslím na minulost.",
+"exp": "Często myślę o przeszłości."
+},
+{
+"id": "P-pruvodce",
+"l": "P",
+"cs": "průvodce",
+"pl": "przewodnik",
+"ex": "Je turistický průvodce.",
+"exp": "Jest przewodnikiem turystycznym."
+},
+{
+"id": "P-pres",
+"l": "P",
+"cs": "přes",
+"pl": "przez",
+"ex": "Přešli jsme přes most.",
+"exp": "Przeszliśmy przez most."
+},
+{
+"id": "P-nachlazeni",
+"l": "P",
+"cs": "nachlazení",
+"pl": "przeziębienie",
+"ex": "Mám lehké nachlazení, takže zůstávám doma.",
+"exp": "Mam lekkie przeziębienie, więc zostaję w domu."
+},
+{
+"id": "P-pri",
+"l": "P",
+"cs": "při",
+"pl": "przy",
+"ex": "Při práci poslouchám hudbu.",
+"exp": "Przy pracy słucham muzyki."
+},
+{
+"id": "P-kamarad-pritel",
+"l": "P",
+"cs": "kamarád, přítel",
+"pl": "przyjaciel",
+"ex": "Můj kamarád mě vždy podporuje.",
+"exp": "Mój przyjaciel zawsze mnie wspiera."
+},
+{
+"id": "P-pratelsky",
+"l": "P",
+"cs": "přátelský",
+"pl": "przyjacielski",
+"ex": "Je velmi přátelský.",
+"exp": "Jest bardzo przyjacielski."
+},
+{
+"id": "P-prijet",
+"l": "P",
+"cs": "přijet",
+"pl": "przyjechać",
+"ex": "Přijeď včas, abys se vyhnul dopravním zácpám.",
+"exp": "Przyjedź wcześniej, żeby uniknąć korków."
+},
+{
+"id": "P-prijit",
+"l": "P",
+"cs": "přijít",
+"pl": "przyjść",
+"ex": "Přijď ke mně po práci.",
+"exp": "Przyjdź do mnie po pracy."
+},
+{
+"id": "P-priklad",
+"l": "P",
+"cs": "příklad",
+"pl": "przykład",
+"ex": "Toto je dobrý příklad.",
+"exp": "To jest dobry przykład."
+},
+{
+"id": "P-koreni",
+"l": "P",
+"cs": "koření",
+"pl": "przyprawy",
+"ex": "Nezapomeň do polévky přidat koření.",
+"exp": "Nie zapomnij dodać przypraw do zupy."
+},
+{
+"id": "P-zastavka",
+"l": "P",
+"cs": "zastávka",
+"pl": "przystanek",
+"ex": "Vystupujeme na další zastávce.",
+"exp": "Wysiadamy na następnym przystanku."
+},
+{
+"id": "P-pohledny",
+"l": "P",
+"cs": "pohledný",
+"pl": "przystojny",
+"ex": "Je velmi pohledný.",
+"exp": "Jest bardzo przystojny."
+},
+{
+"id": "P-budoucnost",
+"l": "P",
+"cs": "budoucnost",
+"pl": "przyszłość",
+"ex": "Kým chceš být v budoucnu?",
+"exp": "Kim chcesz być w przyszłości?"
+},
+{
+"id": "P-psycholog",
+"l": "P",
+"cs": "psycholog",
+"pl": "psycholog",
+"ex": "Je psycholog.",
+"exp": "Jest psychologiem."
+},
+{
+"id": "P-ptak",
+"l": "P",
+"cs": "pták",
+"pl": "ptak",
+"ex": "Viděl jsem barevného ptáka na zahradě.",
+"exp": "Widziałem kolorowego ptaka w ogrodzie."
+},
+{
+"id": "P-prazdny",
+"l": "P",
+"cs": "prázdný",
+"pl": "pusty",
+"ex": "Našel jsem prázdný hrnek v kuchyni.",
+"exp": "Znalazłem pusty kubek w kuchni."
+},
+{
+"id": "P-ptat-se",
+"l": "P",
+"cs": "ptát se",
+"pl": "pytać",
+"ex": "Rád se ptám dědečka na staré časy.",
+"exp": "Lubię pytać dziadka o stare czasy."
+},
+{
+"id": "P-otazka",
+"l": "P",
+"cs": "otázka",
+"pl": "pytanie",
+"ex": "Nerozumím té otázce.",
+"exp": "Nie rozumiem tego pytania."
+},
+{
+"id": "R-ucet",
+"l": "R",
+"cs": "účet",
+"pl": "rachunek",
+"ex": "Prosím o účet.",
+"exp": "Proszę o rachunek."
+},
+{
+"id": "R-radio",
+"l": "R",
+"cs": "rádio",
+"pl": "radio",
+"ex": "Poslouchá rádio v kuchyni.",
+"exp": "Ona słucha radia w kuchni."
+},
+{
+"id": "R-radost",
+"l": "R",
+"cs": "radost",
+"pl": "radość",
+"ex": "Cestování mi přináší velkou radost.",
+"exp": "Podróżowanie sprawia mi wielką radość."
+},
+{
+"id": "R-rande",
+"l": "R",
+"cs": "rande",
+"pl": "randka",
+"ex": "Můj přítel mě pozval na rande do kina.",
+"exp": "Mój przyjaciel zaprosił mnie na randkę do kina."
+},
+{
+"id": "R-rano",
+"l": "R",
+"cs": "ráno",
+"pl": "rano",
+"ex": "Vstal jsem v šest ráno, abych si zaběhal.",
+"exp": "Wstałem o szóstej rano, żeby pobiegać."
+},
+{
+"id": "R-spolecne",
+"l": "R",
+"cs": "společně",
+"pl": "razem",
+"ex": "Dejme si společně oběd.",
+"exp": "Zjedzmy razem obiad."
+},
+{
+"id": "R-recept",
+"l": "R",
+"cs": "recept",
+"pl": "recepta",
+"ex": "Lékař mi dal recept.",
+"exp": "Lekarz dał mi receptę."
+},
+{
+"id": "R-rucnik",
+"l": "R",
+"cs": "ručník",
+"pl": "ręcznik",
+"ex": "Vždycky beru ručník na bazén.",
+"exp": "Zawsze zabieram ręcznik na basen."
+},
+{
+"id": "R-ruka",
+"l": "R",
+"cs": "ruka",
+"pl": "ręka",
+"ex": "Pokud máš otázku, zvedni ruku.",
+"exp": "Podnieś rękę, jeśli masz pytanie."
+},
+{
+"id": "R-rukavice",
+"l": "R",
+"cs": "rukavice",
+"pl": "rękawiczki",
+"ex": "Obleč si rukavice, venku je zima.",
+"exp": "Załóż rękawiczki, na dworze jest zimno."
+},
+{
+"id": "R-relax",
+"l": "R",
+"cs": "relax",
+"pl": "relaks",
+"ex": "Po práci potřebuji chvíli relaxu.",
+"exp": "Po pracy potrzebuję chwili relaksu."
+},
+{
+"id": "R-restaurace",
+"l": "R",
+"cs": "restaurace",
+"pl": "restauracja",
+"ex": "Zarezervoval jsem si stůl v restauraci.",
+"exp": "Zarezerwowałem stolik w restauracji."
+},
+{
+"id": "R-delat",
+"l": "R",
+"cs": "dělat",
+"pl": "robić",
+"ex": "Rád dělám snídani.",
+"exp": "Lubię robić śniadanie."
+},
+{
+"id": "R-druh",
+"l": "R",
+"cs": "druh",
+"pl": "rodzaj",
+"ex": "Jaký druh hudby máš nejraději?",
+"exp": "Jaki rodzaj muzyki lubisz najbardziej?"
+},
+{
+"id": "R-rodice",
+"l": "R",
+"cs": "rodiče",
+"pl": "rodzice",
+"ex": "Moji rodiče odjeli na dovolenou.",
+"exp": "Moi rodzice wyjechali na urlop."
+},
+{
+"id": "R-rodina",
+"l": "R",
+"cs": "rodina",
+"pl": "rodzina",
+"ex": "Mám velkou rodinu.",
+"exp": "Mam dużą rodzinę."
+},
+{
+"id": "R-roh",
+"l": "R",
+"cs": "roh",
+"pl": "róg",
+"ex": "Za rohem je skvělá restaurace.",
+"exp": "Za rogiem jest świetna restauracja."
+},
+{
+"id": "R-rok",
+"l": "R",
+"cs": "rok",
+"pl": "rok",
+"ex": "Byl to dobrý rok.",
+"exp": "To był dobry rok."
+},
+{
+"id": "R-rostlina",
+"l": "R",
+"cs": "rostlina",
+"pl": "roślina",
+"ex": "Tato rostlina potřebuje hodně slunce.",
+"exp": "Ta roślina potrzebuje dużo słońca."
+},
+{
+"id": "R-rust",
+"l": "R",
+"cs": "růst",
+"pl": "rosnąć",
+"ex": "Děti rychle rostou.",
+"exp": "Dzieci szybko rosną."
+},
+{
+"id": "R-kolo",
+"l": "R",
+"cs": "kolo",
+"pl": "rower",
+"ex": "Rád jezdím na kole po parku.",
+"exp": "Lubię jeździć na rowerze po parku."
+},
+{
+"id": "R-rovne",
+"l": "R",
+"cs": "rovně",
+"pl": "równo",
+"ex": "Měl rovně zastřižené vlasy.",
+"exp": "Miał równo przycięte włosy."
+},
+{
+"id": "R-mluvit-hovorit",
+"l": "R",
+"cs": "mluvit, hovořit",
+"pl": "rozmawiać",
+"ex": "Teď nemohu mluvit, jsem zaneprázdněný.",
+"exp": "Nie mogę teraz rozmawiać, jestem zajęty."
+},
+{
+"id": "R-velikost",
+"l": "R",
+"cs": "velikost",
+"pl": "rozmiar",
+"ex": "Jakou máš velikost bot?",
+"exp": "Jaki masz rozmiar buta?"
+},
+{
+"id": "R-ruzny",
+"l": "R",
+"cs": "různý",
+"pl": "różny",
+"ex": "Každá země má různé zvyky.",
+"exp": "Każdy kraj ma różne zwyczaje."
+},
+{
+"id": "R-rozumet",
+"l": "R",
+"cs": "rozumět",
+"pl": "rozumieć",
+"ex": "Teď už všemu rozumím.",
+"exp": "Teraz już wszystko rozumiem."
+},
+{
+"id": "R-resit",
+"l": "R",
+"cs": "řešit",
+"pl": "rozwiązywać",
+"ex": "Rád řeším úlohy z matematiky.",
+"exp": "Lubię rozwiązywać zadania z matematyki."
+},
+{
+"id": "R-ryba",
+"l": "R",
+"cs": "ryba",
+"pl": "ryba",
+"ex": "Moje oblíbená ryba je losos.",
+"exp": "Moja ulubiona ryba to łosoś."
+},
+{
+"id": "R-ryze",
+"l": "R",
+"cs": "rýže",
+"pl": "ryż",
+"ex": "Miluji rýži s kari a zeleninou.",
+"exp": "Uwielbiam ryż z curry i warzywami."
+},
+{
+"id": "R-vlada",
+"l": "R",
+"cs": "vláda",
+"pl": "rząd",
+"ex": "Vláda zavedla nové předpisy.",
+"exp": "Rząd wprowadził nowe przepisy."
+},
+{
+"id": "R-vec",
+"l": "R",
+"cs": "věc",
+"pl": "rzecz",
+"ex": "To je velmi důležitá věc v mém životě.",
+"exp": "To bardzo ważna rzecz w moim życiu."
+},
+{
+"id": "R-reka",
+"l": "R",
+"cs": "řeka",
+"pl": "rzeka",
+"ex": "Trávili jsme den u řeky.",
+"exp": "Spędziliśmy dzień nad rzeką."
+},
+{
+"id": "R-socha",
+"l": "R",
+"cs": "socha",
+"pl": "rzeźba",
+"ex": "Tato socha byla vyrobena z mramoru.",
+"exp": "Ta rzeźba została wykonana z marmuru."
+},
+{
+"id": "S-obyvaci-pokoj",
+"l": "S",
+"cs": "obývací pokoj",
+"pl": "salon",
+"ex": "V obývacím pokoji je velká pohovka.",
+"exp": "W salonie jest duża kanapa."
+},
+{
+"id": "S-hlavkovy-salat",
+"l": "S",
+"cs": "hlávkový salát",
+"pl": "sałata",
+"ex": "Hlávkový salát je velmi zdravý.",
+"exp": "Sałata jest bardzo zdrowa."
+},
+{
+"id": "S-salat",
+"l": "S",
+"cs": "salát",
+"pl": "sałatka",
+"ex": "Jako dezert připravíme ovocný salát.",
+"exp": "Na deser przygotujemy sałatkę owocową."
+},
+{
+"id": "S-sam-sama",
+"l": "S",
+"cs": "sám, sama",
+"pl": "sam, sama",
+"ex": "Sám si uklidím pokoj.",
+"exp": "Sam posprzątam w pokoju."
+},
+{
+"id": "S-auto",
+"l": "S",
+"cs": "auto",
+"pl": "samochód",
+"ex": "Opravil jsem si auto.",
+"exp": "Naprawiłem swój samochód."
+},
+{
+"id": "S-letadlo",
+"l": "S",
+"cs": "letadlo",
+"pl": "samolot",
+"ex": "Letadlo startuje v deset.",
+"exp": "Samolot startuje o 10."
+},
+{
+"id": "S-soused",
+"l": "S",
+"cs": "soused",
+"pl": "sąsiad",
+"ex": "Soused nás pozval v sobotu na grilování.",
+"exp": "Sąsiad zaprosił nas na grilla w sobotę."
+},
+{
+"id": "S-stena",
+"l": "S",
+"cs": "stěna",
+"pl": "ściana",
+"ex": "Na stěně visí krásný obraz.",
+"exp": "Na ścianie wisi piękny obraz."
+},
+{
+"id": "S-vterina",
+"l": "S",
+"cs": "vteřina",
+"pl": "sekunda",
+"ex": "Počkej ještě jednu vteřinu, prosím.",
+"exp": "Poczekaj jeszcze jedną sekundę, proszę."
+},
+{
+"id": "S-sen",
+"l": "S",
+"cs": "sen",
+"pl": "sen",
+"ex": "Dnes jsem měl špatný sen.",
+"exp": "Miałem dziś zły sen."
+},
+{
+"id": "S-syr",
+"l": "S",
+"cs": "sýr",
+"pl": "ser",
+"ex": "V tomto salátu je hodně sýra.",
+"exp": "W tej sałatce jest dużo sera."
+},
+{
+"id": "S-srdce",
+"l": "S",
+"cs": "srdce",
+"pl": "serce",
+"ex": "Mé srdce bije rychleji, když jsem s tebou.",
+"exp": "Moje serce bije szybciej, kiedy jestem z tobą."
+},
+{
+"id": "S-serial",
+"l": "S",
+"cs": "seriál",
+"pl": "serial",
+"ex": "Rád se dívám na kriminální seriály.",
+"exp": "Lubię oglądać seriale kryminalne."
+},
+{
+"id": "S-ubrousek",
+"l": "S",
+"cs": "ubrousek",
+"pl": "serwetka",
+"ex": "Podej mi ubrousek, prosím.",
+"exp": "Podaj mi serwetkę, proszę."
+},
+{
+"id": "S-sedat-si",
+"l": "S",
+"cs": "sedat si",
+"pl": "siadać",
+"ex": "Rád si sedám v kavárně u okna.",
+"exp": "Lubię siadać przy oknie w kawiarni."
+},
+{
+"id": "S-volejbal",
+"l": "S",
+"cs": "volejbal",
+"pl": "siatkówka",
+"ex": "Volejbal je velmi populární sport.",
+"exp": "Siatkówka to bardzo popularny sport."
+},
+{
+"id": "S-sedm",
+"l": "S",
+"cs": "sedm",
+"pl": "siedem",
+"ex": "Mám sedm dní volna.",
+"exp": "Mam siedem dni wolnego."
+},
+{
+"id": "S-srpen",
+"l": "S",
+"cs": "srpen",
+"pl": "sierpień",
+"ex": "V srpnu jedu na dovolenou.",
+"exp": "W sierpniu jadę na urlop."
+},
+{
+"id": "S-silny",
+"l": "S",
+"cs": "silný",
+"pl": "silny",
+"ex": "Je velmi silný.",
+"exp": "Jest bardzo silny."
+},
+{
+"id": "S-posilovna",
+"l": "S",
+"cs": "posilovna",
+"pl": "siłownia",
+"ex": "Po práci jdu do posilovny.",
+"exp": "Po pracy idę na siłownię."
+},
+{
+"id": "S-sestra",
+"l": "S",
+"cs": "sestra",
+"pl": "siostra",
+"ex": "Zítra jsou narozeniny mé sestry.",
+"exp": "Jutro są urodziny mojej siostry."
+},
+{
+"id": "S-sedivy",
+"l": "S",
+"cs": "šedivý",
+"pl": "siwy",
+"ex": "Táta má šedivé vlasy, ale stále vypadá mladě.",
+"exp": "Tata ma siwe włosy, ale wciąż wygląda młodo."
+},
+{
+"id": "S-riznuti",
+"l": "S",
+"cs": "říznutí",
+"pl": "skaleczenie",
+"ex": "Mám malé říznutí na prstu.",
+"exp": "Mam małe skaleczenie na palcu."
+},
+{
+"id": "S-obchod",
+"l": "S",
+"cs": "obchod",
+"pl": "sklep",
+"ex": "Jdu na nákup do obchodu.",
+"exp": "Idę na zakupy do sklepu."
+},
+{
+"id": "S-odbocit",
+"l": "S",
+"cs": "odbočit",
+"pl": "skręcić",
+"ex": "Odboč doleva.",
+"exp": "Skręć w lewo."
+},
+{
+"id": "S-krizovatka",
+"l": "S",
+"cs": "křižovatka",
+"pl": "skrzyżowanie",
+"ex": "Křižovatka je zablokovaná.",
+"exp": "Skrzyżowanie jest zablokowane."
+},
+{
+"id": "S-nasledek",
+"l": "S",
+"cs": "následek",
+"pl": "skutek",
+"ex": "To byl následek mého špatného rozhodnutí.",
+"exp": "To był skutek mojej złej decyzji."
+},
+{
+"id": "S-slavny",
+"l": "S",
+"cs": "slavný",
+"pl": "sławny",
+"ex": "Tento herec je velmi slavný.",
+"exp": "Ten aktor jest bardzo sławny."
+},
+{
+"id": "S-sladky",
+"l": "S",
+"cs": "sladký",
+"pl": "słodki",
+"ex": "Tato čokoláda je opravdu sladká.",
+"exp": "Ta czekolada jest naprawdę słodka."
+},
+{
+"id": "S-slunce",
+"l": "S",
+"cs": "slunce",
+"pl": "słońce",
+"ex": "Slunce zapadá v 18.30.",
+"exp": "Słońce zachodzi o 18.30."
+},
+{
+"id": "S-slany",
+"l": "S",
+"cs": "slaný",
+"pl": "słony",
+"ex": "Tato polévka je příliš slaná.",
+"exp": "Ta zupa jest za słona."
+},
+{
+"id": "S-slovnik",
+"l": "S",
+"cs": "slovník",
+"pl": "słownik",
+"ex": "Koupil jsem si italsko-polský slovník.",
+"exp": "Kupiłem słownik włosko-polski."
+},
+{
+"id": "S-slovo",
+"l": "S",
+"cs": "slovo",
+"pl": "słowo",
+"ex": "Nerozumím tomu slovu.",
+"exp": "Nie rozumiem tego słowa."
+},
+{
+"id": "S-poslouchat",
+"l": "S",
+"cs": "poslouchat",
+"pl": "słuchać",
+"ex": "Pozorně poslouchej, je to velmi důležité.",
+"exp": "Słuchaj uważnie, to bardzo ważne."
+},
+{
+"id": "S-sluchatka",
+"l": "S",
+"cs": "sluchátka",
+"pl": "słuchawki",
+"ex": "Kde jsou moje sluchátka?",
+"exp": "Gdzie są moje słuchawki?"
+},
+{
+"id": "S-prichut",
+"l": "S",
+"cs": "příchuť",
+"pl": "smak",
+"ex": "Jaká je tvoje oblíbená příchuť?",
+"exp": "Jaki jest twój ulubiony smak?"
+},
+{
+"id": "S-smat-se",
+"l": "S",
+"cs": "smát se",
+"pl": "śmiać się",
+"ex": "Nemůžu se přestat smát.",
+"exp": "Nie mogę przestać się śmiać."
+},
+{
+"id": "S-odpadky",
+"l": "S",
+"cs": "odpadky",
+"pl": "śmieci",
+"ex": "Vyhodil jsem odpadky do správného koše.",
+"exp": "Wyrzuciłem śmieci do odpowiedniego kosza."
+},
+{
+"id": "S-smutny",
+"l": "S",
+"cs": "smutný",
+"pl": "smutny",
+"ex": "Je velmi smutný, něco se muselo stát.",
+"exp": "Jest bardzo smutny, coś musiało się stać."
+},
+{
+"id": "S-snidane",
+"l": "S",
+"cs": "snídaně",
+"pl": "śniadanie",
+"ex": "Dnes mám k snídani toasty.",
+"exp": "Dziś na śniadanie mam tosty."
+},
+{
+"id": "S-snih",
+"l": "S",
+"cs": "sníh",
+"pl": "śnieg",
+"ex": "Dnes napadlo hodně sněhu.",
+"exp": "Dzisiaj napadało dużo śniegu."
+},
+{
+"id": "S-sobota",
+"l": "S",
+"cs": "sobota",
+"pl": "sobota",
+"ex": "V sobotu vždycky chodím do posilovny.",
+"exp": "W sobotę zawsze chodzę na siłownię."
+},
+{
+"id": "S-dzus",
+"l": "S",
+"cs": "džus",
+"pl": "sok",
+"ex": "Udělala jsem jablečný džus.",
+"exp": "Zrobiłam sok jabłkowy."
+},
+{
+"id": "S-sul",
+"l": "S",
+"cs": "sůl",
+"pl": "sól",
+"ex": "Nezapomeň přidat sůl do polévky.",
+"exp": "Nie zapomnij dodać soli do zupy."
+},
+{
+"id": "S-spat",
+"l": "S",
+"cs": "spát",
+"pl": "spać",
+"ex": "Jdu spát, je už pozdě.",
+"exp": "Idę spać, jest już późno."
+},
+{
+"id": "S-prochazet-se",
+"l": "S",
+"cs": "procházet se",
+"pl": "spacerować",
+"ex": "Rád se procházím po parku.",
+"exp": "Lubię spacerować po parku."
+},
+{
+"id": "S-zpivat",
+"l": "S",
+"cs": "zpívat",
+"pl": "śpiewać",
+"ex": "Rád zpívám v autě.",
+"exp": "Uwielbiam śpiewać w samochodzie."
+},
+{
+"id": "S-sukne",
+"l": "S",
+"cs": "sukně",
+"pl": "spódnica",
+"ex": "Koupila jsem si novou sukni.",
+"exp": "Kupiłam nową spódnicę."
+},
+{
+"id": "S-kalhoty",
+"l": "S",
+"cs": "kalhoty",
+"pl": "spodnie",
+"ex": "Dnes jsem si oblékl své oblíbené kalhoty.",
+"exp": "Założyłem dziś moje ulubione spodnie."
+},
+{
+"id": "S-klidny",
+"l": "S",
+"cs": "klidný",
+"pl": "spokojny",
+"ex": "Je vždy klidný.",
+"exp": "On zawsze jest spokojny."
+},
+{
+"id": "S-spolecnost",
+"l": "S",
+"cs": "společnost",
+"pl": "społeczeństwo",
+"ex": "Česká společnost je velmi tolerantní.",
+"exp": "Czeskie społeczeństwo jest bardzo tolerancyjne."
+},
+{
+"id": "S-sport",
+"l": "S",
+"cs": "sport",
+"pl": "sport",
+"ex": "Můj oblíbený sport je tenis.",
+"exp": "Mój ulubiony sport to tenis."
+},
+{
+"id": "S-zpusob",
+"l": "S",
+"cs": "způsob",
+"pl": "sposób",
+"ex": "To je dobrý způsob výuky.",
+"exp": "To jest dobry sposób na naukę."
+},
+{
+"id": "S-setkavat-se",
+"l": "S",
+"cs": "setkávat se",
+"pl": "spotykać się",
+"ex": "Rád se setkávám s přáteli.",
+"exp": "Lubię spotykać się z przyjaciółmi."
+},
+{
+"id": "S-uklizet",
+"l": "S",
+"cs": "uklízet",
+"pl": "sprzątać",
+"ex": "Nerad uklízím po obědě.",
+"exp": "Nie lubię sprzątać po obiedzie."
+},
+{
+"id": "S-prodavat",
+"l": "S",
+"cs": "prodávat",
+"pl": "sprzedawać",
+"ex": "Prodáváme naše staré oblečení.",
+"exp": "Sprzedajemy nasze stare ubrania."
+},
+{
+"id": "S-stribro",
+"l": "S",
+"cs": "stříbro",
+"pl": "srebro",
+"ex": "Stříbro je levnější než zlato.",
+"exp": "Srebro jest tańsze niż złoto."
+},
+{
+"id": "S-prumerny",
+"l": "S",
+"cs": "průměrný",
+"pl": "średni",
+"ex": "Průměrná teplota v létě činí 25 stupňů Celsia.",
+"exp": "Średnia temperatura latem wynosi 25 stopni Celsjusza."
+},
+{
+"id": "S-streda",
+"l": "S",
+"cs": "středa",
+"pl": "środa",
+"ex": "Ve středu budu mít důležitou schůzku.",
+"exp": "W środę będę miał ważne spotkanie."
+},
+{
+"id": "S-stred",
+"l": "S",
+"cs": "střed",
+"pl": "środek",
+"ex": "To je střed tohoto kruhu.",
+"exp": "To jest środek tego okręgu."
+},
+{
+"id": "S-stat",
+"l": "S",
+"cs": "stát",
+"pl": "stać",
+"ex": "Musím stát ve frontě.",
+"exp": "Muszę stać w kolejce."
+},
+{
+"id": "S-vlakove-nadrazi",
+"l": "S",
+"cs": "vlakové nádraží",
+"pl": "stacja kolejowa",
+"ex": "Sejdeme se na vlakovém nádraží.",
+"exp": "Spotkajmy się na stacji kolejowej."
+},
+{
+"id": "S-stary",
+"l": "S",
+"cs": "starý",
+"pl": "stary",
+"ex": "Mám staré hodinky.",
+"exp": "Mam stary zegarek."
+},
+{
+"id": "S-lod",
+"l": "S",
+"cs": "loď",
+"pl": "statek",
+"ex": "Rád se dívám na lodě v přístavu.",
+"exp": "Lubię oglądać statki w porcie."
+},
+{
+"id": "S-sto",
+"l": "S",
+"cs": "sto",
+"pl": "sto",
+"ex": "Mám sto korun.",
+"exp": "Mam sto koron."
+},
+{
+"id": "S-hlavni-mesto",
+"l": "S",
+"cs": "hlavní město",
+"pl": "stolica",
+"ex": "Praha je hlavním městem Česka.",
+"exp": "Praga jest stolicą Czech."
+},
+{
+"id": "S-stul",
+"l": "S",
+"cs": "stůl",
+"pl": "stół",
+"ex": "Mám nový stůl v kuchyni.",
+"exp": "Mam nowy stół w kuchni."
+},
+{
+"id": "S-chodidlo",
+"l": "S",
+"cs": "chodidlo",
+"pl": "stopa",
+"ex": "Bolí mě chodidla.",
+"exp": "Bolą mnie stopy."
+},
+{
+"id": "S-strach",
+"l": "S",
+"cs": "strach",
+"pl": "strach",
+"ex": "Překonal svůj strach.",
+"exp": "Pokonał swój strach."
+},
+{
+"id": "S-strana",
+"l": "S",
+"cs": "strana",
+"pl": "strona",
+"ex": "Přečetl jsem jen první stranu.",
+"exp": "Przeczytałem tylko pierwszą stronę."
+},
+{
+"id": "S-webova-stranka",
+"l": "S",
+"cs": "webová stránka",
+"pl": "strona internetowa",
+"ex": "Podíval ses na naši webovou stránku?",
+"exp": "Czy zajrzałeś na naszą stronę internetową?"
+},
+{
+"id": "S-student",
+"l": "S",
+"cs": "student",
+"pl": "student",
+"ex": "Jsem student práv.",
+"exp": "Jestem studentem prawa."
+},
+{
+"id": "S-studovat",
+"l": "S",
+"cs": "studovat",
+"pl": "studiować",
+"ex": "Kde chceš studovat?",
+"exp": "Gdzie chcesz studiować?"
+},
+{
+"id": "S-leden",
+"l": "S",
+"cs": "leden",
+"pl": "styczeń",
+"ex": "V lednu slavíme Nový rok.",
+"exp": "W styczniu obchodzimy Nowy Rok."
+},
+{
+"id": "S-suchy",
+"l": "S",
+"cs": "suchý",
+"pl": "suchy",
+"ex": "Mám rád suchý chléb.",
+"exp": "Lubię suchy chleb."
+},
+{
+"id": "S-saty",
+"l": "S",
+"cs": "šaty",
+"pl": "sukienka",
+"ex": "Oblékla jsem si zelené šaty.",
+"exp": "Założyłam zieloną sukienkę."
+},
+{
+"id": "S-supermarket",
+"l": "S",
+"cs": "supermarket",
+"pl": "supermarket",
+"ex": "V supermarketech jsou teď akce.",
+"exp": "W supermarketach są teraz promocje."
+},
+{
+"id": "S-syrovy",
+"l": "S",
+"cs": "syrový",
+"pl": "surowy",
+"ex": "Mám rád syrovou zeleninu.",
+"exp": "Lubię surowe warzywa."
+},
+{
+"id": "S-svet",
+"l": "S",
+"cs": "svět",
+"pl": "świat",
+"ex": "Náš svět je plný překvapení.",
+"exp": "Nasz świat jest pełen niespodzianek."
+},
+{
+"id": "S-svicka",
+"l": "S",
+"cs": "svíčka",
+"pl": "świeczka",
+"ex": "Na stole hoří malá svíčka.",
+"exp": "Na stole pali się mała świeczka."
+},
+{
+"id": "S-svatek",
+"l": "S",
+"cs": "svátek",
+"pl": "święto",
+"ex": "Zítra máme v práci malý svátek.",
+"exp": "Jutro w pracy mamy małe święto."
+},
+{
+"id": "S-cerstvy",
+"l": "S",
+"cs": "čerstvý",
+"pl": "świeży",
+"ex": "K obědu jsem si koupil čerstvou rybu.",
+"exp": "Kupiłem świeżą rybę na obiad."
+},
+{
+"id": "S-silvestr",
+"l": "S",
+"cs": "Silvestr",
+"pl": "Sylwester",
+"ex": "Budeme slavit Silvestra v Praze.",
+"exp": "Będziemy świętować Sylwestra w Pradze."
+},
+{
+"id": "S-syn",
+"l": "S",
+"cs": "syn",
+"pl": "syn",
+"ex": "Má jednoho syna a dvě dcery.",
+"exp": "On ma jednego syna i dwie córki."
+},
+{
+"id": "S-loznice",
+"l": "S",
+"cs": "ložnice",
+"pl": "sypialnia",
+"ex": "Moje ložnice je v prvním patře.",
+"exp": "Moja sypialnia jest na pierwszym piętrze."
+},
+{
+"id": "S-sala",
+"l": "S",
+"cs": "šála",
+"pl": "szalik",
+"ex": "Mám novou šálu na zimu.",
+"exp": "Mam nowy szalik na zimę."
+},
+{
+"id": "S-sance",
+"l": "S",
+"cs": "šance",
+"pl": "szansa",
+"ex": "Nepromarni tu šanci.",
+"exp": "Nie zmarnuj tej szansy."
+},
+{
+"id": "S-sedy",
+"l": "S",
+"cs": "šedý",
+"pl": "szary",
+"ex": "Rád nosím šedé oblečení.",
+"exp": "Lubię nosić szare ubrania."
+},
+{
+"id": "S-stastny",
+"l": "S",
+"cs": "šťastný",
+"pl": "szczęśliwy",
+"ex": "Dnes je velmi šťastný den.",
+"exp": "Dziś jest bardzo szczęśliwy dzień."
+},
+{
+"id": "S-zubni-kartacek",
+"l": "S",
+"cs": "zubní kartáček",
+"pl": "szczoteczka do zębów",
+"ex": "Nezapomeň si vzít zubní kartáček.",
+"exp": "Nie zapomnij zabrać szczoteczki do zębów."
+},
+{
+"id": "S-stihly",
+"l": "S",
+"cs": "štíhlý",
+"pl": "szczupły",
+"ex": "Je velmi štíhlý a vysoký.",
+"exp": "Jest bardzo szczupły i wysoki."
+},
+{
+"id": "S-sef",
+"l": "S",
+"cs": "šéf",
+"pl": "szef",
+"ex": "Můj šéf je velmi milý.",
+"exp": "Mój szef jest bardzo miły."
+},
+{
+"id": "S-siroky",
+"l": "S",
+"cs": "široký",
+"pl": "szeroki",
+"ex": "To je velmi široká ulice.",
+"exp": "To jest bardzo szeroka ulica."
+},
+{
+"id": "S-sest",
+"l": "S",
+"cs": "šest",
+"pl": "sześć",
+"ex": "V krabici je šest sušenek.",
+"exp": "W pudełku jest sześć ciastek."
+},
+{
+"id": "S-sklenice",
+"l": "S",
+"cs": "sklenice",
+"pl": "szklanka",
+"ex": "Prosím o sklenici vody.",
+"exp": "Poproszę szklankę wody."
+},
+{
+"id": "S-sklo",
+"l": "S",
+"cs": "sklo",
+"pl": "szkło",
+"ex": "Mám rád barevné sklo.",
+"exp": "Lubię kolorowe szkło."
+},
+{
+"id": "S-skola",
+"l": "S",
+"cs": "škola",
+"pl": "szkoła",
+"ex": "Moje škola je velmi blízko.",
+"exp": "Moja szkoła jest bardzo blisko."
+},
+{
+"id": "S-spenat",
+"l": "S",
+"cs": "špenát",
+"pl": "szpinak",
+"ex": "Mám rád špenát s česnekem.",
+"exp": "Lubię szpinak z czosnkiem."
+},
+{
+"id": "S-nemocnice",
+"l": "S",
+"cs": "nemocnice",
+"pl": "szpital",
+"ex": "Můj kolega pracuje v nemocnici.",
+"exp": "Mój kolega pracuje w szpitalu."
+},
+{
+"id": "S-umeni",
+"l": "S",
+"cs": "umění",
+"pl": "sztuka",
+"ex": "Umění má velký vliv na společnost.",
+"exp": "Sztuka ma duży wpływ na społeczeństwo."
+},
+{
+"id": "S-hledat",
+"l": "S",
+"cs": "hledat",
+"pl": "szukać",
+"ex": "Musím si hledat novou práci.",
+"exp": "Muszę szukać nowej pracy."
+},
+{
+"id": "S-svagr",
+"l": "S",
+"cs": "švagr",
+"pl": "szwagier",
+"ex": "Můj švagr má psa a dvě kočky.",
+"exp": "Mój szwagier ma psa i dwa koty."
+},
+{
+"id": "S-rychly",
+"l": "S",
+"cs": "rychlý",
+"pl": "szybki",
+"ex": "Chtěl bych mít doma rychlý internet.",
+"exp": "Chciałbym mieć w domu szybki internet."
+},
+{
+"id": "S-sunka",
+"l": "S",
+"cs": "šunka",
+"pl": "szynka",
+"ex": "Dělám sendviče se šunkou a sýrem.",
+"exp": "Robię kanapki z szynką i serem."
+},
+{
+"id": "T-tableta",
+"l": "T",
+"cs": "tableta",
+"pl": "tabletka",
+"ex": "Každé ráno spolknu malou tabletu.",
+"exp": "Codziennie rano połykam małą tabletkę."
+},
+{
+"id": "T-ano",
+"l": "T",
+"cs": "ano",
+"pl": "tak",
+"ex": "Ano, souhlasím s tvým názorem.",
+"exp": "Tak, zgadzam się z twoją opinią."
+},
+{
+"id": "T-takovy",
+"l": "T",
+"cs": "takový",
+"pl": "taki",
+"ex": "To je takový krásný pohled.",
+"exp": "To jest taki piękny widok."
+},
+{
+"id": "T-talir",
+"l": "T",
+"cs": "talíř",
+"pl": "talerz",
+"ex": "Podej mi talíř, prosím.",
+"exp": "Podaj mi talerz, proszę."
+},
+{
+"id": "T-tam",
+"l": "T",
+"cs": "tam",
+"pl": "tam",
+"ex": "Tam je tvoje místo.",
+"exp": "Tam jest twoje miejsce."
+},
+{
+"id": "T-tamta",
+"l": "T",
+"cs": "tamta",
+"pl": "tamta",
+"ex": "Tamta dívka je velmi milá.",
+"exp": "Tamta dziewczyna jest bardzo miła."
+},
+{
+"id": "T-tancit",
+"l": "T",
+"cs": "tančit",
+"pl": "tańczyć",
+"ex": "Miluji tančit na večírcích.",
+"exp": "Uwielbiam tańczyć na imprezach."
+},
+{
+"id": "T-levny",
+"l": "T",
+"cs": "levný",
+"pl": "tani",
+"ex": "Rád kupuji levné oblečení.",
+"exp": "Lubię kupować tanie ubrania."
+},
+{
+"id": "T-tanec",
+"l": "T",
+"cs": "tanec",
+"pl": "taniec",
+"ex": "Tanec je moje vášeň.",
+"exp": "Taniec to moja pasja."
+},
+{
+"id": "T-terasa",
+"l": "T",
+"cs": "terasa",
+"pl": "taras",
+"ex": "Rád piju kávu na terase.",
+"exp": "Lubię pić kawę na tarasie."
+},
+{
+"id": "T-trh",
+"l": "T",
+"cs": "trh",
+"pl": "targ",
+"ex": "Na trhu jsme koupili čerstvý chléb.",
+"exp": "Kupiliśmy świeży chleb na targu."
+},
+{
+"id": "T-tata",
+"l": "T",
+"cs": "táta",
+"pl": "tata",
+"ex": "Můj táta rád fotí.",
+"exp": "Mój tata lubi robić zdjęcia."
+},
+{
+"id": "T-tetovani",
+"l": "T",
+"cs": "tetování",
+"pl": "tatuaż",
+"ex": "Mám tetování na rameni.",
+"exp": "Mam tatuaż na ramieniu."
+},
+{
+"id": "T-telefon",
+"l": "T",
+"cs": "telefon",
+"pl": "telefon",
+"ex": "Máš nový telefon?",
+"exp": "Masz nowy telefon?"
+},
+{
+"id": "T-televize",
+"l": "T",
+"cs": "televize",
+"pl": "telewizor",
+"ex": "Každý den sledujeme zprávy v televizi.",
+"exp": "Codziennie oglądamy wiadomości w telewizji."
+},
+{
+"id": "T-tenis",
+"l": "T",
+"cs": "tenis",
+"pl": "tenis",
+"ex": "Chtěl bych se naučit hrát tenis.",
+"exp": "Chciałbym nauczyć się grać w tenisa."
+},
+{
+"id": "T-ted",
+"l": "T",
+"cs": "teď",
+"pl": "teraz",
+"ex": "Teď musím jít do práce.",
+"exp": "Teraz muszę iść do pracy."
+},
+{
+"id": "T-styskat-se",
+"l": "T",
+"cs": "stýskat se",
+"pl": "tęsknić",
+"ex": "Stýská se mi po tvém úsměvu.",
+"exp": "Tęsknię za twoim uśmiechem."
+},
+{
+"id": "T-prekladat",
+"l": "T",
+"cs": "překládat",
+"pl": "tłumaczyć",
+"ex": "Rád překládám obtížné texty pro přátele.",
+"exp": "Lubię tłumaczyć trudne teksty znajomym."
+},
+{
+"id": "T-toaleta",
+"l": "T",
+"cs": "toaleta",
+"pl": "toaleta",
+"ex": "Kde je toaleta?",
+"exp": "Gdzie jest toaleta?"
+},
+{
+"id": "T-taska",
+"l": "T",
+"cs": "taška",
+"pl": "torba",
+"ex": "Potřebuji novou tašku na notebook.",
+"exp": "Potrzebuję nowej torby na laptopa."
+},
+{
+"id": "T-toast",
+"l": "T",
+"cs": "toast",
+"pl": "tost",
+"ex": "K snídani jsem si udělal toast s vejcem.",
+"exp": "Na śniadanie zrobiłem sobie tost z jajkiem."
+},
+{
+"id": "T-tramvaj",
+"l": "T",
+"cs": "tramvaj",
+"pl": "tramwaj",
+"ex": "Jedu tramvají do práce.",
+"exp": "Jadę tramwajem do pracy."
+},
+{
+"id": "T-doprava",
+"l": "T",
+"cs": "doprava",
+"pl": "transport",
+"ex": "Zorganizuj dopravu na letiště.",
+"exp": "Zorganizuj transport na lotnisko."
+},
+{
+"id": "T-trochu",
+"l": "T",
+"cs": "trochu",
+"pl": "trochę",
+"ex": "Potřebuji trochu více informací.",
+"exp": "Potrzebuję trochę więcej informacji."
+},
+{
+"id": "T-obtizny",
+"l": "T",
+"cs": "obtížný",
+"pl": "trudny",
+"ex": "Tento úkol je velmi obtížný.",
+"exp": "To zadanie jest bardzo trudne."
+},
+{
+"id": "T-jahoda",
+"l": "T",
+"cs": "jahoda",
+"pl": "truskawka",
+"ex": "Tyto jahody jsou velmi sladké.",
+"exp": "Te truskawki są bardzo słodkie."
+},
+{
+"id": "T-treti",
+"l": "T",
+"cs": "třetí",
+"pl": "trzeci",
+"ex": "Třetí den po sobě prší.",
+"exp": "Trzeci dzień z rzędu pada deszcz."
+},
+{
+"id": "T-tri",
+"l": "T",
+"cs": "tři",
+"pl": "trzy",
+"ex": "Mám doma tři kočky.",
+"exp": "Mam w domu trzy koty."
+},
+{
+"id": "T-tady",
+"l": "T",
+"cs": "tady",
+"pl": "tu",
+"ex": "Tady je velmi ticho.",
+"exp": "Tu jest bardzo cicho."
+},
+{
+"id": "T-tvrdy",
+"l": "T",
+"cs": "tvrdý",
+"pl": "twardy",
+"ex": "Moje matrace je příliš tvrdá.",
+"exp": "Mój materac jest za twardy."
+},
+{
+"id": "T-oblicej",
+"l": "T",
+"cs": "obličej",
+"pl": "twarz",
+"ex": "Má široký obličej.",
+"exp": "Ma szeroką twarz."
+},
+{
+"id": "T-tvuj",
+"l": "T",
+"cs": "tvůj",
+"pl": "twój",
+"ex": "Viděl jsem tvůj nový notebook. Vypadá opravdu skvěle.",
+"exp": "Widziałem twój nowy laptop. Wygląda naprawdę świetnie."
+},
+{
+"id": "T-ty",
+"l": "T",
+"cs": "ty",
+"pl": "ty",
+"ex": "Ty máš skvělé nápady.",
+"exp": "Ty masz świetne pomysły."
+},
+{
+"id": "T-tyden",
+"l": "T",
+"cs": "týden",
+"pl": "tydzień",
+"ex": "Celý týden jsem strávil na horách.",
+"exp": "Spędziłem cały tydzień w górach."
+},
+{
+"id": "T-tisic",
+"l": "T",
+"cs": "tisíc",
+"pl": "tysiąc",
+"ex": "To stojí tisíc korun.",
+"exp": "To kosztuje tysiąc koron."
+},
+{
+"id": "U-oblekat-se",
+"l": "U",
+"cs": "oblékat se",
+"pl": "ubierać się",
+"ex": "Vždycky se obléká módně.",
+"exp": "Ona zawsze ubiera się modnie."
+},
+{
+"id": "U-obleceni",
+"l": "U",
+"cs": "oblečení",
+"pl": "ubrania",
+"ex": "Koupili jsme nové oblečení na prázdniny.",
+"exp": "Kupiliśmy nowe ubrania na wakacje."
+},
+{
+"id": "U-ucho",
+"l": "U",
+"cs": "ucho",
+"pl": "ucho",
+"ex": "Bolí mě ucho z poslechu hlasité hudby.",
+"exp": "Boli mnie ucho od słuchania głośnej muzyki."
+},
+{
+"id": "U-pocit",
+"l": "U",
+"cs": "pocit",
+"pl": "uczucie",
+"ex": "Ten pocit se objevuje každé ráno.",
+"exp": "To uczucie pojawia się każdego ranka."
+},
+{
+"id": "U-ucit-se",
+"l": "U",
+"cs": "učit se",
+"pl": "uczyć się",
+"ex": "Začínám se učit nový jazyk.",
+"exp": "Zaczynam uczyć się nowego języka."
+},
+{
+"id": "U-ulice",
+"l": "U",
+"cs": "ulice",
+"pl": "ulica",
+"ex": "Naše ulice je velmi klidná.",
+"exp": "Nasza ulica jest bardzo spokojna."
+},
+{
+"id": "U-oblibeny",
+"l": "U",
+"cs": "oblíbený",
+"pl": "ulubiony",
+"ex": "Jaký je tvůj oblíbený film?",
+"exp": "Jaki jest twój ulubiony film?"
+},
+{
+"id": "U-svalnaty",
+"l": "U",
+"cs": "svalnatý",
+"pl": "umięśniony",
+"ex": "Je velmi svalnatý.",
+"exp": "Jest bardzo umięśniony."
+},
+{
+"id": "U-smlouva",
+"l": "U",
+"cs": "smlouva",
+"pl": "umowa",
+"ex": "Smlouva je platná tři roky.",
+"exp": "Umowa jest ważna przez trzy lata."
+},
+{
+"id": "U-umyt-se",
+"l": "U",
+"cs": "umýt se",
+"pl": "umyć się",
+"ex": "Musím se po tréninku umýt.",
+"exp": "Muszę się umyć po treningu."
+},
+{
+"id": "U-univerzita",
+"l": "U",
+"cs": "univerzita",
+"pl": "uniwersytet",
+"ex": "Moje sestřenice studuje na univerzitě.",
+"exp": "Moja kuzynka studiuje na uniwersytecie."
+},
+{
+"id": "U-vedro",
+"l": "U",
+"cs": "vedro",
+"pl": "upał",
+"ex": "Je vedro k nevydržení.",
+"exp": "Upał jest nie do zniesienia."
+},
+{
+"id": "U-narodit-se",
+"l": "U",
+"cs": "narodit se",
+"pl": "urodzić się",
+"ex": "Narodila jsem se v Praze.",
+"exp": "Urodziłam się w Pradze."
+},
+{
+"id": "U-narozeniny",
+"l": "U",
+"cs": "narozeniny",
+"pl": "urodziny",
+"ex": "Máme narozeniny ve stejném měsíci.",
+"exp": "Mamy urodziny w tym samym miesiącu."
+},
+{
+"id": "U-usmivat-se",
+"l": "U",
+"cs": "usmívat se",
+"pl": "uśmiechać się",
+"ex": "Vždycky se usmíváš, když mě vidíš.",
+"exp": "Zawsze się uśmiechasz, kiedy mnie widzisz."
+},
+{
+"id": "U-usta",
+"l": "U",
+"cs": "ústa",
+"pl": "usta",
+"ex": "Dotkl jsem se studené sklenice suchými ústy.",
+"exp": "Dotknąłem zimnej szklanki suchymi ustami."
+},
+{
+"id": "U-pozor",
+"l": "U",
+"cs": "pozor",
+"pl": "uwaga",
+"ex": "Pozor, na dnešek jsou předpovídány silné větry.",
+"exp": "Uwaga, na dziś prognozowane są silne wiatry."
+},
+{
+"id": "W-v",
+"l": "W",
+"cs": "v",
+"pl": "w",
+"ex": "Bydlím v Londýně.",
+"exp": "Mieszkam w Londynie."
+},
+{
+"id": "W-dolu",
+"l": "W",
+"cs": "dolů",
+"pl": "w dół",
+"ex": "Podívej se dolů, uvidíš stopy zvířat.",
+"exp": "Spójrz w dół, zobaczysz ślady zwierząt."
+},
+{
+"id": "W-nahoru",
+"l": "W",
+"cs": "nahoru",
+"pl": "w górę",
+"ex": "Vždy se dívej nahoru, nikdy dolů.",
+"exp": "Zawsze patrz w górę, nigdy w dół."
+},
+{
+"id": "W-doleva",
+"l": "W",
+"cs": "doleva",
+"pl": "w lewo",
+"ex": "Odboč doleva, abys došel k obchodu.",
+"exp": "Skręć w lewo, aby dotrzeć do sklepu."
+},
+{
+"id": "W-doprava",
+"l": "W",
+"cs": "doprava",
+"pl": "w prawo",
+"ex": "Odboč doprava a najdeš můj dům.",
+"exp": "Skręć w prawo, a znajdziesz mój dom."
+},
+{
+"id": "W-prazdniny",
+"l": "W",
+"cs": "prázdniny",
+"pl": "wakacje",
+"ex": "Prázdniny trvaly dva týdny.",
+"exp": "Wakacje trwały dwa tygodnie."
+},
+{
+"id": "W-valentyn",
+"l": "W",
+"cs": "Valentýn",
+"pl": "walentynki",
+"ex": "Valentýn se slaví 14. února.",
+"exp": "Walentynki obchodzi się 14 lutego."
+},
+{
+"id": "W-kufr",
+"l": "W",
+"cs": "kufr",
+"pl": "walizka",
+"ex": "Ztratil jsem kufr na letišti.",
+"exp": "Zgubiłem walizkę na lotnisku."
+},
+{
+"id": "W-mena",
+"l": "W",
+"cs": "měna",
+"pl": "waluta",
+"ex": "Jaká je současná měna v České republice?",
+"exp": "Jaka jest obecna waluta w Czechach?"
+},
+{
+"id": "W-zelenina",
+"l": "W",
+"cs": "zelenina",
+"pl": "warzywa",
+"ex": "Vařím zeleninu k obědu.",
+"exp": "Gotuję warzywa na obiad."
+},
+{
+"id": "W-knir",
+"l": "W",
+"cs": "knír",
+"pl": "wąsy",
+"ex": "Dědeček má šedivý knír.",
+"exp": "Dziadek ma siwe wąsy."
+},
+{
+"id": "W-dulezity",
+"l": "W",
+"cs": "důležitý",
+"pl": "ważny",
+"ex": "Mám důležitou schůzku v 10 hodin.",
+"exp": "Mam ważne spotkanie o 10."
+},
+{
+"id": "W-vchazet",
+"l": "W",
+"cs": "vcházet",
+"pl": "wchodzić",
+"ex": "Sem nemůžeš vcházet se psem.",
+"exp": "Nie możesz tu wchodzić z psem."
+},
+{
+"id": "W-drive",
+"l": "W",
+"cs": "dříve",
+"pl": "wcześniej",
+"ex": "Dnes musím jít spát dříve.",
+"exp": "Dziś muszę wcześniej pójść spać."
+},
+{
+"id": "W-vcera",
+"l": "W",
+"cs": "včera",
+"pl": "wczoraj",
+"ex": "Včera bylo pěkné počasí.",
+"exp": "Wczoraj była ładna pogoda."
+},
+{
+"id": "W-vikend",
+"l": "W",
+"cs": "víkend",
+"pl": "weekend",
+"ex": "Tento víkend jedeme na výlet.",
+"exp": "W ten weekend jedziemy na wycieczkę."
+},
+{
+"id": "W-vesely",
+"l": "W",
+"cs": "veselý",
+"pl": "wesoły",
+"ex": "Je vždy veselý a plný energie.",
+"exp": "Jest zawsze wesoły i pełen energii."
+},
+{
+"id": "W-zprava",
+"l": "W",
+"cs": "zpráva",
+"pl": "wiadomość",
+"ex": "Mám novou zprávu.",
+"exp": "Mam nową wiadomość."
+},
+{
+"id": "W-vira",
+"l": "W",
+"cs": "víra",
+"pl": "wiara",
+"ex": "Víra je v životě velmi důležitá.",
+"exp": "Wiara jest bardzo ważna w życiu."
+},
+{
+"id": "W-vitr",
+"l": "W",
+"cs": "vítr",
+"pl": "wiatr",
+"ex": "Dnes fouká velmi silný vítr.",
+"exp": "Dzisiaj wieje bardzo silny wiatr."
+},
+{
+"id": "W-vidlicka",
+"l": "W",
+"cs": "vidlička",
+"pl": "widelec",
+"ex": "Máš čistou vidličku?",
+"exp": "Masz czysty widelec?"
+},
+{
+"id": "W-vyhled",
+"l": "W",
+"cs": "výhled",
+"pl": "widok",
+"ex": "Výhled z vrcholu byl ohromující.",
+"exp": "Widok ze szczytu był oszałamiający."
+},
+{
+"id": "W-videt",
+"l": "W",
+"cs": "vidět",
+"pl": "widzieć",
+"ex": "Rád vidím slunce skrz okno.",
+"exp": "Lubię widzieć słońce przez okno."
+},
+{
+"id": "W-tak-takze",
+"l": "W",
+"cs": "tak, takže",
+"pl": "więc",
+"ex": "Necítím se dobře, tak zůstanu v posteli.",
+"exp": "Nie czuję się dobrze, więc zostanę w łóżku."
+},
+{
+"id": "W-vecer",
+"l": "W",
+"cs": "večer",
+"pl": "wieczór",
+"ex": "Mám rád klidný večer s knihou.",
+"exp": "Lubię spokojny wieczór z książką."
+},
+{
+"id": "W-vedet",
+"l": "W",
+"cs": "vědět",
+"pl": "wiedzieć",
+"ex": "Musím vědět, jak to opravit.",
+"exp": "Muszę wiedzieć, jak to naprawić."
+},
+{
+"id": "W-vek",
+"l": "W",
+"cs": "věk",
+"pl": "wiek",
+"ex": "Můj věk nemá žádný význam.",
+"exp": "Mój wiek nie ma znaczenia."
+},
+{
+"id": "W-velikonoce",
+"l": "W",
+"cs": "Velikonoce",
+"pl": "Wielkanoc",
+"ex": "Velikonoce trávím s prarodiči.",
+"exp": "Spędzam Wielkanoc z dziadkami."
+},
+{
+"id": "W-velky",
+"l": "W",
+"cs": "velký",
+"pl": "wielki",
+"ex": "Byl to velký den v mém životě.",
+"exp": "To był wielki dzień w moim życiu."
+},
+{
+"id": "W-veprove-maso",
+"l": "W",
+"cs": "vepřové maso",
+"pl": "wieprzowina",
+"ex": "Dnes vařím k obědu vepřové maso s rýží.",
+"exp": "Dziś na obiad gotuję wieprzowinę z ryżem."
+},
+{
+"id": "W-verit",
+"l": "W",
+"cs": "věřit",
+"pl": "wierzyć",
+"ex": "Rád věřím, že se všechno podaří.",
+"exp": "Lubię wierzyć, że wszystko się uda."
+},
+{
+"id": "W-vesnice",
+"l": "W",
+"cs": "vesnice",
+"pl": "wieś",
+"ex": "Bydlím na vesnici, daleko od města.",
+"exp": "Mieszkam na wsi, z dala od miasta."
+},
+{
+"id": "W-stedry-den",
+"l": "W",
+"cs": "Štědrý den",
+"pl": "Wigilia",
+"ex": "Štědrý den je můj nejoblíbenější svátek.",
+"exp": "Wigilia jest moim ulubionym świętem."
+},
+{
+"id": "W-vina",
+"l": "W",
+"cs": "vina",
+"pl": "wina",
+"ex": "Byla to moje vina, omlouvám se.",
+"exp": "To była moja wina, przepraszam."
+},
+{
+"id": "W-vytah",
+"l": "W",
+"cs": "výtah",
+"pl": "winda",
+"ex": "Čekám na výtah.",
+"exp": "Czekam na windę."
+},
+{
+"id": "W-vino",
+"l": "W",
+"cs": "víno",
+"pl": "wino",
+"ex": "Koupil jsem láhev vína jako dárek.",
+"exp": "Kupiłem butelkę wina na prezent."
+},
+{
+"id": "W-jaro",
+"l": "W",
+"cs": "jaro",
+"pl": "wiosna",
+"ex": "Na jaře začínají kvést stromy.",
+"exp": "Wiosną zaczynają kwitnąć drzewa."
+},
+{
+"id": "W-visne",
+"l": "W",
+"cs": "višně",
+"pl": "wiśnia",
+"ex": "Udělala jsem džem z višní.",
+"exp": "Zrobiłam dżem z wiśni."
+},
+{
+"id": "W-vitamin",
+"l": "W",
+"cs": "vitamín",
+"pl": "witamina",
+"ex": "Každý den beru vitamín C.",
+"exp": "Codziennie biorę witaminę C."
+},
+{
+"id": "W-navsteva",
+"l": "W",
+"cs": "návštěva",
+"pl": "wizyta",
+"ex": "Návštěva byla velmi úspěšná.",
+"exp": "Wizyta była bardzo udana."
+},
+{
+"id": "W-brzy",
+"l": "W",
+"cs": "brzy",
+"pl": "wkrótce",
+"ex": "Brzy se uvidíme.",
+"exp": "Do zobaczenia wkrótce."
+},
+{
+"id": "W-prave",
+"l": "W",
+"cs": "právě",
+"pl": "właśnie",
+"ex": "Právě jsem dokončil úklid.",
+"exp": "Właśnie skończyłem sprzątanie."
+},
+{
+"id": "W-vlasy",
+"l": "W",
+"cs": "vlasy",
+"pl": "włosy",
+"ex": "Tvoje vlasy dnes vypadají skvěle.",
+"exp": "Twoje włosy wyglądają dziś świetnie."
+},
+{
+"id": "W-vnucka",
+"l": "W",
+"cs": "vnučka",
+"pl": "wnuczka",
+"ex": "Moje vnučka miluje kreslení.",
+"exp": "Moja wnuczka uwielbia rysować."
+},
+{
+"id": "W-vnuk",
+"l": "W",
+"cs": "vnuk",
+"pl": "wnuk",
+"ex": "Můj vnuk rád hraje fotbal.",
+"exp": "Mój wnuk uwielbia grać w piłkę."
+},
+{
+"id": "W-voda",
+"l": "W",
+"cs": "voda",
+"pl": "woda",
+"ex": "Musím se napít vody.",
+"exp": "Muszę napić się wody."
+},
+{
+"id": "W-valka",
+"l": "W",
+"cs": "válka",
+"pl": "wojna",
+"ex": "Je to kniha o válce.",
+"exp": "To jest książka o wojnie."
+},
+{
+"id": "W-kolem",
+"l": "W",
+"cs": "kolem",
+"pl": "wokół",
+"ex": "Kolem tebe je příliš mnoho hluku.",
+"exp": "Wokół ciebie jest zbyt dużo hałasu."
+},
+{
+"id": "W-volny",
+"l": "W",
+"cs": "volný",
+"pl": "wolny",
+"ex": "Chtěl bych mít volný víkend.",
+"exp": "Chciałbym mieć wolny weekend."
+},
+{
+"id": "W-hovezi-maso",
+"l": "W",
+"cs": "hovězí maso",
+"pl": "wołowina",
+"ex": "Koupili jsme hovězí maso na grilování.",
+"exp": "Kupiliśmy wołowinę na grilla."
+},
+{
+"id": "W-vracet-se",
+"l": "W",
+"cs": "vracet se",
+"pl": "wracać",
+"ex": "Nerad se vracím z práce pozdě.",
+"exp": "Nie lubię wracać późno z pracy."
+},
+{
+"id": "W-nepritel",
+"l": "W",
+"cs": "nepřítel",
+"pl": "wróg",
+"ex": "Nemám žádného nepřítele.",
+"exp": "Nie mam żadnego wroga."
+},
+{
+"id": "W-zari",
+"l": "W",
+"cs": "září",
+"pl": "wrzesień",
+"ex": "Září je čas sklizně.",
+"exp": "Wrzesień to czas zbiorów."
+},
+{
+"id": "W-vychod",
+"l": "W",
+"cs": "východ",
+"pl": "wschód",
+"ex": "Na východ od naší vesnice jsou pole.",
+"exp": "Na wschód od naszej wioski są pola."
+},
+{
+"id": "W-uzasny",
+"l": "W",
+"cs": "úžasný",
+"pl": "wspaniały",
+"ex": "To byl úžasný den.",
+"exp": "To był wspaniały dzień."
+},
+{
+"id": "W-horolezectvi",
+"l": "W",
+"cs": "horolezectví",
+"pl": "wspinaczka górska",
+"ex": "Miluji horolezectví.",
+"exp": "Uwielbiam wspinaczkę górską."
+},
+{
+"id": "W-vstavat",
+"l": "W",
+"cs": "vstávat",
+"pl": "wstawać",
+"ex": "Každý den musím vstávat v 6 hodin ráno.",
+"exp": "Każdego dnia muszę wstawać o 6 rano."
+},
+{
+"id": "W-vsichni",
+"l": "W",
+"cs": "všichni",
+"pl": "wszyscy",
+"ex": "Všichni byli na schůzce.",
+"exp": "Wszyscy byli na spotkaniu."
+},
+{
+"id": "W-vsechno",
+"l": "W",
+"cs": "všechno",
+"pl": "wszystko",
+"ex": "Všechno je v pořádku.",
+"exp": "Wszystko jest w porządku."
+},
+{
+"id": "W-utery",
+"l": "W",
+"cs": "úterý",
+"pl": "wtorek",
+"ex": "V úterý ráno mám výuku.",
+"exp": "We wtorek rano mam zajęcia."
+},
+{
+"id": "W-stryc",
+"l": "W",
+"cs": "strýc",
+"pl": "wujek",
+"ex": "Můj strýc bydlí v Barceloně.",
+"exp": "Mój wujek mieszka w Barcelonie."
+},
+{
+"id": "W-vy",
+"l": "W",
+"cs": "vy",
+"pl": "wy",
+"ex": "Vy máte pravdu.",
+"exp": "Wy macie rację."
+},
+{
+"id": "W-vybirat",
+"l": "W",
+"cs": "vybírat",
+"pl": "wybierać",
+"ex": "Rád na trhu vybírám ovoce.",
+"exp": "Lubię wybierać owoce na targu."
+},
+{
+"id": "W-vyrazit",
+"l": "W",
+"cs": "vyrazit",
+"pl": "wychodzić",
+"ex": "Vyrazíme na procházku.",
+"exp": "Wychodzimy na spacer."
+},
+{
+"id": "W-vylet",
+"l": "W",
+"cs": "výlet",
+"pl": "wycieczka",
+"ex": "Kdy plánujeme výlet do hor?",
+"exp": "Kiedy planujemy wycieczkę w góry?"
+},
+{
+"id": "W-utracet",
+"l": "W",
+"cs": "utrácet",
+"pl": "wydawać",
+"ex": "Utratili všechny své úspory.",
+"exp": "Wydali wszystkie swoje oszczędności."
+},
+{
+"id": "W-pohodlny",
+"l": "W",
+"cs": "pohodlný",
+"pl": "wygodny",
+"ex": "Tohle křeslo je velmi pohodlné.",
+"exp": "Ten fotel jest bardzo wygodny."
+},
+{
+"id": "W-vyhravat",
+"l": "W",
+"cs": "vyhrávat",
+"pl": "wygrywać",
+"ex": "Vždycky vyhrává v šachu.",
+"exp": "Ona zawsze wygrywa w szachy."
+},
+{
+"id": "W-vysvetlovat",
+"l": "W",
+"cs": "vysvětlovat",
+"pl": "wyjaśniać",
+"ex": "Rád studentům vysvětluji nová pravidla.",
+"exp": "Lubię wyjaśniać nowe zasady uczniom."
+},
+{
+"id": "W-vyjit",
+"l": "W",
+"cs": "vyjít",
+"pl": "wyjść",
+"ex": "Vyjdi na chvíli z pokoje.",
+"exp": "Wyjdź na chwilę z pokoju."
+},
+{
+"id": "W-mzda",
+"l": "W",
+"cs": "mzda",
+"pl": "wynagrodzenie",
+"ex": "Dostal jsem vysokou mzdu za svou práci.",
+"exp": "Dostałem wysokie wynagrodzenie za moją pracę."
+},
+{
+"id": "W-pronajimat",
+"l": "W",
+"cs": "pronajímat",
+"pl": "wynajmować",
+"ex": "Pronajímá si byt v centru města.",
+"exp": "On wynajmuje mieszkanie w centrum miasta."
+},
+{
+"id": "W-vysledek",
+"l": "W",
+"cs": "výsledek",
+"pl": "wynik",
+"ex": "Jaký je výsledek testu?",
+"exp": "Jaki jest wynik testu?"
+},
+{
+"id": "W-nehoda",
+"l": "W",
+"cs": "nehoda",
+"pl": "wypadek",
+"ex": "Měl jsem vážnou nehodu.",
+"exp": "Miałem poważny wypadek."
+},
+{
+"id": "W-zavod",
+"l": "W",
+"cs": "závod",
+"pl": "wyścig",
+"ex": "Účastním se cyklistického závodu.",
+"exp": "Biorę udział w wyścigu rowerowym."
+},
+{
+"id": "W-poslat",
+"l": "W",
+"cs": "poslat",
+"pl": "wysłać",
+"ex": "Můžeš mi poslat fotky?",
+"exp": "Możesz wysłać mi zdjęcia?"
+},
+{
+"id": "W-vysoky",
+"l": "W",
+"cs": "vysoký",
+"pl": "wysoki",
+"ex": "Tato budova je velmi vysoká.",
+"exp": "Ten budynek jest bardzo wysoki."
+},
+{
+"id": "W-ostrov",
+"l": "W",
+"cs": "ostrov",
+"pl": "wyspa",
+"ex": "Bydlím na malém ostrově.",
+"exp": "Mieszkam na małej wyspie."
+},
+{
+"id": "W-vystava",
+"l": "W",
+"cs": "výstava",
+"pl": "wystawa",
+"ex": "Rád chodím na výstavy umění.",
+"exp": "Lubię chodzić na wystawy sztuki."
+},
+{
+"id": "W-podel",
+"l": "W",
+"cs": "podél",
+"pl": "wzdłuż",
+"ex": "Procházeli jsme se podél pláže.",
+"exp": "Spacerowaliśmy wzdłuż plaży."
+},
+{
+"id": "W-zrak",
+"l": "W",
+"cs": "zrak",
+"pl": "wzrok",
+"ex": "Dnes si půjdu nechat zkontrolovat zrak.",
+"exp": "Idę dziś zbadać wzrok."
+},
+{
+"id": "Z-z",
+"l": "Z",
+"cs": "z",
+"pl": "z",
+"ex": "Ráno jsem vyšel z domu.",
+"exp": "Wyszedłem z domu rano."
+},
+{
+"id": "Z-za",
+"l": "Z",
+"cs": "za",
+"pl": "za",
+"ex": "Zavři za sebou dveře.",
+"exp": "Zamknij drzwi za sobą."
+},
+{
+"id": "Z-zub",
+"l": "Z",
+"cs": "zub",
+"pl": "ząb",
+"ex": "Zlomil se mi zub.",
+"exp": "Złamał mi się ząb."
+},
+{
+"id": "Z-zabava",
+"l": "Z",
+"cs": "zábava",
+"pl": "zabawa",
+"ex": "Byla to skvělá zábava.",
+"exp": "To była świetna zabawa."
+},
+{
+"id": "Z-pamatka",
+"l": "Z",
+"cs": "památka",
+"pl": "zabytek",
+"ex": "Rád navštěvuji památky.",
+"exp": "Lubię zwiedzać zabytki."
+},
+{
+"id": "Z-zapad",
+"l": "Z",
+"cs": "západ",
+"pl": "zachód",
+"ex": "Večer pozorujeme krásný západ slunce.",
+"exp": "Wieczorem patrzymy na piękny zachód słońca."
+},
+{
+"id": "Z-zacinat",
+"l": "Z",
+"cs": "začínat",
+"pl": "zaczynać",
+"ex": "Začínáme v práci nový projekt.",
+"exp": "Zaczynamy nowy projekt w pracy."
+},
+{
+"id": "Z-ukol",
+"l": "Z",
+"cs": "úkol",
+"pl": "zadanie",
+"ex": "Tento úkol je poměrně obtížný.",
+"exp": "To zadanie jest dość trudne."
+},
+{
+"id": "Z-zadny",
+"l": "Z",
+"cs": "žádný",
+"pl": "żaden",
+"ex": "Žádné z těchto aut není moje.",
+"exp": "Żaden z tych samochodów nie jest mój."
+},
+{
+"id": "Z-zainteresovany",
+"l": "Z",
+"cs": "zainteresovaný",
+"pl": "zainteresowany",
+"ex": "Zvu všechny zainteresované do diskuze.",
+"exp": "Zapraszam wszystkich zainteresowanych do dyskusji."
+},
+{
+"id": "Z-zaneprazdneny",
+"l": "Z",
+"cs": "zaneprázdněný",
+"pl": "zajęty",
+"ex": "Promiň, teď jsem zaneprázdněný.",
+"exp": "Przepraszam, teraz jestem zajęty."
+},
+{
+"id": "Z-nakup",
+"l": "Z",
+"cs": "nákup",
+"pl": "zakup",
+"ex": "Nákup jsem provedl online.",
+"exp": "Dokonałem zakupu online."
+},
+{
+"id": "Z-prihlasit-se",
+"l": "Z",
+"cs": "přihlásit se",
+"pl": "zalogować się",
+"ex": "Přihlas se, abys uviděl nové zprávy.",
+"exp": "Zaloguj się, żeby zobaczyć nowe wiadomości."
+},
+{
+"id": "Z-objednavat",
+"l": "Z",
+"cs": "objednávat",
+"pl": "zamawiać",
+"ex": "Objednávám si pizzu k obědu.",
+"exp": "Zamawiam pizzę na obiad."
+},
+{
+"id": "Z-zavreny",
+"l": "Z",
+"cs": "zavřený",
+"pl": "zamknięty",
+"ex": "Obchod je zavřený.",
+"exp": "Sklep jest zamknięty."
+},
+{
+"id": "Z-zavirat",
+"l": "Z",
+"cs": "zavírat",
+"pl": "zamykać",
+"ex": "Zavírám obchod v 18 hodin.",
+"exp": "Zamykam sklep o 18:00."
+},
+{
+"id": "Z-vune",
+"l": "Z",
+"cs": "vůně",
+"pl": "zapach",
+"ex": "Vůně tohoto pokrmu je úžasná.",
+"exp": "Zapach tej potrawy jest niesamowity."
+},
+{
+"id": "Z-zapomenout",
+"l": "Z",
+"cs": "zapomenout",
+"pl": "zapomnieć",
+"ex": "Zapomněla jsem na narozeniny své maminky.",
+"exp": "Zapomniałam o urodzinach mojej mamy."
+},
+{
+"id": "Z-zvat",
+"l": "Z",
+"cs": "zvát",
+"pl": "zapraszać",
+"ex": "Zveme tě na oslavu.",
+"exp": "Zapraszamy cię na przyjęcie."
+},
+{
+"id": "Z-pozvanka",
+"l": "Z",
+"cs": "pozvánka",
+"pl": "zaproszenie",
+"ex": "Dostal jsem pozvánku na svatbu.",
+"exp": "Dostałem zaproszenie na wesele."
+},
+{
+"id": "Z-vydelavat",
+"l": "Z",
+"cs": "vydělávat",
+"pl": "zarabiać",
+"ex": "Chtěl bych vydělávat více.",
+"exp": "Chciałbym zarabiać więcej."
+},
+{
+"id": "Z-hned",
+"l": "Z",
+"cs": "hned",
+"pl": "zaraz",
+"ex": "Hned ti pomůžu.",
+"exp": "Zaraz ci pomogę."
+},
+{
+"id": "Z-premyslet",
+"l": "Z",
+"cs": "přemýšlet",
+"pl": "zastanawiać się",
+"ex": "Přemýšlím, co udělat k obědu.",
+"exp": "Zastanawiam się, co zrobić na obiad."
+},
+{
+"id": "Z-zamestnani",
+"l": "Z",
+"cs": "zaměstnání",
+"pl": "zatrudnienie",
+"ex": "Firma nabízí zaměstnání na plný úvazek.",
+"exp": "Firma oferuje zatrudnienie na pełny etat."
+},
+{
+"id": "Z-zastavit-se",
+"l": "Z",
+"cs": "zastavit se",
+"pl": "zatrzymać się",
+"ex": "Zastav se tady, prosím.",
+"exp": "Zatrzymaj się tutaj, proszę."
+},
+{
+"id": "Z-profese",
+"l": "Z",
+"cs": "profese",
+"pl": "zawód",
+"ex": "Chci změnit svou profesi.",
+"exp": "Chcę zmienić zawód."
+},
+{
+"id": "Z-vzdycky",
+"l": "Z",
+"cs": "vždycky",
+"pl": "zawsze",
+"ex": "Jsem vždycky dochvilný.",
+"exp": "Zawsze jestem punktualny."
+},
+{
+"id": "Z-sundavat",
+"l": "Z",
+"cs": "sundávat",
+"pl": "zdejmować",
+"ex": "Sundávám si prsten, protože mě bolí prst.",
+"exp": "Zdejmuję pierścionek, bo boli mnie palec."
+},
+{
+"id": "Z-fotka",
+"l": "Z",
+"cs": "fotka",
+"pl": "zdjęcie",
+"ex": "Máš fotku své kočky?",
+"exp": "Masz zdjęcie swojego kota?"
+},
+{
+"id": "Z-zdravi",
+"l": "Z",
+"cs": "zdraví",
+"pl": "zdrowie",
+"ex": "Pečuj o své zdraví.",
+"exp": "Dbaj o swoje zdrowie."
+},
+{
+"id": "Z-zdravy",
+"l": "Z",
+"cs": "zdravý",
+"pl": "zdrowy",
+"ex": "Je velmi zdravý, protože pravidelně cvičí.",
+"exp": "Jest bardzo zdrowy, ponieważ regularnie ćwiczy."
+},
+{
+"id": "Z-hodinky",
+"l": "Z",
+"cs": "hodinky",
+"pl": "zegarek",
+"ex": "Moje hodinky jsou velmi drahé.",
+"exp": "Mój zegarek jest bardzo drogi."
+},
+{
+"id": "Z-nula",
+"l": "Z",
+"cs": "nula",
+"pl": "zero",
+"ex": "Moje telefonní číslo začíná nulou.",
+"exp": "Mój numer telefonu zaczyna się od zera."
+},
+{
+"id": "Z-sesit",
+"l": "Z",
+"cs": "sešit",
+"pl": "zeszyt",
+"ex": "Zapiš to do sešitu.",
+"exp": "Zapisz to w zeszycie."
+},
+{
+"id": "Z-zeleny",
+"l": "Z",
+"cs": "zelený",
+"pl": "zielony",
+"ex": "Zelený čaj je velmi chutný.",
+"exp": "Zielona herbata jest bardzo smaczna."
+},
+{
+"id": "Z-zemina",
+"l": "Z",
+"cs": "zemina",
+"pl": "ziemia",
+"ex": "Potřebuji zeminu, abych zasadil květiny.",
+"exp": "Potrzebuję ziemi, żeby posadzić kwiaty."
+},
+{
+"id": "Z-brambora",
+"l": "Z",
+"cs": "brambora",
+"pl": "ziemniak",
+"ex": "K obědu jsem si koupil brambory.",
+"exp": "Kupiłem ziemniaki na obiad."
+},
+{
+"id": "Z-zima",
+"l": "Z",
+"cs": "zima",
+"pl": "zima",
+"ex": "Zima v Polsku je velmi mrazivá.",
+"exp": "Zima w Polsce jest bardzo mroźna."
+},
+{
+"id": "Z-chladno",
+"l": "Z",
+"cs": "chladno",
+"pl": "zimno",
+"ex": "Dnes je velmi chladno. Vezmi si čepici.",
+"exp": "Dzisiaj jest bardzo zimno. Weź czapkę."
+},
+{
+"id": "Z-studeny",
+"l": "Z",
+"cs": "studený",
+"pl": "zimny",
+"ex": "Koupil jsem si v obchodě studený nápoj.",
+"exp": "Kupiłem zimny napój w sklepie."
+},
+{
+"id": "Z-spatne",
+"l": "Z",
+"cs": "špatně",
+"pl": "źle",
+"ex": "Pokud se cítíš špatně, chvíli si odpočiň.",
+"exp": "Jeśli źle się czujesz, odpocznij chwilę."
+},
+{
+"id": "Z-zlomeny",
+"l": "Z",
+"cs": "zlomený",
+"pl": "złamany",
+"ex": "Mám zlomenou ruku.",
+"exp": "Mam złamaną rękę."
+},
+{
+"id": "Z-zlato",
+"l": "Z",
+"cs": "zlato",
+"pl": "złoto",
+"ex": "Zlato je velmi drahé.",
+"exp": "Złoto jest bardzo drogie."
+},
+{
+"id": "Z-spatny",
+"l": "Z",
+"cs": "špatný",
+"pl": "zły",
+"ex": "To je špatný nápad.",
+"exp": "To jest zły pomysł."
+},
+{
+"id": "Z-unaveny",
+"l": "Z",
+"cs": "unavený",
+"pl": "zmęczony",
+"ex": "Jsem velmi unavený.",
+"exp": "Jestem bardzo zmęczony."
+},
+{
+"id": "Z-menit",
+"l": "Z",
+"cs": "měnit",
+"pl": "zmieniać",
+"ex": "Proč stále měníš své plány?",
+"exp": "Dlaczego ciągle zmieniasz swoje plany?"
+},
+{
+"id": "Z-znat",
+"l": "Z",
+"cs": "znát",
+"pl": "znać",
+"ex": "Znáš tohoto člověka?",
+"exp": "Znasz tego człowieka?"
+},
+{
+"id": "Z-najit",
+"l": "Z",
+"cs": "najít",
+"pl": "znaleźć",
+"ex": "Nemohu najít své klíče.",
+"exp": "Nie mogę znaleźć moich kluczy."
+},
+{
+"id": "Z-zluty",
+"l": "Z",
+"cs": "žlutý",
+"pl": "żółty",
+"ex": "Mám rád žlutou barvu, je tak veselá.",
+"exp": "Lubię kolor żółty, jest taki radosny."
+},
+{
+"id": "Z-manzelka",
+"l": "Z",
+"cs": "manželka",
+"pl": "żona",
+"ex": "Moje manželka je učitelka.",
+"exp": "Moja żona jest nauczycielką."
+},
+{
+"id": "Z-zustat",
+"l": "Z",
+"cs": "zůstat",
+"pl": "zostać",
+"ex": "Chtěl jsem zůstat doma, ale musel jsem jít na schůzku.",
+"exp": "Chciałem zostać w domu, ale musiałem iść na spotkanie."
+},
+{
+"id": "Z-polevka",
+"l": "Z",
+"cs": "polévka",
+"pl": "zupa",
+"ex": "Rajčatová polévka je moje oblíbená polévka.",
+"exp": "Zupa pomidorowa to moja ulubiona zupa."
+},
+{
+"id": "Z-navstevovat",
+"l": "Z",
+"cs": "navštěvovat",
+"pl": "zwiedzać",
+"ex": "Rád navštěvuji nová místa během dovolené.",
+"exp": "Uwielbiam zwiedzać nowe miejsca podczas urlopu."
+},
+{
+"id": "Z-zvirata",
+"l": "Z",
+"cs": "zvířata",
+"pl": "zwierzęta",
+"ex": "Miluji se starat o zvířata.",
+"exp": "Kocham opiekować się zwierzętami."
+},
+{
+"id": "Z-vracet",
+"l": "Z",
+"cs": "vracet",
+"pl": "zwracać",
+"ex": "Vždycky vracím knihy do knihovny včas.",
+"exp": "Zawsze zwracam książki do biblioteki na czas."
+},
+{
+"id": "Z-zit",
+"l": "Z",
+"cs": "žít",
+"pl": "żyć",
+"ex": "Chtěl bych žít na klidném místě.",
+"exp": "Chciałbym żyć w spokojnym miejscu."
+},
+{
+"id": "Z-zivot",
+"l": "Z",
+"cs": "život",
+"pl": "życie",
+"ex": "Život je plný překvapení.",
+"exp": "Życie jest pełne niespodzianek."
+},
+{
+"id": "Z-prani",
+"l": "Z",
+"cs": "přání",
+"pl": "życzenie",
+"ex": "Mým přáním je jet na dovolenou.",
+"exp": "Moim życzeniem jest pojechać na wakacje."
+}
+]
